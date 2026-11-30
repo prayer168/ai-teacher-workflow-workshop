@@ -1,0 +1,2280 @@
+[
+  {
+    "page": 1,
+    "title": "AI教師工作流",
+    "purpose": "AI教師工作流",
+    "approved_copy": "從備課、教材、評量到查證的實戰應用\n2026.12.02 錦湖國小\n陳賢宗／黑熊老師",
+    "source_body": "從備課、教材、評量到查證的實戰應用\n2026.12.02 13:30–16:00｜錦湖國小\n南科實中國小部 陳賢宗／黑熊老師",
+    "sources": [
+      "S14"
+    ],
+    "visual": "已驗收封面，沿用。",
+    "allowed_numbers": [
+      "2026.12",
+      "02"
+    ],
+    "forbidden": "新增數據、研究、題目、學生答案；無關器材；真假紀錄混淆",
+    "checks": [
+      "文字",
+      "數值與單位",
+      "科學關係",
+      "條件範圍",
+      "模擬與示例標示",
+      "可讀性",
+      "圖像與任務相關"
+    ],
+    "prompt": "Create ONE complete 16:9 Traditional Chinese professional workshop slide. Warm ivory, deep navy, teal and amber. Large clear high-contrast Chinese text. Meaningful scientific editorial illustration, not a generic text template.\nTITLE: AI教師工作流\nAPPROVED VISIBLE COPY:\n從備課、教材、評量到查證的實戰應用\n2026.12.02 錦湖國小\n陳賢宗／黑熊老師\nVISUAL COMPOSITION:\n已驗收封面，沿用。\nNECESSARY RELATIONSHIPS:\n圖像須與核定文字及資料一致；科學示意不可冒充實測。\nFOOTER: AI教師工作流 · 錦湖國小 · 01\nNever print English instruction headings. Only approved visible copy and labels explicitly supplied in composition. No invented data, questions, worksheet text, quotes or student answers. Leave unknown fields blank. No numeric instrument readings unless supplied. Cups must be identical with identical clear lids; cotton and bubble wrap are cylindrical sleeves around OUTSIDE SIDE WALLS, NEVER over the top. Use no foil/cardboard. Weigh remaining solid ice, not whole cup or meltwater. Simulation data label exactly 教學用模擬資料，非學生實測. Student answers/dialogues must be labeled 自編示例; interfaces 操作示意 or 非實際介面. No time curve without time-series data. No lecturer portrait, fake QR code or unrelated lab equipment. Avoid tiny text. Show correct arrows and geometry. Keep one primary teaching task.",
+    "version": "2026-11-30-illustrated",
+    "necessary_scientific_relationships": "圖像須與核定文字及資料一致；科學示意不可冒充實測。"
+  },
+  {
+    "page": 2,
+    "title": "兩份教案，你選哪一份？",
+    "purpose": "兩份教案，你選哪一份？",
+    "approved_copy": "甲：觀察冰塊、討論保溫、完成心得。\n乙：相同初始質量，20分鐘後比較剩冰，記錄三次結果並解釋。\n你還缺什麼資訊？",
+    "source_body": "甲：觀察冰塊、討論保溫、完成心得。\n乙：相同初始質量，20分鐘後比較剩餘冰塊，記錄三次結果並解釋。\n先選，再說明你還缺什麼資訊。",
+    "sources": [
+      "S14"
+    ],
+    "visual": "已驗收比較頁，沿用。",
+    "allowed_numbers": [
+      "20"
+    ],
+    "forbidden": "新增數據、研究、題目、學生答案；無關器材；真假紀錄混淆",
+    "checks": [
+      "文字",
+      "數值與單位",
+      "科學關係",
+      "條件範圍",
+      "模擬與示例標示",
+      "可讀性",
+      "圖像與任務相關"
+    ],
+    "prompt": "Create ONE complete 16:9 Traditional Chinese professional workshop slide. Warm ivory, deep navy, teal and amber. Large clear high-contrast Chinese text. Meaningful scientific editorial illustration, not a generic text template.\nTITLE: 兩份教案，你選哪一份？\nAPPROVED VISIBLE COPY:\n甲：觀察冰塊、討論保溫、完成心得。\n乙：相同初始質量，20分鐘後比較剩冰，記錄三次結果並解釋。\n你還缺什麼資訊？\nVISUAL COMPOSITION:\n已驗收比較頁，沿用。\nNECESSARY RELATIONSHIPS:\n圖像須與核定文字及資料一致；科學示意不可冒充實測。\nFOOTER: AI教師工作流 · 錦湖國小 · 02\nNever print English instruction headings. Only approved visible copy and labels explicitly supplied in composition. No invented data, questions, worksheet text, quotes or student answers. Leave unknown fields blank. No numeric instrument readings unless supplied. Cups must be identical with identical clear lids; cotton and bubble wrap are cylindrical sleeves around OUTSIDE SIDE WALLS, NEVER over the top. Use no foil/cardboard. Weigh remaining solid ice, not whole cup or meltwater. Simulation data label exactly 教學用模擬資料，非學生實測. Student answers/dialogues must be labeled 自編示例; interfaces 操作示意 or 非實際介面. No time curve without time-series data. No lecturer portrait, fake QR code or unrelated lab equipment. Avoid tiny text. Show correct arrows and geometry. Keep one primary teaching task.",
+    "version": "2026-11-30-illustrated",
+    "necessary_scientific_relationships": "圖像須與核定文字及資料一致；科學示意不可冒充實測。"
+  },
+  {
+    "page": 3,
+    "title": "可用教案留下可檢查的證據",
+    "purpose": "可用教案留下可檢查的證據",
+    "approved_copy": "目標：比較保冰設計\n證據：同一時間的剩冰質量\n可行：器材、分工、預試\n驗收：結論符合證據範圍",
+    "source_body": "目標：比較保冰設計。\n證據：同一時間的剩餘冰塊質量。\n可行性：器材、分工與預試。\n驗收：數據支持到哪裡，結論就寫到哪裡。",
+    "sources": [
+      "S14"
+    ],
+    "visual": "一份保冰教案被四個放大標註連到具體部位；畫透明冰杯、計時器與秤，秤螢幕不放數字。四個標註僅使用上屏四句。",
+    "allowed_numbers": [],
+    "forbidden": "新增數據、研究、題目、學生答案；無關器材；真假紀錄混淆",
+    "checks": [
+      "文字",
+      "數值與單位",
+      "科學關係",
+      "條件範圍",
+      "模擬與示例標示",
+      "可讀性",
+      "圖像與任務相關"
+    ],
+    "prompt": "Create ONE complete 16:9 Traditional Chinese professional workshop slide. Warm ivory, deep navy, teal and amber. Large clear high-contrast Chinese text. Meaningful scientific editorial illustration, not a generic text template.\nTITLE: 可用教案留下可檢查的證據\nAPPROVED VISIBLE COPY:\n目標：比較保冰設計\n證據：同一時間的剩冰質量\n可行：器材、分工、預試\n驗收：結論符合證據範圍\nVISUAL COMPOSITION:\n一份保冰教案被四個放大標註連到具體部位；畫透明冰杯、計時器與秤，秤螢幕不放數字。四個標註僅使用上屏四句。\nNECESSARY RELATIONSHIPS:\n圖像須與核定文字及資料一致；科學示意不可冒充實測。\nFOOTER: AI教師工作流 · 錦湖國小 · 03\nNever print English instruction headings. Only approved visible copy and labels explicitly supplied in composition. No invented data, questions, worksheet text, quotes or student answers. Leave unknown fields blank. No numeric instrument readings unless supplied. Cups must be identical with identical clear lids; cotton and bubble wrap are cylindrical sleeves around OUTSIDE SIDE WALLS, NEVER over the top. Use no foil/cardboard. Weigh remaining solid ice, not whole cup or meltwater. Simulation data label exactly 教學用模擬資料，非學生實測. Student answers/dialogues must be labeled 自編示例; interfaces 操作示意 or 非實際介面. No time curve without time-series data. No lecturer portrait, fake QR code or unrelated lab equipment. Avoid tiny text. Show correct arrows and geometry. Keep one primary teaching task.",
+    "version": "2026-11-30-illustrated",
+    "necessary_scientific_relationships": "圖像須與核定文字及資料一致；科學示意不可冒充實測。"
+  },
+  {
+    "page": 4,
+    "title": "今天帶走一套教學成果",
+    "purpose": "今天帶走一套教學成果",
+    "approved_copy": "備課藍圖、探究學習單、CER與規準\n查證紀錄、素養題組、個人技能草案\n每份成果保留草稿、修改與驗收理由",
+    "source_body": "備課藍圖、探究學習單、CER與規準、查證紀錄、素養題組、個人技能草案。\n每份成果保留AI草稿、教師修改和驗收理由。",
+    "sources": [
+      "S14"
+    ],
+    "visual": "俯視桌上六件明確可區分的教學成品，各只印核定名稱；用圈選、改寫、核對的圖像痕跡表達迭代，紙稿不能補新題目。",
+    "allowed_numbers": [],
+    "forbidden": "新增數據、研究、題目、學生答案；無關器材；真假紀錄混淆",
+    "checks": [
+      "文字",
+      "數值與單位",
+      "科學關係",
+      "條件範圍",
+      "模擬與示例標示",
+      "可讀性",
+      "圖像與任務相關"
+    ],
+    "prompt": "Create ONE complete 16:9 Traditional Chinese professional workshop slide. Warm ivory, deep navy, teal and amber. Large clear high-contrast Chinese text. Meaningful scientific editorial illustration, not a generic text template.\nTITLE: 今天帶走一套教學成果\nAPPROVED VISIBLE COPY:\n備課藍圖、探究學習單、CER與規準\n查證紀錄、素養題組、個人技能草案\n每份成果保留草稿、修改與驗收理由\nVISUAL COMPOSITION:\n俯視桌上六件明確可區分的教學成品，各只印核定名稱；用圈選、改寫、核對的圖像痕跡表達迭代，紙稿不能補新題目。\nNECESSARY RELATIONSHIPS:\n圖像須與核定文字及資料一致；科學示意不可冒充實測。\nFOOTER: AI教師工作流 · 錦湖國小 · 04\nNever print English instruction headings. Only approved visible copy and labels explicitly supplied in composition. No invented data, questions, worksheet text, quotes or student answers. Leave unknown fields blank. No numeric instrument readings unless supplied. Cups must be identical with identical clear lids; cotton and bubble wrap are cylindrical sleeves around OUTSIDE SIDE WALLS, NEVER over the top. Use no foil/cardboard. Weigh remaining solid ice, not whole cup or meltwater. Simulation data label exactly 教學用模擬資料，非學生實測. Student answers/dialogues must be labeled 自編示例; interfaces 操作示意 or 非實際介面. No time curve without time-series data. No lecturer portrait, fake QR code or unrelated lab equipment. Avoid tiny text. Show correct arrows and geometry. Keep one primary teaching task.",
+    "version": "2026-11-30-illustrated",
+    "necessary_scientific_relationships": "圖像須與核定文字及資料一致；科學示意不可冒充實測。"
+  },
+  {
+    "page": 5,
+    "title": "教師、AI與學生各做什麼？",
+    "purpose": "教師、AI與學生各做什麼？",
+    "approved_copy": "教師：訂目標、核對與決策\nAI：整理、轉換與依規格回饋\n學生：觀察、測量、解釋與修訂\n學生的思考歷程必須留下",
+    "source_body": "教師：訂目標、選資料、核對與決策。\nAI：整理、提案、轉換、依規格回饋。\n學生：觀察、測量、提出理由、修正解釋。\n學生的思考歷程必須留下。",
+    "sources": [
+      "S6",
+      "S14"
+    ],
+    "visual": "三方分工示意，以教師的驗收筆、AI整理文件、學生原始觀察手稿相連。具體顯示學生紀錄交給AI整理，再回到教師與學生修訂；手稿只放已有短語與冰杯素描。",
+    "allowed_numbers": [],
+    "forbidden": "新增數據、研究、題目、學生答案；無關器材；真假紀錄混淆",
+    "checks": [
+      "文字",
+      "數值與單位",
+      "科學關係",
+      "條件範圍",
+      "模擬與示例標示",
+      "可讀性",
+      "圖像與任務相關"
+    ],
+    "prompt": "Create ONE complete 16:9 Traditional Chinese professional workshop slide. Warm ivory, deep navy, teal and amber. Large clear high-contrast Chinese text. Meaningful scientific editorial illustration, not a generic text template.\nTITLE: 教師、AI與學生各做什麼？\nAPPROVED VISIBLE COPY:\n教師：訂目標、核對與決策\nAI：整理、轉換與依規格回饋\n學生：觀察、測量、解釋與修訂\n學生的思考歷程必須留下\nVISUAL COMPOSITION:\n三方分工示意，以教師的驗收筆、AI整理文件、學生原始觀察手稿相連。具體顯示學生紀錄交給AI整理，再回到教師與學生修訂；手稿只放已有短語與冰杯素描。\nNECESSARY RELATIONSHIPS:\n圖像須與核定文字及資料一致；科學示意不可冒充實測。\nFOOTER: AI教師工作流 · 錦湖國小 · 05\nNever print English instruction headings. Only approved visible copy and labels explicitly supplied in composition. No invented data, questions, worksheet text, quotes or student answers. Leave unknown fields blank. No numeric instrument readings unless supplied. Cups must be identical with identical clear lids; cotton and bubble wrap are cylindrical sleeves around OUTSIDE SIDE WALLS, NEVER over the top. Use no foil/cardboard. Weigh remaining solid ice, not whole cup or meltwater. Simulation data label exactly 教學用模擬資料，非學生實測. Student answers/dialogues must be labeled 自編示例; interfaces 操作示意 or 非實際介面. No time curve without time-series data. No lecturer portrait, fake QR code or unrelated lab equipment. Avoid tiny text. Show correct arrows and geometry. Keep one primary teaching task.",
+    "version": "2026-11-30-illustrated",
+    "necessary_scientific_relationships": "圖像須與核定文字及資料一致；科學示意不可冒充實測。"
+  },
+  {
+    "page": 6,
+    "title": "150分鐘完成四次小實作",
+    "purpose": "150分鐘完成四次小實作",
+    "approved_copy": "13:30開場　13:40備課　14:05探究\n14:20 CER　14:45休息　14:55教材\n15:01查證　15:19評量　15:46技能\n16:00結束",
+    "source_body": "13:30 開場　13:40 備課\n14:05 探究　14:20 CER\n14:45 休息　14:55 教材\n15:01 查證　15:19 評量\n15:46 技能與行動　16:00 結束",
+    "sources": [
+      "S14"
+    ],
+    "visual": "由上到下的單一直線時間軸，依核定次序排列，配教案、冰杯、CER紙、放大鏡與題目紙的小圖像。禁止蛇形時間軸，不新增實作階段。",
+    "allowed_numbers": [
+      "13",
+      "30",
+      "13",
+      "40",
+      "14",
+      "05",
+      "14",
+      "20",
+      "14",
+      "45",
+      "14",
+      "55",
+      "15",
+      "01",
+      "15",
+      "19",
+      "15",
+      "46",
+      "16",
+      "00"
+    ],
+    "forbidden": "新增數據、研究、題目、學生答案；無關器材；真假紀錄混淆",
+    "checks": [
+      "文字",
+      "數值與單位",
+      "科學關係",
+      "條件範圍",
+      "模擬與示例標示",
+      "可讀性",
+      "圖像與任務相關"
+    ],
+    "prompt": "Create ONE complete 16:9 Traditional Chinese professional workshop slide. Warm ivory, deep navy, teal and amber. Large clear high-contrast Chinese text. Meaningful scientific editorial illustration, not a generic text template.\nTITLE: 150分鐘完成四次小實作\nAPPROVED VISIBLE COPY:\n13:30開場　13:40備課　14:05探究\n14:20 CER　14:45休息　14:55教材\n15:01查證　15:19評量　15:46技能\n16:00結束\nVISUAL COMPOSITION:\n由上到下的單一直線時間軸，依核定次序排列，配教案、冰杯、CER紙、放大鏡與題目紙的小圖像。禁止蛇形時間軸，不新增實作階段。\nNECESSARY RELATIONSHIPS:\n圖像須與核定文字及資料一致；科學示意不可冒充實測。\nFOOTER: AI教師工作流 · 錦湖國小 · 06\nNever print English instruction headings. Only approved visible copy and labels explicitly supplied in composition. No invented data, questions, worksheet text, quotes or student answers. Leave unknown fields blank. No numeric instrument readings unless supplied. Cups must be identical with identical clear lids; cotton and bubble wrap are cylindrical sleeves around OUTSIDE SIDE WALLS, NEVER over the top. Use no foil/cardboard. Weigh remaining solid ice, not whole cup or meltwater. Simulation data label exactly 教學用模擬資料，非學生實測. Student answers/dialogues must be labeled 自編示例; interfaces 操作示意 or 非實際介面. No time curve without time-series data. No lecturer portrait, fake QR code or unrelated lab equipment. Avoid tiny text. Show correct arrows and geometry. Keep one primary teaching task.",
+    "version": "2026-11-30-illustrated",
+    "necessary_scientific_relationships": "圖像須與核定文字及資料一致；科學示意不可冒充實測。"
+  },
+  {
+    "page": 7,
+    "title": "任務：替校園活動設計保冰杯",
+    "purpose": "任務：替校園活動設計保冰杯",
+    "approved_copy": "不包覆、單層棉布、單層氣泡布\n同型杯與初始冰量，比較指定時間的剩冰。\n這次回答三種設計，不推論所有材料。",
+    "source_body": "相同杯子與初始冰量，比較不包覆、單層棉布、單層氣泡布三種設計。\n在預定條件與時間內，哪一種剩餘冰塊較多？\n結果只回答這三種設計。",
+    "sources": [
+      "S2"
+    ],
+    "visual": "已驗收三杯包覆設計頁，沿用。",
+    "allowed_numbers": [],
+    "forbidden": "新增數據、研究、題目、學生答案；無關器材；真假紀錄混淆",
+    "checks": [
+      "文字",
+      "數值與單位",
+      "科學關係",
+      "條件範圍",
+      "模擬與示例標示",
+      "可讀性",
+      "圖像與任務相關"
+    ],
+    "prompt": "Create ONE complete 16:9 Traditional Chinese professional workshop slide. Warm ivory, deep navy, teal and amber. Large clear high-contrast Chinese text. Meaningful scientific editorial illustration, not a generic text template.\nTITLE: 任務：替校園活動設計保冰杯\nAPPROVED VISIBLE COPY:\n不包覆、單層棉布、單層氣泡布\n同型杯與初始冰量，比較指定時間的剩冰。\n這次回答三種設計，不推論所有材料。\nVISUAL COMPOSITION:\n已驗收三杯包覆設計頁，沿用。\nNECESSARY RELATIONSHIPS:\n圖像須與核定文字及資料一致；科學示意不可冒充實測。\nFOOTER: AI教師工作流 · 錦湖國小 · 07\nNever print English instruction headings. Only approved visible copy and labels explicitly supplied in composition. No invented data, questions, worksheet text, quotes or student answers. Leave unknown fields blank. No numeric instrument readings unless supplied. Cups must be identical with identical clear lids; cotton and bubble wrap are cylindrical sleeves around OUTSIDE SIDE WALLS, NEVER over the top. Use no foil/cardboard. Weigh remaining solid ice, not whole cup or meltwater. Simulation data label exactly 教學用模擬資料，非學生實測. Student answers/dialogues must be labeled 自編示例; interfaces 操作示意 or 非實際介面. No time curve without time-series data. No lecturer portrait, fake QR code or unrelated lab equipment. Avoid tiny text. Show correct arrows and geometry. Keep one primary teaching task.",
+    "version": "2026-11-30-illustrated",
+    "necessary_scientific_relationships": "圖像須與核定文字及資料一致；科學示意不可冒充實測。"
+  },
+  {
+    "page": 8,
+    "title": "一張輸入卡減少反覆猜測",
+    "purpose": "一張輸入卡減少反覆猜測",
+    "approved_copy": "六年級自然｜2節，每節40分鐘\n先備：溫度、融化、基本量測\n設備：0.1 g電子秤、計時器與同型杯\n限制：教師代理操作AI，先預試",
+    "source_body": "六年級自然；2節，每節40分鐘。\n先備：溫度、融化、基本量測。\n設備：0.1 g電子秤、計時器與同型杯。\n限制：教師代理操作AI；先預試，保留原始紀錄。",
+    "sources": [
+      "S1",
+      "S10"
+    ],
+    "visual": "具體的備課輸入卡連到實際教學器材配置：電子秤、三個相同空塑膠杯與計時器。卡片四欄直接使用核定文字；不畫試管或顯微鏡。所有杯蓋相同；棉布和氣泡布只包杯身外側，不蓋杯口；若有秤量圖，只秤瀝水後剩餘固態冰，不秤整杯或剩餘水。",
+    "allowed_numbers": [
+      "2",
+      "40",
+      "0.1"
+    ],
+    "forbidden": "新增數據、研究、題目、學生答案；無關器材；真假紀錄混淆",
+    "checks": [
+      "文字",
+      "數值與單位",
+      "科學關係",
+      "條件範圍",
+      "模擬與示例標示",
+      "可讀性",
+      "圖像與任務相關"
+    ],
+    "prompt": "Create ONE complete 16:9 Traditional Chinese professional workshop slide. Warm ivory, deep navy, teal and amber. Large clear high-contrast Chinese text. Meaningful scientific editorial illustration, not a generic text template.\nTITLE: 一張輸入卡減少反覆猜測\nAPPROVED VISIBLE COPY:\n六年級自然｜2節，每節40分鐘\n先備：溫度、融化、基本量測\n設備：0.1 g電子秤、計時器與同型杯\n限制：教師代理操作AI，先預試\nVISUAL COMPOSITION:\n具體的備課輸入卡連到實際教學器材配置：電子秤、三個相同空塑膠杯與計時器。卡片四欄直接使用核定文字；不畫試管或顯微鏡。所有杯蓋相同；棉布和氣泡布只包杯身外側，不蓋杯口；若有秤量圖，只秤瀝水後剩餘固態冰，不秤整杯或剩餘水。\nNECESSARY RELATIONSHIPS:\n圖像須與核定文字及資料一致；科學示意不可冒充實測。\nFOOTER: AI教師工作流 · 錦湖國小 · 08\nNever print English instruction headings. Only approved visible copy and labels explicitly supplied in composition. No invented data, questions, worksheet text, quotes or student answers. Leave unknown fields blank. No numeric instrument readings unless supplied. Cups must be identical with identical clear lids; cotton and bubble wrap are cylindrical sleeves around OUTSIDE SIDE WALLS, NEVER over the top. Use no foil/cardboard. Weigh remaining solid ice, not whole cup or meltwater. Simulation data label exactly 教學用模擬資料，非學生實測. Student answers/dialogues must be labeled 自編示例; interfaces 操作示意 or 非實際介面. No time curve without time-series data. No lecturer portrait, fake QR code or unrelated lab equipment. Avoid tiny text. Show correct arrows and geometry. Keep one primary teaching task.",
+    "version": "2026-11-30-illustrated",
+    "necessary_scientific_relationships": "圖像須與核定文字及資料一致；科學示意不可冒充實測。"
+  },
+  {
+    "page": 9,
+    "title": "課綱要轉成學生表現",
+    "purpose": "課綱要轉成學生表現",
+    "approved_copy": "INa-Ⅲ-8：熱傳與保溫\npe-Ⅲ-1：變因與測試次數\npa-Ⅲ-1、pa-Ⅲ-2：資料整理與解釋\n內涵轉述，非課綱逐字引用",
+    "source_body": "INa-Ⅲ-8：熱傳與保溫相關內容。\npe-Ⅲ-1：變因與適當測試次數。\npa-Ⅲ-1、pa-Ⅲ-2：整理資料、形成解釋。\n本例目標：設計比較、讀取數據、說明限制。",
+    "sources": [
+      "S1"
+    ],
+    "visual": "以三條「課綱內涵—學生作品」連結：熱傳對應環境向冰杯的箭頭；變因對應三個相同杯；資料對應不含數字的原始紀錄表。代碼精確，不偽造官方頁面。",
+    "allowed_numbers": [
+      "8",
+      "1",
+      "1",
+      "2"
+    ],
+    "forbidden": "新增數據、研究、題目、學生答案；無關器材；真假紀錄混淆",
+    "checks": [
+      "文字",
+      "數值與單位",
+      "科學關係",
+      "條件範圍",
+      "模擬與示例標示",
+      "可讀性",
+      "圖像與任務相關"
+    ],
+    "prompt": "Create ONE complete 16:9 Traditional Chinese professional workshop slide. Warm ivory, deep navy, teal and amber. Large clear high-contrast Chinese text. Meaningful scientific editorial illustration, not a generic text template.\nTITLE: 課綱要轉成學生表現\nAPPROVED VISIBLE COPY:\nINa-Ⅲ-8：熱傳與保溫\npe-Ⅲ-1：變因與測試次數\npa-Ⅲ-1、pa-Ⅲ-2：資料整理與解釋\n內涵轉述，非課綱逐字引用\nVISUAL COMPOSITION:\n以三條「課綱內涵—學生作品」連結：熱傳對應環境向冰杯的箭頭；變因對應三個相同杯；資料對應不含數字的原始紀錄表。代碼精確，不偽造官方頁面。\nNECESSARY RELATIONSHIPS:\n圖像須與核定文字及資料一致；科學示意不可冒充實測。\nFOOTER: AI教師工作流 · 錦湖國小 · 09\nNever print English instruction headings. Only approved visible copy and labels explicitly supplied in composition. No invented data, questions, worksheet text, quotes or student answers. Leave unknown fields blank. No numeric instrument readings unless supplied. Cups must be identical with identical clear lids; cotton and bubble wrap are cylindrical sleeves around OUTSIDE SIDE WALLS, NEVER over the top. Use no foil/cardboard. Weigh remaining solid ice, not whole cup or meltwater. Simulation data label exactly 教學用模擬資料，非學生實測. Student answers/dialogues must be labeled 自編示例; interfaces 操作示意 or 非實際介面. No time curve without time-series data. No lecturer portrait, fake QR code or unrelated lab equipment. Avoid tiny text. Show correct arrows and geometry. Keep one primary teaching task.",
+    "version": "2026-11-30-illustrated",
+    "necessary_scientific_relationships": "圖像須與核定文字及資料一致；科學示意不可冒充實測。"
+  },
+  {
+    "page": 10,
+    "title": "先決定要看見什麼",
+    "purpose": "先決定要看見什麼",
+    "approved_copy": "設計表：改變與保持的條件\n資料表：時間、單位與全部結果\nCER：證據連結科學概念\n限制欄：結論不能外推之處",
+    "source_body": "會設計比較：寫出改變與保持條件。\n會讀資料：引用單位、時間與多次結果。\n會解釋：用熱傳概念連結數據。\n會反思：指出結論不能外推之處。",
+    "sources": [
+      "S1",
+      "S6"
+    ],
+    "visual": "一張學習單四個區域放大：條件設計、冰杯紀錄、CER色筆註記、邊界問號。讓四種作品真正承接四個目標，勿放無關實驗火焰。",
+    "allowed_numbers": [],
+    "forbidden": "新增數據、研究、題目、學生答案；無關器材；真假紀錄混淆",
+    "checks": [
+      "文字",
+      "數值與單位",
+      "科學關係",
+      "條件範圍",
+      "模擬與示例標示",
+      "可讀性",
+      "圖像與任務相關"
+    ],
+    "prompt": "Create ONE complete 16:9 Traditional Chinese professional workshop slide. Warm ivory, deep navy, teal and amber. Large clear high-contrast Chinese text. Meaningful scientific editorial illustration, not a generic text template.\nTITLE: 先決定要看見什麼\nAPPROVED VISIBLE COPY:\n設計表：改變與保持的條件\n資料表：時間、單位與全部結果\nCER：證據連結科學概念\n限制欄：結論不能外推之處\nVISUAL COMPOSITION:\n一張學習單四個區域放大：條件設計、冰杯紀錄、CER色筆註記、邊界問號。讓四種作品真正承接四個目標，勿放無關實驗火焰。\nNECESSARY RELATIONSHIPS:\n圖像須與核定文字及資料一致；科學示意不可冒充實測。\nFOOTER: AI教師工作流 · 錦湖國小 · 10\nNever print English instruction headings. Only approved visible copy and labels explicitly supplied in composition. No invented data, questions, worksheet text, quotes or student answers. Leave unknown fields blank. No numeric instrument readings unless supplied. Cups must be identical with identical clear lids; cotton and bubble wrap are cylindrical sleeves around OUTSIDE SIDE WALLS, NEVER over the top. Use no foil/cardboard. Weigh remaining solid ice, not whole cup or meltwater. Simulation data label exactly 教學用模擬資料，非學生實測. Student answers/dialogues must be labeled 自編示例; interfaces 操作示意 or 非實際介面. No time curve without time-series data. No lecturer portrait, fake QR code or unrelated lab equipment. Avoid tiny text. Show correct arrows and geometry. Keep one primary teaching task.",
+    "version": "2026-11-30-illustrated",
+    "necessary_scientific_relationships": "圖像須與核定文字及資料一致；科學示意不可冒充實測。"
+  },
+  {
+    "page": 11,
+    "title": "迷思要先診斷",
+    "purpose": "迷思要先診斷",
+    "approved_copy": "可能迷思，先診斷再判定：\n「棉布會製造冷」\n「融出的水越多，保冰越好」\n「一次贏，就永遠最好」",
+    "source_body": "可能想法：棉布會產生冷、剩餘水越多代表保冰越好、一次贏就永遠最好。\n先問理由，再判斷學生是否持有這些想法。\nAI提出的迷思只是待驗證假設。",
+    "sources": [
+      "S14"
+    ],
+    "visual": "三張明顯標示「待診斷想法」的學生便條，各配製冷錯覺、融水與剩冰對比、單次與多次比較的簡潔圖像；教師問號筆連到便條。錯例不是正確科學說法。",
+    "allowed_numbers": [],
+    "forbidden": "新增數據、研究、題目、學生答案；無關器材；真假紀錄混淆",
+    "checks": [
+      "文字",
+      "數值與單位",
+      "科學關係",
+      "條件範圍",
+      "模擬與示例標示",
+      "可讀性",
+      "圖像與任務相關"
+    ],
+    "prompt": "Create ONE complete 16:9 Traditional Chinese professional workshop slide. Warm ivory, deep navy, teal and amber. Large clear high-contrast Chinese text. Meaningful scientific editorial illustration, not a generic text template.\nTITLE: 迷思要先診斷\nAPPROVED VISIBLE COPY:\n可能迷思，先診斷再判定：\n「棉布會製造冷」\n「融出的水越多，保冰越好」\n「一次贏，就永遠最好」\nVISUAL COMPOSITION:\n三張明顯標示「待診斷想法」的學生便條，各配製冷錯覺、融水與剩冰對比、單次與多次比較的簡潔圖像；教師問號筆連到便條。錯例不是正確科學說法。\nNECESSARY RELATIONSHIPS:\n圖像須與核定文字及資料一致；科學示意不可冒充實測。\nFOOTER: AI教師工作流 · 錦湖國小 · 11\nNever print English instruction headings. Only approved visible copy and labels explicitly supplied in composition. No invented data, questions, worksheet text, quotes or student answers. Leave unknown fields blank. No numeric instrument readings unless supplied. Cups must be identical with identical clear lids; cotton and bubble wrap are cylindrical sleeves around OUTSIDE SIDE WALLS, NEVER over the top. Use no foil/cardboard. Weigh remaining solid ice, not whole cup or meltwater. Simulation data label exactly 教學用模擬資料，非學生實測. Student answers/dialogues must be labeled 自編示例; interfaces 操作示意 or 非實際介面. No time curve without time-series data. No lecturer portrait, fake QR code or unrelated lab equipment. Avoid tiny text. Show correct arrows and geometry. Keep one primary teaching task.",
+    "version": "2026-11-30-illustrated",
+    "necessary_scientific_relationships": "圖像須與核定文字及資料一致；科學示意不可冒充實測。"
+  },
+  {
+    "page": 12,
+    "title": "提示詞的差異出現在輸出",
+    "purpose": "提示詞的差異出現在輸出",
+    "approved_copy": "模糊：幫我做一堂保溫課。\n完整：給定年級、設備、時間、測量與驗收。\n比較活動能否做、證據能否收。",
+    "source_body": "模糊：幫我做一堂保溫課。\n完整：給定年級、設備、2節課、測量指標與驗收要求，先找可行性缺口，再排教學。\n比較：活動能不能做、證據能不能收。",
+    "sources": [
+      "S14"
+    ],
+    "visual": "左右兩份需求紙，左紙只有模糊一句，右紙標出核定條件；右紙連到清楚的三杯冰與資料記錄流程，左紙連到問號。不能新增AI輸出範例。",
+    "allowed_numbers": [],
+    "forbidden": "新增數據、研究、題目、學生答案；無關器材；真假紀錄混淆",
+    "checks": [
+      "文字",
+      "數值與單位",
+      "科學關係",
+      "條件範圍",
+      "模擬與示例標示",
+      "可讀性",
+      "圖像與任務相關"
+    ],
+    "prompt": "Create ONE complete 16:9 Traditional Chinese professional workshop slide. Warm ivory, deep navy, teal and amber. Large clear high-contrast Chinese text. Meaningful scientific editorial illustration, not a generic text template.\nTITLE: 提示詞的差異出現在輸出\nAPPROVED VISIBLE COPY:\n模糊：幫我做一堂保溫課。\n完整：給定年級、設備、時間、測量與驗收。\n比較活動能否做、證據能否收。\nVISUAL COMPOSITION:\n左右兩份需求紙，左紙只有模糊一句，右紙標出核定條件；右紙連到清楚的三杯冰與資料記錄流程，左紙連到問號。不能新增AI輸出範例。\nNECESSARY RELATIONSHIPS:\n圖像須與核定文字及資料一致；科學示意不可冒充實測。\nFOOTER: AI教師工作流 · 錦湖國小 · 12\nNever print English instruction headings. Only approved visible copy and labels explicitly supplied in composition. No invented data, questions, worksheet text, quotes or student answers. Leave unknown fields blank. No numeric instrument readings unless supplied. Cups must be identical with identical clear lids; cotton and bubble wrap are cylindrical sleeves around OUTSIDE SIDE WALLS, NEVER over the top. Use no foil/cardboard. Weigh remaining solid ice, not whole cup or meltwater. Simulation data label exactly 教學用模擬資料，非學生實測. Student answers/dialogues must be labeled 自編示例; interfaces 操作示意 or 非實際介面. No time curve without time-series data. No lecturer portrait, fake QR code or unrelated lab equipment. Avoid tiny text. Show correct arrows and geometry. Keep one primary teaching task.",
+    "version": "2026-11-30-illustrated",
+    "necessary_scientific_relationships": "圖像須與核定文字及資料一致；科學示意不可冒充實測。"
+  },
+  {
+    "page": 13,
+    "title": "一份可直接使用的備課請求",
+    "purpose": "一份可直接使用的備課請求",
+    "approved_copy": "先提供教材與限制，再請AI規劃。\n輸出：目標、診斷、時間、材料、學生證據與驗收。\n未知課綱與數據標示待確認。\n完整版本見P01。",
+    "source_body": "請依我提供的教材與限制，規劃2節探究課。\n先列缺漏，再輸出目標、迷思診斷、時間、材料、學生證據與教師驗收。\n未知課綱與數據標示待確認。\n完整版本見P01。",
+    "sources": [
+      "S1",
+      "S14"
+    ],
+    "visual": "提示詞像帶註解的工作請求單，從教材摘錄小紙條進入，依次形成有欄位的教案。用少量構圖呈現輸入與產出關係，不填寫未核定的教案內容。",
+    "allowed_numbers": [
+      "01"
+    ],
+    "forbidden": "新增數據、研究、題目、學生答案；無關器材；真假紀錄混淆",
+    "checks": [
+      "文字",
+      "數值與單位",
+      "科學關係",
+      "條件範圍",
+      "模擬與示例標示",
+      "可讀性",
+      "圖像與任務相關"
+    ],
+    "prompt": "Create ONE complete 16:9 Traditional Chinese professional workshop slide. Warm ivory, deep navy, teal and amber. Large clear high-contrast Chinese text. Meaningful scientific editorial illustration, not a generic text template.\nTITLE: 一份可直接使用的備課請求\nAPPROVED VISIBLE COPY:\n先提供教材與限制，再請AI規劃。\n輸出：目標、診斷、時間、材料、學生證據與驗收。\n未知課綱與數據標示待確認。\n完整版本見P01。\nVISUAL COMPOSITION:\n提示詞像帶註解的工作請求單，從教材摘錄小紙條進入，依次形成有欄位的教案。用少量構圖呈現輸入與產出關係，不填寫未核定的教案內容。\nNECESSARY RELATIONSHIPS:\n圖像須與核定文字及資料一致；科學示意不可冒充實測。\nFOOTER: AI教師工作流 · 錦湖國小 · 13\nNever print English instruction headings. Only approved visible copy and labels explicitly supplied in composition. No invented data, questions, worksheet text, quotes or student answers. Leave unknown fields blank. No numeric instrument readings unless supplied. Cups must be identical with identical clear lids; cotton and bubble wrap are cylindrical sleeves around OUTSIDE SIDE WALLS, NEVER over the top. Use no foil/cardboard. Weigh remaining solid ice, not whole cup or meltwater. Simulation data label exactly 教學用模擬資料，非學生實測. Student answers/dialogues must be labeled 自編示例; interfaces 操作示意 or 非實際介面. No time curve without time-series data. No lecturer portrait, fake QR code or unrelated lab equipment. Avoid tiny text. Show correct arrows and geometry. Keep one primary teaching task.",
+    "version": "2026-11-30-illustrated",
+    "necessary_scientific_relationships": "圖像須與核定文字及資料一致；科學示意不可冒充實測。"
+  },
+  {
+    "page": 14,
+    "title": "40分鐘課要安排等待時間",
+    "purpose": "40分鐘課要安排等待時間",
+    "approved_copy": "第一節40分鐘：\n提問5、設計8、錯開啟動5、等待中驗圖與備表15、終點測量5、整理2。\n各組記錄自己的起始與20分鐘終點。",
+    "source_body": "第一節：提問5分、設計8分、錯開啟動5分、等待中驗圖與備表15分、終點測量5分、整理2分。\n第二節：整合重複試驗、讀圖、CER與回饋。\n各組記錄自己的起始與20分鐘終點。",
+    "sources": [
+      "S2"
+    ],
+    "visual": "六段不同寬度的教學時間帶，分別精確標5、8、5、15、5、2分鐘；搭配問題紙、設計草圖、計時器、驗圖與秤重小圖像。只顯示一次數值，總和40，不畫共同終點的錯誤平行計時線。所有杯蓋相同；棉布和氣泡布只包杯身外側，不蓋杯口；若有秤量圖，只秤瀝水後剩餘固態冰，不秤整杯或剩餘水。",
+    "allowed_numbers": [
+      "40",
+      "5",
+      "8",
+      "5",
+      "15",
+      "5",
+      "2",
+      "20"
+    ],
+    "forbidden": "新增數據、研究、題目、學生答案；無關器材；真假紀錄混淆",
+    "checks": [
+      "文字",
+      "數值與單位",
+      "科學關係",
+      "條件範圍",
+      "模擬與示例標示",
+      "可讀性",
+      "圖像與任務相關"
+    ],
+    "prompt": "Create ONE complete 16:9 Traditional Chinese professional workshop slide. Warm ivory, deep navy, teal and amber. Large clear high-contrast Chinese text. Meaningful scientific editorial illustration, not a generic text template.\nTITLE: 40分鐘課要安排等待時間\nAPPROVED VISIBLE COPY:\n第一節40分鐘：\n提問5、設計8、錯開啟動5、等待中驗圖與備表15、終點測量5、整理2。\n各組記錄自己的起始與20分鐘終點。\nVISUAL COMPOSITION:\n六段不同寬度的教學時間帶，分別精確標5、8、5、15、5、2分鐘；搭配問題紙、設計草圖、計時器、驗圖與秤重小圖像。只顯示一次數值，總和40，不畫共同終點的錯誤平行計時線。所有杯蓋相同；棉布和氣泡布只包杯身外側，不蓋杯口；若有秤量圖，只秤瀝水後剩餘固態冰，不秤整杯或剩餘水。\nNECESSARY RELATIONSHIPS:\n圖像須與核定文字及資料一致；科學示意不可冒充實測。\nFOOTER: AI教師工作流 · 錦湖國小 · 14\nNever print English instruction headings. Only approved visible copy and labels explicitly supplied in composition. No invented data, questions, worksheet text, quotes or student answers. Leave unknown fields blank. No numeric instrument readings unless supplied. Cups must be identical with identical clear lids; cotton and bubble wrap are cylindrical sleeves around OUTSIDE SIDE WALLS, NEVER over the top. Use no foil/cardboard. Weigh remaining solid ice, not whole cup or meltwater. Simulation data label exactly 教學用模擬資料，非學生實測. Student answers/dialogues must be labeled 自編示例; interfaces 操作示意 or 非實際介面. No time curve without time-series data. No lecturer portrait, fake QR code or unrelated lab equipment. Avoid tiny text. Show correct arrows and geometry. Keep one primary teaching task.",
+    "version": "2026-11-30-illustrated",
+    "necessary_scientific_relationships": "圖像須與核定文字及資料一致；科學示意不可冒充實測。"
+  },
+  {
+    "page": 15,
+    "title": "支架改變，核心目標相同",
+    "purpose": "支架改變，核心目標相同",
+    "approved_copy": "基礎：選數據、口述比較\n標準：讀三次結果、寫CER\n挑戰：比較限制、規劃後續測試\n共同判準：相關證據、正確概念、有範圍結論",
+    "source_body": "基礎：先選相關數據，再口述比較。\n標準：讀三次結果，寫出CER。\n挑戰：比較範圍與限制，提出後續測試。\n共同判準：數據相關、概念正確、結論有範圍。",
+    "sources": [
+      "S14"
+    ],
+    "visual": "中央同一份資料紙分到三種學生作答路徑：口述泡泡、CER標註紙、條件比較圖。具體表達支架不同而核心證據相同，無試管裝飾。三杯中不添加大小比較符號。",
+    "allowed_numbers": [],
+    "forbidden": "新增數據、研究、題目、學生答案；無關器材；真假紀錄混淆",
+    "checks": [
+      "文字",
+      "數值與單位",
+      "科學關係",
+      "條件範圍",
+      "模擬與示例標示",
+      "可讀性",
+      "圖像與任務相關"
+    ],
+    "prompt": "Create ONE complete 16:9 Traditional Chinese professional workshop slide. Warm ivory, deep navy, teal and amber. Large clear high-contrast Chinese text. Meaningful scientific editorial illustration, not a generic text template.\nTITLE: 支架改變，核心目標相同\nAPPROVED VISIBLE COPY:\n基礎：選數據、口述比較\n標準：讀三次結果、寫CER\n挑戰：比較限制、規劃後續測試\n共同判準：相關證據、正確概念、有範圍結論\nVISUAL COMPOSITION:\n中央同一份資料紙分到三種學生作答路徑：口述泡泡、CER標註紙、條件比較圖。具體表達支架不同而核心證據相同，無試管裝飾。三杯中不添加大小比較符號。\nNECESSARY RELATIONSHIPS:\n圖像須與核定文字及資料一致；科學示意不可冒充實測。\nFOOTER: AI教師工作流 · 錦湖國小 · 15\nNever print English instruction headings. Only approved visible copy and labels explicitly supplied in composition. No invented data, questions, worksheet text, quotes or student answers. Leave unknown fields blank. No numeric instrument readings unless supplied. Cups must be identical with identical clear lids; cotton and bubble wrap are cylindrical sleeves around OUTSIDE SIDE WALLS, NEVER over the top. Use no foil/cardboard. Weigh remaining solid ice, not whole cup or meltwater. Simulation data label exactly 教學用模擬資料，非學生實測. Student answers/dialogues must be labeled 自編示例; interfaces 操作示意 or 非實際介面. No time curve without time-series data. No lecturer portrait, fake QR code or unrelated lab equipment. Avoid tiny text. Show correct arrows and geometry. Keep one primary teaching task.",
+    "version": "2026-11-30-illustrated",
+    "necessary_scientific_relationships": "圖像須與核定文字及資料一致；科學示意不可冒充實測。"
+  },
+  {
+    "page": 16,
+    "title": "實作一：完成備課藍圖",
+    "purpose": "實作一：完成備課藍圖",
+    "approved_copy": "8分鐘：脈絡2、生成3、修改2、驗收1。\n交付：一個目標、一份證據、一個活動、一處修訂。",
+    "source_body": "8分鐘：填脈絡2分、生成3分、教師修改2分、同伴驗收1分。\n交付：一個目標、一份證據、一個可行活動、一處修訂。\n先查時間、材料與目標是否對齊。",
+    "sources": [
+      "S14"
+    ],
+    "visual": "一份保冰備課藍圖從鉛筆初稿到紅筆修訂再到驗收；上方四段操作時間各2、3、2、1分鐘，搭配真實工作紙與核對筆，無新題目。",
+    "allowed_numbers": [
+      "8",
+      "2",
+      "3",
+      "2",
+      "1"
+    ],
+    "forbidden": "新增數據、研究、題目、學生答案；無關器材；真假紀錄混淆",
+    "checks": [
+      "文字",
+      "數值與單位",
+      "科學關係",
+      "條件範圍",
+      "模擬與示例標示",
+      "可讀性",
+      "圖像與任務相關"
+    ],
+    "prompt": "Create ONE complete 16:9 Traditional Chinese professional workshop slide. Warm ivory, deep navy, teal and amber. Large clear high-contrast Chinese text. Meaningful scientific editorial illustration, not a generic text template.\nTITLE: 實作一：完成備課藍圖\nAPPROVED VISIBLE COPY:\n8分鐘：脈絡2、生成3、修改2、驗收1。\n交付：一個目標、一份證據、一個活動、一處修訂。\nVISUAL COMPOSITION:\n一份保冰備課藍圖從鉛筆初稿到紅筆修訂再到驗收；上方四段操作時間各2、3、2、1分鐘，搭配真實工作紙與核對筆，無新題目。\nNECESSARY RELATIONSHIPS:\n圖像須與核定文字及資料一致；科學示意不可冒充實測。\nFOOTER: AI教師工作流 · 錦湖國小 · 16\nNever print English instruction headings. Only approved visible copy and labels explicitly supplied in composition. No invented data, questions, worksheet text, quotes or student answers. Leave unknown fields blank. No numeric instrument readings unless supplied. Cups must be identical with identical clear lids; cotton and bubble wrap are cylindrical sleeves around OUTSIDE SIDE WALLS, NEVER over the top. Use no foil/cardboard. Weigh remaining solid ice, not whole cup or meltwater. Simulation data label exactly 教學用模擬資料，非學生實測. Student answers/dialogues must be labeled 自編示例; interfaces 操作示意 or 非實際介面. No time curve without time-series data. No lecturer portrait, fake QR code or unrelated lab equipment. Avoid tiny text. Show correct arrows and geometry. Keep one primary teaching task.",
+    "version": "2026-11-30-illustrated",
+    "necessary_scientific_relationships": "圖像須與核定文字及資料一致；科學示意不可冒充實測。"
+  },
+  {
+    "page": 17,
+    "title": "把好奇轉成可研究的問題",
+    "purpose": "把好奇轉成可研究的問題",
+    "approved_copy": "研究問題：同型杯、相同冰量與環境，\n三種包覆設計在20分鐘後剩多少冰？\n條件、指標與時間都要明確。",
+    "source_body": "「哪種材料最好？」範圍太大。\n改成：同型杯、相同冰量、相同環境下，三種包覆設計在20分鐘後剩多少冰？\n有比較條件、測量方法與時間，才能規劃測試。",
+    "sources": [
+      "S1",
+      "S2"
+    ],
+    "visual": "左側模糊問題「哪種材料最好？」經聚焦鏡轉為右側研究問題；下方三個同型塑膠杯依序為不包覆、單層白棉布、透明氣泡布。禁止鋁箔、紙杯套或第四種材料。",
+    "allowed_numbers": [
+      "20"
+    ],
+    "forbidden": "新增數據、研究、題目、學生答案；無關器材；真假紀錄混淆",
+    "checks": [
+      "文字",
+      "數值與單位",
+      "科學關係",
+      "條件範圍",
+      "模擬與示例標示",
+      "可讀性",
+      "圖像與任務相關"
+    ],
+    "prompt": "Create ONE complete 16:9 Traditional Chinese professional workshop slide. Warm ivory, deep navy, teal and amber. Large clear high-contrast Chinese text. Meaningful scientific editorial illustration, not a generic text template.\nTITLE: 把好奇轉成可研究的問題\nAPPROVED VISIBLE COPY:\n研究問題：同型杯、相同冰量與環境，\n三種包覆設計在20分鐘後剩多少冰？\n條件、指標與時間都要明確。\nVISUAL COMPOSITION:\n左側模糊問題「哪種材料最好？」經聚焦鏡轉為右側研究問題；下方三個同型塑膠杯依序為不包覆、單層白棉布、透明氣泡布。禁止鋁箔、紙杯套或第四種材料。\nNECESSARY RELATIONSHIPS:\n圖像須與核定文字及資料一致；科學示意不可冒充實測。\nFOOTER: AI教師工作流 · 錦湖國小 · 17\nNever print English instruction headings. Only approved visible copy and labels explicitly supplied in composition. No invented data, questions, worksheet text, quotes or student answers. Leave unknown fields blank. No numeric instrument readings unless supplied. Cups must be identical with identical clear lids; cotton and bubble wrap are cylindrical sleeves around OUTSIDE SIDE WALLS, NEVER over the top. Use no foil/cardboard. Weigh remaining solid ice, not whole cup or meltwater. Simulation data label exactly 教學用模擬資料，非學生實測. Student answers/dialogues must be labeled 自編示例; interfaces 操作示意 or 非實際介面. No time curve without time-series data. No lecturer portrait, fake QR code or unrelated lab equipment. Avoid tiny text. Show correct arrows and geometry. Keep one primary teaching task.",
+    "version": "2026-11-30-illustrated",
+    "necessary_scientific_relationships": "圖像須與核定文字及資料一致；科學示意不可冒充實測。"
+  },
+  {
+    "page": 18,
+    "title": "變因寫到可操作的程度",
+    "purpose": "變因寫到可操作的程度",
+    "approved_copy": "改變：三種指定包覆設計\n測量：20分鐘剩餘冰塊質量，單位g\n保持：杯型、冰量、杯蓋、環境與測量程序",
+    "source_body": "改變：三種指定包覆設計。\n測量：20分鐘剩餘冰塊質量，單位g。\n保持：杯型、初始冰量、杯蓋、放置處、取冰與瀝水程序。\n記錄：室溫、位置、時間偏差。",
+    "sources": [
+      "S1",
+      "S2"
+    ],
+    "visual": "放大一個透明塑膠冰杯的分解示意：同款杯蓋、杯內冰、杯外包覆；外側的棉布與氣泡布選項清楚，不包覆為裸杯。各標註對應改變、測量與保持，不能暗示兩材料相同厚度。",
+    "allowed_numbers": [
+      "20"
+    ],
+    "forbidden": "新增數據、研究、題目、學生答案；無關器材；真假紀錄混淆",
+    "checks": [
+      "文字",
+      "數值與單位",
+      "科學關係",
+      "條件範圍",
+      "模擬與示例標示",
+      "可讀性",
+      "圖像與任務相關"
+    ],
+    "prompt": "Create ONE complete 16:9 Traditional Chinese professional workshop slide. Warm ivory, deep navy, teal and amber. Large clear high-contrast Chinese text. Meaningful scientific editorial illustration, not a generic text template.\nTITLE: 變因寫到可操作的程度\nAPPROVED VISIBLE COPY:\n改變：三種指定包覆設計\n測量：20分鐘剩餘冰塊質量，單位g\n保持：杯型、冰量、杯蓋、環境與測量程序\nVISUAL COMPOSITION:\n放大一個透明塑膠冰杯的分解示意：同款杯蓋、杯內冰、杯外包覆；外側的棉布與氣泡布選項清楚，不包覆為裸杯。各標註對應改變、測量與保持，不能暗示兩材料相同厚度。\nNECESSARY RELATIONSHIPS:\n圖像須與核定文字及資料一致；科學示意不可冒充實測。\nFOOTER: AI教師工作流 · 錦湖國小 · 18\nNever print English instruction headings. Only approved visible copy and labels explicitly supplied in composition. No invented data, questions, worksheet text, quotes or student answers. Leave unknown fields blank. No numeric instrument readings unless supplied. Cups must be identical with identical clear lids; cotton and bubble wrap are cylindrical sleeves around OUTSIDE SIDE WALLS, NEVER over the top. Use no foil/cardboard. Weigh remaining solid ice, not whole cup or meltwater. Simulation data label exactly 教學用模擬資料，非學生實測. Student answers/dialogues must be labeled 自編示例; interfaces 操作示意 or 非實際介面. No time curve without time-series data. No lecturer portrait, fake QR code or unrelated lab equipment. Avoid tiny text. Show correct arrows and geometry. Keep one primary teaching task.",
+    "version": "2026-11-30-illustrated",
+    "necessary_scientific_relationships": "圖像須與核定文字及資料一致；科學示意不可冒充實測。"
+  },
+  {
+    "page": 19,
+    "title": "這個比較哪裡不公平？",
+    "purpose": "這個比較哪裡不公平？",
+    "approved_copy": "刻意錯例：冰量不同、位置不同、測試時間不同。\n修正：相同初始質量、相近環境隨機排位、各組固定20分鐘。",
+    "source_body": "錯例：甲用大冰、乙用小冰；甲放陰影、乙放窗邊；結束時間不同。\n修正：初始質量相同、隨機安排位置、各組固定20分鐘。\n一次改多個條件，就難辨別原因。",
+    "sources": [
+      "S1"
+    ],
+    "visual": "上下錯誤與修正實驗對照；錯例一大一小冰杯、窗邊與陰影、不同計時；正例相同冰量兩杯、同環境隨機位置與20分鐘。無測量數據或新材料。",
+    "allowed_numbers": [
+      "20"
+    ],
+    "forbidden": "新增數據、研究、題目、學生答案；無關器材；真假紀錄混淆",
+    "checks": [
+      "文字",
+      "數值與單位",
+      "科學關係",
+      "條件範圍",
+      "模擬與示例標示",
+      "可讀性",
+      "圖像與任務相關"
+    ],
+    "prompt": "Create ONE complete 16:9 Traditional Chinese professional workshop slide. Warm ivory, deep navy, teal and amber. Large clear high-contrast Chinese text. Meaningful scientific editorial illustration, not a generic text template.\nTITLE: 這個比較哪裡不公平？\nAPPROVED VISIBLE COPY:\n刻意錯例：冰量不同、位置不同、測試時間不同。\n修正：相同初始質量、相近環境隨機排位、各組固定20分鐘。\nVISUAL COMPOSITION:\n上下錯誤與修正實驗對照；錯例一大一小冰杯、窗邊與陰影、不同計時；正例相同冰量兩杯、同環境隨機位置與20分鐘。無測量數據或新材料。\nNECESSARY RELATIONSHIPS:\n圖像須與核定文字及資料一致；科學示意不可冒充實測。\nFOOTER: AI教師工作流 · 錦湖國小 · 19\nNever print English instruction headings. Only approved visible copy and labels explicitly supplied in composition. No invented data, questions, worksheet text, quotes or student answers. Leave unknown fields blank. No numeric instrument readings unless supplied. Cups must be identical with identical clear lids; cotton and bubble wrap are cylindrical sleeves around OUTSIDE SIDE WALLS, NEVER over the top. Use no foil/cardboard. Weigh remaining solid ice, not whole cup or meltwater. Simulation data label exactly 教學用模擬資料，非學生實測. Student answers/dialogues must be labeled 自編示例; interfaces 操作示意 or 非實際介面. No time curve without time-series data. No lecturer portrait, fake QR code or unrelated lab equipment. Avoid tiny text. Show correct arrows and geometry. Keep one primary teaching task.",
+    "version": "2026-11-30-illustrated",
+    "necessary_scientific_relationships": "圖像須與核定文字及資料一致；科學示意不可冒充實測。"
+  },
+  {
+    "page": 20,
+    "title": "測量前先定義「保冰」",
+    "purpose": "測量前先定義「保冰」",
+    "approved_copy": "初始30.0 g，20分鐘後秤剩餘固態冰。\n同款篩網瀝水5秒，再秤量。\n整杯冰水總質量不能代替剩冰。",
+    "source_body": "本例：初始冰塊30.0 g，20分鐘後秤剩餘固態冰。\n用相同篩網瀝水5秒，移到已歸零秤盤。\n剩冰越多，這次測試的保冰表現越好。\n杯子加水總質量不能代替剩冰質量。",
+    "sources": [
+      "S2"
+    ],
+    "visual": "已驗收測量程序圖，沿用。時間圖示採沙漏，核定標籤「等待20分鐘」，不使用鐘面刻度。",
+    "allowed_numbers": [
+      "30.0",
+      "20",
+      "5"
+    ],
+    "forbidden": "新增數據、研究、題目、學生答案；無關器材；真假紀錄混淆",
+    "checks": [
+      "文字",
+      "數值與單位",
+      "科學關係",
+      "條件範圍",
+      "模擬與示例標示",
+      "可讀性",
+      "圖像與任務相關"
+    ],
+    "prompt": "Create ONE complete 16:9 Traditional Chinese professional workshop slide. Warm ivory, deep navy, teal and amber. Large clear high-contrast Chinese text. Meaningful scientific editorial illustration, not a generic text template.\nTITLE: 測量前先定義「保冰」\nAPPROVED VISIBLE COPY:\n初始30.0 g，20分鐘後秤剩餘固態冰。\n同款篩網瀝水5秒，再秤量。\n整杯冰水總質量不能代替剩冰。\nVISUAL COMPOSITION:\n已驗收測量程序圖，沿用。\nNECESSARY RELATIONSHIPS:\n圖像須與核定文字及資料一致；科學示意不可冒充實測。\nFOOTER: AI教師工作流 · 錦湖國小 · 20\nNever print English instruction headings. Only approved visible copy and labels explicitly supplied in composition. No invented data, questions, worksheet text, quotes or student answers. Leave unknown fields blank. No numeric instrument readings unless supplied. Cups must be identical with identical clear lids; cotton and bubble wrap are cylindrical sleeves around OUTSIDE SIDE WALLS, NEVER over the top. Use no foil/cardboard. Weigh remaining solid ice, not whole cup or meltwater. Simulation data label exactly 教學用模擬資料，非學生實測. Student answers/dialogues must be labeled 自編示例; interfaces 操作示意 or 非實際介面. No time curve without time-series data. No lecturer portrait, fake QR code or unrelated lab equipment. Avoid tiny text. Show correct arrows and geometry. Keep one primary teaching task.\nThe time icon must be an hourglass labeled 等待20分鐘, not a stopwatch face.",
+    "version": "2026-11-30-illustrated",
+    "necessary_scientific_relationships": "圖像須與核定文字及資料一致；科學示意不可冒充實測。"
+  },
+  {
+    "page": 21,
+    "title": "三次結果全部留下",
+    "purpose": "三次結果全部留下",
+    "approved_copy": "每種設計三個平行樣本。\n保留全部結果、組別與位置。\n異常先查原因，不挑選符合預期的數據。",
+    "source_body": "每種設計三個平行樣本，標出組別與位置。\n先檢查原始紀錄，再計算平均與最小、最大值。\n數據異常先查原因；保留原值及處理理由。\n不可只留下符合預期的結果。",
+    "sources": [
+      "S1"
+    ],
+    "visual": "九個相同塑膠冰杯分三組：三裸杯、三白棉布杯、三透明氣泡布杯；連到三組空白原始紀錄。用單一紀錄旁的放大鏡表達保留異常，不用試管代替冰杯。",
+    "allowed_numbers": [],
+    "forbidden": "新增數據、研究、題目、學生答案；無關器材；真假紀錄混淆",
+    "checks": [
+      "文字",
+      "數值與單位",
+      "科學關係",
+      "條件範圍",
+      "模擬與示例標示",
+      "可讀性",
+      "圖像與任務相關"
+    ],
+    "prompt": "Create ONE complete 16:9 Traditional Chinese professional workshop slide. Warm ivory, deep navy, teal and amber. Large clear high-contrast Chinese text. Meaningful scientific editorial illustration, not a generic text template.\nTITLE: 三次結果全部留下\nAPPROVED VISIBLE COPY:\n每種設計三個平行樣本。\n保留全部結果、組別與位置。\n異常先查原因，不挑選符合預期的數據。\nVISUAL COMPOSITION:\n九個相同塑膠冰杯分三組：三裸杯、三白棉布杯、三透明氣泡布杯；連到三組空白原始紀錄。用單一紀錄旁的放大鏡表達保留異常，不用試管代替冰杯。\nNECESSARY RELATIONSHIPS:\n圖像須與核定文字及資料一致；科學示意不可冒充實測。\nFOOTER: AI教師工作流 · 錦湖國小 · 21\nNever print English instruction headings. Only approved visible copy and labels explicitly supplied in composition. No invented data, questions, worksheet text, quotes or student answers. Leave unknown fields blank. No numeric instrument readings unless supplied. Cups must be identical with identical clear lids; cotton and bubble wrap are cylindrical sleeves around OUTSIDE SIDE WALLS, NEVER over the top. Use no foil/cardboard. Weigh remaining solid ice, not whole cup or meltwater. Simulation data label exactly 教學用模擬資料，非學生實測. Student answers/dialogues must be labeled 自編示例; interfaces 操作示意 or 非實際介面. No time curve without time-series data. No lecturer portrait, fake QR code or unrelated lab equipment. Avoid tiny text. Show correct arrows and geometry. Keep one primary teaching task.",
+    "version": "2026-11-30-illustrated",
+    "necessary_scientific_relationships": "圖像須與核定文字及資料一致；科學示意不可冒充實測。"
+  },
+  {
+    "page": 22,
+    "title": "學習單留下完整推理路徑",
+    "purpose": "學習單留下完整推理路徑",
+    "approved_copy": "問題與預測 → 方法與變因\n完整記錄 → 證據與解釋\n限制、修訂與下一步",
+    "source_body": "我的問題與預測。\n我改變什麼、保持什麼。\n我如何量測並記錄全部結果。\n我用哪些數據提出解釋。\n我還不能確定什麼，下次怎麼查？",
+    "sources": [
+      "S1",
+      "S6"
+    ],
+    "visual": "俯視一張探究學習單，六段核定流程依序連起；每段是能理解的手繪圖像：問號冰杯、比較設計、秤量、資料紙、證據色筆、下一次測試。不可新增答案或數據。所有杯蓋相同；棉布和氣泡布只包杯身外側，不蓋杯口；若有秤量圖，只秤瀝水後剩餘固態冰，不秤整杯或剩餘水。",
+    "allowed_numbers": [],
+    "forbidden": "新增數據、研究、題目、學生答案；無關器材；真假紀錄混淆",
+    "checks": [
+      "文字",
+      "數值與單位",
+      "科學關係",
+      "條件範圍",
+      "模擬與示例標示",
+      "可讀性",
+      "圖像與任務相關"
+    ],
+    "prompt": "Create ONE complete 16:9 Traditional Chinese professional workshop slide. Warm ivory, deep navy, teal and amber. Large clear high-contrast Chinese text. Meaningful scientific editorial illustration, not a generic text template.\nTITLE: 學習單留下完整推理路徑\nAPPROVED VISIBLE COPY:\n問題與預測 → 方法與變因\n完整記錄 → 證據與解釋\n限制、修訂與下一步\nVISUAL COMPOSITION:\n俯視一張探究學習單，六段核定流程依序連起；每段是能理解的手繪圖像：問號冰杯、比較設計、秤量、資料紙、證據色筆、下一次測試。不可新增答案或數據。所有杯蓋相同；棉布和氣泡布只包杯身外側，不蓋杯口；若有秤量圖，只秤瀝水後剩餘固態冰，不秤整杯或剩餘水。\nNECESSARY RELATIONSHIPS:\n圖像須與核定文字及資料一致；科學示意不可冒充實測。\nFOOTER: AI教師工作流 · 錦湖國小 · 22\nNever print English instruction headings. Only approved visible copy and labels explicitly supplied in composition. No invented data, questions, worksheet text, quotes or student answers. Leave unknown fields blank. No numeric instrument readings unless supplied. Cups must be identical with identical clear lids; cotton and bubble wrap are cylindrical sleeves around OUTSIDE SIDE WALLS, NEVER over the top. Use no foil/cardboard. Weigh remaining solid ice, not whole cup or meltwater. Simulation data label exactly 教學用模擬資料，非學生實測. Student answers/dialogues must be labeled 自編示例; interfaces 操作示意 or 非實際介面. No time curve without time-series data. No lecturer portrait, fake QR code or unrelated lab equipment. Avoid tiny text. Show correct arrows and geometry. Keep one primary teaching task.",
+    "version": "2026-11-30-illustrated",
+    "necessary_scientific_relationships": "圖像須與核定文字及資料一致；科學示意不可冒充實測。"
+  },
+  {
+    "page": 23,
+    "title": "同一組資料，用表與圖核對",
+    "purpose": "同一組資料，用表與圖核對",
+    "approved_copy": "20分鐘剩冰，單位g：\n不包覆17、18、19，平均18\n棉布22、23、24，平均23\n氣泡布24、25、26，平均25\n教學用模擬資料，非學生實測",
+    "source_body": "20分鐘剩冰：不包覆17、18、19 g；棉布22、23、24 g；氣泡布24、25、26 g。\n平均18、23、25 g。\n教學用模擬資料，非學生實測。",
+    "sources": [
+      "S2"
+    ],
+    "visual": "大幅可讀表格，三列設計、三次原值與平均；旁以三杯等比例示意連結資料意義。不畫時間曲線、不新增數字，不用立體柱狀圖。所有杯蓋相同；棉布和氣泡布只包杯身外側，不蓋杯口；若有秤量圖，只秤瀝水後剩餘固態冰，不秤整杯或剩餘水。",
+    "allowed_numbers": [
+      "20",
+      "17",
+      "18",
+      "19",
+      "18",
+      "22",
+      "23",
+      "24",
+      "23",
+      "24",
+      "25",
+      "26",
+      "25"
+    ],
+    "forbidden": "新增數據、研究、題目、學生答案；無關器材；真假紀錄混淆",
+    "checks": [
+      "文字",
+      "數值與單位",
+      "科學關係",
+      "條件範圍",
+      "模擬與示例標示",
+      "可讀性",
+      "圖像與任務相關"
+    ],
+    "prompt": "Create ONE complete 16:9 Traditional Chinese professional workshop slide. Warm ivory, deep navy, teal and amber. Large clear high-contrast Chinese text. Meaningful scientific editorial illustration, not a generic text template.\nTITLE: 同一組資料，用表與圖核對\nAPPROVED VISIBLE COPY:\n20分鐘剩冰，單位g：\n不包覆17、18、19，平均18\n棉布22、23、24，平均23\n氣泡布24、25、26，平均25\n教學用模擬資料，非學生實測\nVISUAL COMPOSITION:\n大幅可讀表格，三列設計、三次原值與平均；旁以三杯等比例示意連結資料意義。不畫時間曲線、不新增數字，不用立體柱狀圖。所有杯蓋相同；棉布和氣泡布只包杯身外側，不蓋杯口；若有秤量圖，只秤瀝水後剩餘固態冰，不秤整杯或剩餘水。\nNECESSARY RELATIONSHIPS:\n圖像須與核定文字及資料一致；科學示意不可冒充實測。\nFOOTER: AI教師工作流 · 錦湖國小 · 23\nNever print English instruction headings. Only approved visible copy and labels explicitly supplied in composition. No invented data, questions, worksheet text, quotes or student answers. Leave unknown fields blank. No numeric instrument readings unless supplied. Cups must be identical with identical clear lids; cotton and bubble wrap are cylindrical sleeves around OUTSIDE SIDE WALLS, NEVER over the top. Use no foil/cardboard. Weigh remaining solid ice, not whole cup or meltwater. Simulation data label exactly 教學用模擬資料，非學生實測. Student answers/dialogues must be labeled 自編示例; interfaces 操作示意 or 非實際介面. No time curve without time-series data. No lecturer portrait, fake QR code or unrelated lab equipment. Avoid tiny text. Show correct arrows and geometry. Keep one primary teaching task.",
+    "version": "2026-11-30-illustrated",
+    "necessary_scientific_relationships": "圖像須與核定文字及資料一致；科學示意不可冒充實測。"
+  },
+  {
+    "page": 24,
+    "title": "AI整理資料後，老師重算",
+    "purpose": "AI整理資料後，老師重算",
+    "approved_copy": "人工重算：\n不包覆平均18 g；棉布23 g；氣泡布25 g。\n氣泡布與不包覆平均差7 g。\n教學用模擬資料，非學生實測",
+    "source_body": "請保留九筆原值、處理名稱與單位；計算平均、範圍與差值。\n不補資料，不把模擬稱為實測。\n人工核對：18、23、25 g；氣泡布與不包覆平均差7 g。\n完整提示詞見P03。",
+    "sources": [
+      "S14"
+    ],
+    "visual": "資料紙與手算校核放大，僅放兩個核定算式：(24+25+26)÷3=25；25−18=7。三設計均值18、23、25各正確對應，不畫別的原始表或範圍數字。",
+    "allowed_numbers": [
+      "18",
+      "23",
+      "25",
+      "7"
+    ],
+    "forbidden": "新增數據、研究、題目、學生答案；無關器材；真假紀錄混淆",
+    "checks": [
+      "文字",
+      "數值與單位",
+      "科學關係",
+      "條件範圍",
+      "模擬與示例標示",
+      "可讀性",
+      "圖像與任務相關"
+    ],
+    "prompt": "Create ONE complete 16:9 Traditional Chinese professional workshop slide. Warm ivory, deep navy, teal and amber. Large clear high-contrast Chinese text. Meaningful scientific editorial illustration, not a generic text template.\nTITLE: AI整理資料後，老師重算\nAPPROVED VISIBLE COPY:\n人工重算：\n不包覆平均18 g；棉布23 g；氣泡布25 g。\n氣泡布與不包覆平均差7 g。\n教學用模擬資料，非學生實測\nVISUAL COMPOSITION:\n資料紙與手算校核放大，僅放兩個核定算式：(24+25+26)÷3=25；25−18=7。三設計均值18、23、25各正確對應，不畫別的原始表或範圍數字。\nNECESSARY RELATIONSHIPS:\n圖像須與核定文字及資料一致；科學示意不可冒充實測。\nFOOTER: AI教師工作流 · 錦湖國小 · 24\nNever print English instruction headings. Only approved visible copy and labels explicitly supplied in composition. No invented data, questions, worksheet text, quotes or student answers. Leave unknown fields blank. No numeric instrument readings unless supplied. Cups must be identical with identical clear lids; cotton and bubble wrap are cylindrical sleeves around OUTSIDE SIDE WALLS, NEVER over the top. Use no foil/cardboard. Weigh remaining solid ice, not whole cup or meltwater. Simulation data label exactly 教學用模擬資料，非學生實測. Student answers/dialogues must be labeled 自編示例; interfaces 操作示意 or 非實際介面. No time curve without time-series data. No lecturer portrait, fake QR code or unrelated lab equipment. Avoid tiny text. Show correct arrows and geometry. Keep one primary teaching task.",
+    "version": "2026-11-30-illustrated",
+    "necessary_scientific_relationships": "圖像須與核定文字及資料一致；科學示意不可冒充實測。"
+  },
+  {
+    "page": 25,
+    "title": "CER讓解釋有結構",
+    "purpose": "CER讓解釋有結構",
+    "approved_copy": "C：回答問題，交代範圍\nE：選擇相關觀察與數據\nR：解釋證據為何支持主張\nL：指出限制與其他解釋",
+    "source_body": "C主張：回答研究問題，交代範圍。\nE證據：選擇相關觀察與數據。\nR推理：說明這些證據為何支持主張。\n限制：指出尚未排除的條件或其他解釋。",
+    "sources": [
+      "S6"
+    ],
+    "visual": "像科學論證解剖圖，主張旗幟以兩條證據支柱支撐，再以概念橋樑連結；限制為外框邊界。四個核定句分別標到相應結構，不能只有四張文字卡。",
+    "allowed_numbers": [],
+    "forbidden": "新增數據、研究、題目、學生答案；無關器材；真假紀錄混淆",
+    "checks": [
+      "文字",
+      "數值與單位",
+      "科學關係",
+      "條件範圍",
+      "模擬與示例標示",
+      "可讀性",
+      "圖像與任務相關"
+    ],
+    "prompt": "Create ONE complete 16:9 Traditional Chinese professional workshop slide. Warm ivory, deep navy, teal and amber. Large clear high-contrast Chinese text. Meaningful scientific editorial illustration, not a generic text template.\nTITLE: CER讓解釋有結構\nAPPROVED VISIBLE COPY:\nC：回答問題，交代範圍\nE：選擇相關觀察與數據\nR：解釋證據為何支持主張\nL：指出限制與其他解釋\nVISUAL COMPOSITION:\n像科學論證解剖圖，主張旗幟以兩條證據支柱支撐，再以概念橋樑連結；限制為外框邊界。四個核定句分別標到相應結構，不能只有四張文字卡。\nNECESSARY RELATIONSHIPS:\n圖像須與核定文字及資料一致；科學示意不可冒充實測。\nFOOTER: AI教師工作流 · 錦湖國小 · 25\nNever print English instruction headings. Only approved visible copy and labels explicitly supplied in composition. No invented data, questions, worksheet text, quotes or student answers. Leave unknown fields blank. No numeric instrument readings unless supplied. Cups must be identical with identical clear lids; cotton and bubble wrap are cylindrical sleeves around OUTSIDE SIDE WALLS, NEVER over the top. Use no foil/cardboard. Weigh remaining solid ice, not whole cup or meltwater. Simulation data label exactly 教學用模擬資料，非學生實測. Student answers/dialogues must be labeled 自編示例; interfaces 操作示意 or 非實際介面. No time curve without time-series data. No lecturer portrait, fake QR code or unrelated lab equipment. Avoid tiny text. Show correct arrows and geometry. Keep one primary teaching task.",
+    "version": "2026-11-30-illustrated",
+    "necessary_scientific_relationships": "圖像須與核定文字及資料一致；科學示意不可冒充實測。"
+  },
+  {
+    "page": 26,
+    "title": "從「感覺很保冷」改成有證據",
+    "purpose": "從「感覺很保冷」改成有證據",
+    "approved_copy": "弱例與改善版：用比較數據取代外觀印象。\n指定條件下，平均剩冰25、23、18 g。\n教學用模擬資料，非學生實測",
+    "source_body": "弱例：氣泡布最好，因為看起來很厚。\n改善：本模擬中氣泡布平均剩25 g，高於棉布23 g與不包覆18 g；較多剩冰顯示這個設計在20分鐘內減緩融化。\n機制仍需概念與方法檢查。",
+    "sources": [
+      "S2",
+      "S6"
+    ],
+    "visual": "已驗收CER修訂頁，沿用。",
+    "allowed_numbers": [
+      "25",
+      "23",
+      "18"
+    ],
+    "forbidden": "新增數據、研究、題目、學生答案；無關器材；真假紀錄混淆",
+    "checks": [
+      "文字",
+      "數值與單位",
+      "科學關係",
+      "條件範圍",
+      "模擬與示例標示",
+      "可讀性",
+      "圖像與任務相關"
+    ],
+    "prompt": "Create ONE complete 16:9 Traditional Chinese professional workshop slide. Warm ivory, deep navy, teal and amber. Large clear high-contrast Chinese text. Meaningful scientific editorial illustration, not a generic text template.\nTITLE: 從「感覺很保冷」改成有證據\nAPPROVED VISIBLE COPY:\n弱例與改善版：用比較數據取代外觀印象。\n指定條件下，平均剩冰25、23、18 g。\n教學用模擬資料，非學生實測\nVISUAL COMPOSITION:\n已驗收CER修訂頁，沿用。\nNECESSARY RELATIONSHIPS:\n圖像須與核定文字及資料一致；科學示意不可冒充實測。\nFOOTER: AI教師工作流 · 錦湖國小 · 26\nNever print English instruction headings. Only approved visible copy and labels explicitly supplied in composition. No invented data, questions, worksheet text, quotes or student answers. Leave unknown fields blank. No numeric instrument readings unless supplied. Cups must be identical with identical clear lids; cotton and bubble wrap are cylindrical sleeves around OUTSIDE SIDE WALLS, NEVER over the top. Use no foil/cardboard. Weigh remaining solid ice, not whole cup or meltwater. Simulation data label exactly 教學用模擬資料，非學生實測. Student answers/dialogues must be labeled 自編示例; interfaces 操作示意 or 非實際介面. No time curve without time-series data. No lecturer portrait, fake QR code or unrelated lab equipment. Avoid tiny text. Show correct arrows and geometry. Keep one primary teaching task.",
+    "version": "2026-11-30-illustrated",
+    "necessary_scientific_relationships": "圖像須與核定文字及資料一致；科學示意不可冒充實測。"
+  },
+  {
+    "page": 27,
+    "title": "證據要相關，也要足夠",
+    "purpose": "證據要相關，也要足夠",
+    "approved_copy": "外觀漂亮：不回答保冰表現。\n只挑26 g：未呈現全部重複。\n比較24、25、26 g與其他設計的結果。\n教學用模擬資料，非學生實測",
+    "source_body": "「氣泡布很漂亮」不回答保冰表現。\n「第一次26 g」未呈現全部重複。\n24、25、26 g與其他設計的結果，才讓比較可檢查。\n觀察、數據與來源分別標清。",
+    "sources": [
+      "S6"
+    ],
+    "visual": "三張證據卡分類：外觀圖、單一26 g紀錄、三個樣本24/25/26 g。後者連到比較放大鏡。任何顯示的時間必須20分鐘；禁止60分鐘，禁止新增其他材料或數據。24、25、26g均為氣泡布的三個平行樣本，三杯都要包氣泡布，不能畫成三種不同材料。",
+    "allowed_numbers": [
+      "26",
+      "24",
+      "25",
+      "26"
+    ],
+    "forbidden": "新增數據、研究、題目、學生答案；無關器材；真假紀錄混淆",
+    "checks": [
+      "文字",
+      "數值與單位",
+      "科學關係",
+      "條件範圍",
+      "模擬與示例標示",
+      "可讀性",
+      "圖像與任務相關"
+    ],
+    "prompt": "Create ONE complete 16:9 Traditional Chinese professional workshop slide. Warm ivory, deep navy, teal and amber. Large clear high-contrast Chinese text. Meaningful scientific editorial illustration, not a generic text template.\nTITLE: 證據要相關，也要足夠\nAPPROVED VISIBLE COPY:\n外觀漂亮：不回答保冰表現。\n只挑26 g：未呈現全部重複。\n比較24、25、26 g與其他設計的結果。\n教學用模擬資料，非學生實測\nVISUAL COMPOSITION:\n三張證據卡分類：外觀圖、單一26 g紀錄、三個樣本24/25/26 g。後者連到比較放大鏡。任何顯示的時間必須20分鐘；禁止60分鐘，禁止新增其他材料或數據。24、25、26g均為氣泡布的三個平行樣本，三杯都要包氣泡布，不能畫成三種不同材料。\nNECESSARY RELATIONSHIPS:\n圖像須與核定文字及資料一致；科學示意不可冒充實測。\nFOOTER: AI教師工作流 · 錦湖國小 · 27\nNever print English instruction headings. Only approved visible copy and labels explicitly supplied in composition. No invented data, questions, worksheet text, quotes or student answers. Leave unknown fields blank. No numeric instrument readings unless supplied. Cups must be identical with identical clear lids; cotton and bubble wrap are cylindrical sleeves around OUTSIDE SIDE WALLS, NEVER over the top. Use no foil/cardboard. Weigh remaining solid ice, not whole cup or meltwater. Simulation data label exactly 教學用模擬資料，非學生實測. Student answers/dialogues must be labeled 自編示例; interfaces 操作示意 or 非實際介面. No time curve without time-series data. No lecturer portrait, fake QR code or unrelated lab equipment. Avoid tiny text. Show correct arrows and geometry. Keep one primary teaching task.",
+    "version": "2026-11-30-illustrated",
+    "necessary_scientific_relationships": "圖像須與核定文字及資料一致；科學示意不可冒充實測。"
+  },
+  {
+    "page": 28,
+    "title": "推理說明數據為何有意義",
+    "purpose": "推理說明數據為何有意義",
+    "approved_copy": "環境較暖，熱傳向冰。\n冰吸熱而融化。\n相同起始量與時間，剩冰較多與較少融化一致。\n不能單靠剩冰分開三種熱傳的貢獻。",
+    "source_body": "周圍比冰溫暖，冰從環境吸收熱而融化。\n相同初始質量與時間下，剩冰較多與較少融化一致。\n這支持該包覆設計減緩整體熱傳的解釋；不能單靠剩冰分辨傳導、對流與輻射各占多少。",
+    "sources": [
+      "S2"
+    ],
+    "visual": "核心大圖為環境的暖色熱流箭頭向杯內冰傳入；包覆形成阻隔，但仍有熱流，不畫冷向外跑。下方將較多剩冰連到較少融化的推理，無額外數字。",
+    "allowed_numbers": [],
+    "forbidden": "新增數據、研究、題目、學生答案；無關器材；真假紀錄混淆",
+    "checks": [
+      "文字",
+      "數值與單位",
+      "科學關係",
+      "條件範圍",
+      "模擬與示例標示",
+      "可讀性",
+      "圖像與任務相關"
+    ],
+    "prompt": "Create ONE complete 16:9 Traditional Chinese professional workshop slide. Warm ivory, deep navy, teal and amber. Large clear high-contrast Chinese text. Meaningful scientific editorial illustration, not a generic text template.\nTITLE: 推理說明數據為何有意義\nAPPROVED VISIBLE COPY:\n環境較暖，熱傳向冰。\n冰吸熱而融化。\n相同起始量與時間，剩冰較多與較少融化一致。\n不能單靠剩冰分開三種熱傳的貢獻。\nVISUAL COMPOSITION:\n核心大圖為環境的暖色熱流箭頭向杯內冰傳入；包覆形成阻隔，但仍有熱流，不畫冷向外跑。下方將較多剩冰連到較少融化的推理，無額外數字。\nNECESSARY RELATIONSHIPS:\n環境比冰溫暖時，淨熱傳由周圍傳向冰；冰吸熱融化。不能畫成冰向外放冷或淨熱流向外。\nFOOTER: AI教師工作流 · 錦湖國小 · 28\nNever print English instruction headings. Only approved visible copy and labels explicitly supplied in composition. No invented data, questions, worksheet text, quotes or student answers. Leave unknown fields blank. No numeric instrument readings unless supplied. Cups must be identical with identical clear lids; cotton and bubble wrap are cylindrical sleeves around OUTSIDE SIDE WALLS, NEVER over the top. Use no foil/cardboard. Weigh remaining solid ice, not whole cup or meltwater. Simulation data label exactly 教學用模擬資料，非學生實測. Student answers/dialogues must be labeled 自編示例; interfaces 操作示意 or 非實際介面. No time curve without time-series data. No lecturer portrait, fake QR code or unrelated lab equipment. Avoid tiny text. Show correct arrows and geometry. Keep one primary teaching task.",
+    "version": "2026-11-30-illustrated",
+    "necessary_scientific_relationships": "環境比冰溫暖時，淨熱傳由周圍傳向冰；冰吸熱融化。不能畫成冰向外放冷或淨熱流向外。"
+  },
+  {
+    "page": 29,
+    "title": "結論的範圍跟著證據走",
+    "purpose": "結論的範圍跟著證據走",
+    "approved_copy": "過度：氣泡布永遠最好。\n合宜：在這組指定條件的教學模擬中，氣泡布平均剩冰最多。\n換厚度、環境或時間，需重新測試。",
+    "source_body": "過度：氣泡布永遠是最好的保溫材料。\n合宜：本教學模擬中，指定杯型與包覆方式測20分鐘，氣泡布設計平均剩冰最多。\n換厚度、溫度或時間，需要重新測試。",
+    "sources": [
+      "S6"
+    ],
+    "visual": "研究結果被一個標有條件邊界的框包住，框外是不同厚度、太陽與陰影、計時器三個尚未測試的問號圖像。錯誤與合宜句清楚分區，不新增數據。所有杯蓋相同；棉布和氣泡布只包杯身外側，不蓋杯口；若有秤量圖，只秤瀝水後剩餘固態冰，不秤整杯或剩餘水。",
+    "allowed_numbers": [],
+    "forbidden": "新增數據、研究、題目、學生答案；無關器材；真假紀錄混淆",
+    "checks": [
+      "文字",
+      "數值與單位",
+      "科學關係",
+      "條件範圍",
+      "模擬與示例標示",
+      "可讀性",
+      "圖像與任務相關"
+    ],
+    "prompt": "Create ONE complete 16:9 Traditional Chinese professional workshop slide. Warm ivory, deep navy, teal and amber. Large clear high-contrast Chinese text. Meaningful scientific editorial illustration, not a generic text template.\nTITLE: 結論的範圍跟著證據走\nAPPROVED VISIBLE COPY:\n過度：氣泡布永遠最好。\n合宜：在這組指定條件的教學模擬中，氣泡布平均剩冰最多。\n換厚度、環境或時間，需重新測試。\nVISUAL COMPOSITION:\n研究結果被一個標有條件邊界的框包住，框外是不同厚度、太陽與陰影、計時器三個尚未測試的問號圖像。錯誤與合宜句清楚分區，不新增數據。所有杯蓋相同；棉布和氣泡布只包杯身外側，不蓋杯口；若有秤量圖，只秤瀝水後剩餘固態冰，不秤整杯或剩餘水。\nNECESSARY RELATIONSHIPS:\n圖像須與核定文字及資料一致；科學示意不可冒充實測。\nFOOTER: AI教師工作流 · 錦湖國小 · 29\nNever print English instruction headings. Only approved visible copy and labels explicitly supplied in composition. No invented data, questions, worksheet text, quotes or student answers. Leave unknown fields blank. No numeric instrument readings unless supplied. Cups must be identical with identical clear lids; cotton and bubble wrap are cylindrical sleeves around OUTSIDE SIDE WALLS, NEVER over the top. Use no foil/cardboard. Weigh remaining solid ice, not whole cup or meltwater. Simulation data label exactly 教學用模擬資料，非學生實測. Student answers/dialogues must be labeled 自編示例; interfaces 操作示意 or 非實際介面. No time curve without time-series data. No lecturer portrait, fake QR code or unrelated lab equipment. Avoid tiny text. Show correct arrows and geometry. Keep one primary teaching task.",
+    "version": "2026-11-30-illustrated",
+    "necessary_scientific_relationships": "圖像須與核定文字及資料一致；科學示意不可冒充實測。"
+  },
+  {
+    "page": 30,
+    "title": "用追問找出CER的缺口",
+    "purpose": "用追問找出CER的缺口",
+    "approved_copy": "缺資料：你用哪筆證據？\n缺推理：數據如何回答問題？\n概念錯：熱從哪裡傳到哪裡？\n外推過大：換條件還能使用嗎？",
+    "source_body": "只有主張：你用哪筆資料支持？\n只抄數字：這些數字如何回答問題？\n概念錯誤：熱從哪裡往哪裡傳？\n結論過大：換條件後還能直接使用嗎？",
+    "sources": [
+      "S6"
+    ],
+    "visual": "左方空白CER結構（C主張、E證據、R推理、L限制），不補寫學生答案；右方四個核定追問，底部杯身外包覆與向冰傳入的熱流。不要跨接問句與欄位的引線，以免錯配。",
+    "allowed_numbers": [],
+    "forbidden": "新增數據、研究、題目、學生答案；無關器材；真假紀錄混淆",
+    "checks": [
+      "文字",
+      "數值與單位",
+      "科學關係",
+      "條件範圍",
+      "模擬與示例標示",
+      "可讀性",
+      "圖像與任務相關"
+    ],
+    "prompt": "Create ONE complete 16:9 Traditional Chinese professional workshop slide. Warm ivory, deep navy, teal and amber. Large clear high-contrast Chinese text. Meaningful scientific editorial illustration, not a generic text template.\nTITLE: 用追問找出CER的缺口\nAPPROVED VISIBLE COPY:\n缺資料：你用哪筆證據？\n缺推理：數據如何回答問題？\n概念錯：熱從哪裡傳到哪裡？\n外推過大：換條件還能使用嗎？\nVISUAL COMPOSITION:\n左方空白CER結構（C主張、E證據、R推理、L限制），不補寫學生答案；右方四個核定追問，底部杯身外包覆與向冰傳入的熱流。不要跨接問句與欄位的引線，以免錯配。\nNECESSARY RELATIONSHIPS:\n圖像須與核定文字及資料一致；科學示意不可冒充實測。\nFOOTER: AI教師工作流 · 錦湖國小 · 30\nNever print English instruction headings. Only approved visible copy and labels explicitly supplied in composition. No invented data, questions, worksheet text, quotes or student answers. Leave unknown fields blank. No numeric instrument readings unless supplied. Cups must be identical with identical clear lids; cotton and bubble wrap are cylindrical sleeves around OUTSIDE SIDE WALLS, NEVER over the top. Use no foil/cardboard. Weigh remaining solid ice, not whole cup or meltwater. Simulation data label exactly 教學用模擬資料，非學生實測. Student answers/dialogues must be labeled 自編示例; interfaces 操作示意 or 非實際介面. No time curve without time-series data. No lecturer portrait, fake QR code or unrelated lab equipment. Avoid tiny text. Show correct arrows and geometry. Keep one primary teaching task.",
+    "version": "2026-11-30-illustrated",
+    "necessary_scientific_relationships": "圖像須與核定文字及資料一致；科學示意不可冒充實測。"
+  },
+  {
+    "page": 31,
+    "title": "CER評分看四個面向",
+    "purpose": "CER評分看四個面向",
+    "approved_copy": "C主張、E證據、R推理、L限制\n各0–3分，共12分。\n評分指向作品中的可觀察表現。\n完整規準見教師工具包。",
+    "source_body": "主張C、證據E、推理R、限制L，各0–3分，共12分。\n3分有完整且正確的可觀察表現；2分核心成立但有缺漏；1分只有片段；0分缺漏或根本不符。\n完整錨點見工具包。",
+    "sources": [
+      "S6"
+    ],
+    "visual": "一份CER作品紙旁有四把0、1、2、3刻度的評分尺，色筆從尺連到作品對應區。只放核定面向與刻度，不自行補四級描述或虛構作品答案。",
+    "allowed_numbers": [
+      "0",
+      "3",
+      "12"
+    ],
+    "forbidden": "新增數據、研究、題目、學生答案；無關器材；真假紀錄混淆",
+    "checks": [
+      "文字",
+      "數值與單位",
+      "科學關係",
+      "條件範圍",
+      "模擬與示例標示",
+      "可讀性",
+      "圖像與任務相關"
+    ],
+    "prompt": "Create ONE complete 16:9 Traditional Chinese professional workshop slide. Warm ivory, deep navy, teal and amber. Large clear high-contrast Chinese text. Meaningful scientific editorial illustration, not a generic text template.\nTITLE: CER評分看四個面向\nAPPROVED VISIBLE COPY:\nC主張、E證據、R推理、L限制\n各0–3分，共12分。\n評分指向作品中的可觀察表現。\n完整規準見教師工具包。\nVISUAL COMPOSITION:\n一份CER作品紙旁有四把0、1、2、3刻度的評分尺，色筆從尺連到作品對應區。只放核定面向與刻度，不自行補四級描述或虛構作品答案。\nNECESSARY RELATIONSHIPS:\n圖像須與核定文字及資料一致；科學示意不可冒充實測。\nFOOTER: AI教師工作流 · 錦湖國小 · 31\nNever print English instruction headings. Only approved visible copy and labels explicitly supplied in composition. No invented data, questions, worksheet text, quotes or student answers. Leave unknown fields blank. No numeric instrument readings unless supplied. Cups must be identical with identical clear lids; cotton and bubble wrap are cylindrical sleeves around OUTSIDE SIDE WALLS, NEVER over the top. Use no foil/cardboard. Weigh remaining solid ice, not whole cup or meltwater. Simulation data label exactly 教學用模擬資料，非學生實測. Student answers/dialogues must be labeled 自編示例; interfaces 操作示意 or 非實際介面. No time curve without time-series data. No lecturer portrait, fake QR code or unrelated lab equipment. Avoid tiny text. Show correct arrows and geometry. Keep one primary teaching task.",
+    "version": "2026-11-30-illustrated",
+    "necessary_scientific_relationships": "圖像須與核定文字及資料一致；科學示意不可冒充實測。"
+  },
+  {
+    "page": 32,
+    "title": "同一資料，可以有不同品質的解釋",
+    "purpose": "同一資料，可以有不同品質的解釋",
+    "approved_copy": "自編學生答案示例：\n甲：C1/E0/R0/L0＝1分\n乙：C2/E3/R1/L1＝7分\n丙：C3/E3/R3/L3＝12分\n先找原句證據，再給回饋。",
+    "source_body": "甲：氣泡布最好，因為它會製造冷。1/12。\n乙：本模擬氣泡布最好，平均25 g高於23、18 g。7/12。\n丙：條件、三次資料、熱傳推理與限制俱備。11/12。\n皆為自編學生答案示例。",
+    "sources": [
+      "S6"
+    ],
+    "visual": "三份作品由弱到完整的視覺對照；每份用C/E/R/L色塊表現組成並精確印分數。文字只用核定分數與面向，不能補未核定的學生原句。",
+    "allowed_numbers": [
+      "1",
+      "0",
+      "0",
+      "0",
+      "1",
+      "2",
+      "3",
+      "1",
+      "1",
+      "7",
+      "3",
+      "3",
+      "3",
+      "3",
+      "12"
+    ],
+    "forbidden": "新增數據、研究、題目、學生答案；無關器材；真假紀錄混淆",
+    "checks": [
+      "文字",
+      "數值與單位",
+      "科學關係",
+      "條件範圍",
+      "模擬與示例標示",
+      "可讀性",
+      "圖像與任務相關"
+    ],
+    "prompt": "Create ONE complete 16:9 Traditional Chinese professional workshop slide. Warm ivory, deep navy, teal and amber. Large clear high-contrast Chinese text. Meaningful scientific editorial illustration, not a generic text template.\nTITLE: 同一資料，可以有不同品質的解釋\nAPPROVED VISIBLE COPY:\n自編學生答案示例：\n甲：C1/E0/R0/L0＝1分\n乙：C2/E3/R1/L1＝7分\n丙：C3/E3/R3/L3＝12分\n先找原句證據，再給回饋。\nVISUAL COMPOSITION:\n三份作品由弱到完整的視覺對照；每份用C/E/R/L色塊表現組成並精確印分數。文字只用核定分數與面向，不能補未核定的學生原句。\nNECESSARY RELATIONSHIPS:\n圖像須與核定文字及資料一致；科學示意不可冒充實測。\nFOOTER: AI教師工作流 · 錦湖國小 · 32\nNever print English instruction headings. Only approved visible copy and labels explicitly supplied in composition. No invented data, questions, worksheet text, quotes or student answers. Leave unknown fields blank. No numeric instrument readings unless supplied. Cups must be identical with identical clear lids; cotton and bubble wrap are cylindrical sleeves around OUTSIDE SIDE WALLS, NEVER over the top. Use no foil/cardboard. Weigh remaining solid ice, not whole cup or meltwater. Simulation data label exactly 教學用模擬資料，非學生實測. Student answers/dialogues must be labeled 自編示例; interfaces 操作示意 or 非實際介面. No time curve without time-series data. No lecturer portrait, fake QR code or unrelated lab equipment. Avoid tiny text. Show correct arrows and geometry. Keep one primary teaching task.",
+    "version": "2026-11-30-illustrated",
+    "necessary_scientific_relationships": "圖像須與核定文字及資料一致；科學示意不可冒充實測。"
+  },
+  {
+    "page": 33,
+    "title": "AI教練先問，再等學生說",
+    "purpose": "AI教練先問，再等學生說",
+    "approved_copy": "自編示意對話：\n學生：氣泡布比較好。\nAI：哪個時間？請指出兩組數據。\n學生：20分鐘，平均25 g與18 g。\nAI：剩冰較多，和融化、熱傳有什麼關係？",
+    "source_body": "學生：氣泡布比較好。\nAI：你比較的是哪個時間？請指出兩組剩冰數據。\n學生：20分鐘，平均25 g和18 g。\nAI：剩冰較多，和融化、熱傳有什麼關係？",
+    "sources": [
+      "S6",
+      "S10"
+    ],
+    "visual": "四個清楚對話泡泡沿推理路徑排列，旁以學生資料選取的色筆連到兩個指定數值。註明「教師代理操作／教學用模擬資料，非學生實測」，不畫真實ChatGPT介面。",
+    "allowed_numbers": [
+      "20",
+      "25",
+      "18"
+    ],
+    "forbidden": "新增數據、研究、題目、學生答案；無關器材；真假紀錄混淆",
+    "checks": [
+      "文字",
+      "數值與單位",
+      "科學關係",
+      "條件範圍",
+      "模擬與示例標示",
+      "可讀性",
+      "圖像與任務相關"
+    ],
+    "prompt": "Create ONE complete 16:9 Traditional Chinese professional workshop slide. Warm ivory, deep navy, teal and amber. Large clear high-contrast Chinese text. Meaningful scientific editorial illustration, not a generic text template.\nTITLE: AI教練先問，再等學生說\nAPPROVED VISIBLE COPY:\n自編示意對話：\n學生：氣泡布比較好。\nAI：哪個時間？請指出兩組數據。\n學生：20分鐘，平均25 g與18 g。\nAI：剩冰較多，和融化、熱傳有什麼關係？\nVISUAL COMPOSITION:\n四個清楚對話泡泡沿推理路徑排列，旁以學生資料選取的色筆連到兩個指定數值。註明「教師代理操作／教學用模擬資料，非學生實測」，不畫真實ChatGPT介面。\nNECESSARY RELATIONSHIPS:\n圖像須與核定文字及資料一致；科學示意不可冒充實測。\nFOOTER: AI教師工作流 · 錦湖國小 · 33\nNever print English instruction headings. Only approved visible copy and labels explicitly supplied in composition. No invented data, questions, worksheet text, quotes or student answers. Leave unknown fields blank. No numeric instrument readings unless supplied. Cups must be identical with identical clear lids; cotton and bubble wrap are cylindrical sleeves around OUTSIDE SIDE WALLS, NEVER over the top. Use no foil/cardboard. Weigh remaining solid ice, not whole cup or meltwater. Simulation data label exactly 教學用模擬資料，非學生實測. Student answers/dialogues must be labeled 自編示例; interfaces 操作示意 or 非實際介面. No time curve without time-series data. No lecturer portrait, fake QR code or unrelated lab equipment. Avoid tiny text. Show correct arrows and geometry. Keep one primary teaching task.",
+    "version": "2026-11-30-illustrated",
+    "necessary_scientific_relationships": "圖像須與核定文字及資料一致；科學示意不可冒充實測。"
+  },
+  {
+    "page": 34,
+    "title": "實作二：寫一版，再改一版CER",
+    "purpose": "實作二：寫一版，再改一版CER",
+    "approved_copy": "8分鐘：選資料2、寫解釋3、自評2、修訂1。\n交付：原稿、C/E/R/L與一句實質修改。\n使用示例時標明：教學用模擬資料，非學生實測。",
+    "source_body": "8分鐘：選資料2分、寫解釋3分、規準自評2分、修訂1分。\n交付：原稿、C/E/R/L評分、一句實質修改。\n用示例資料時，標示「教學用模擬資料，非學生實測」。",
+    "sources": [
+      "S6"
+    ],
+    "visual": "學生CER手稿經四個操作站逐步改善，時間2、3、2、1精確，修改處用色筆表達新增證據與推理。只放核定字句，勿補長篇原稿。",
+    "allowed_numbers": [
+      "8",
+      "2",
+      "3",
+      "2",
+      "1"
+    ],
+    "forbidden": "新增數據、研究、題目、學生答案；無關器材；真假紀錄混淆",
+    "checks": [
+      "文字",
+      "數值與單位",
+      "科學關係",
+      "條件範圍",
+      "模擬與示例標示",
+      "可讀性",
+      "圖像與任務相關"
+    ],
+    "prompt": "Create ONE complete 16:9 Traditional Chinese professional workshop slide. Warm ivory, deep navy, teal and amber. Large clear high-contrast Chinese text. Meaningful scientific editorial illustration, not a generic text template.\nTITLE: 實作二：寫一版，再改一版CER\nAPPROVED VISIBLE COPY:\n8分鐘：選資料2、寫解釋3、自評2、修訂1。\n交付：原稿、C/E/R/L與一句實質修改。\n使用示例時標明：教學用模擬資料，非學生實測。\nVISUAL COMPOSITION:\n學生CER手稿經四個操作站逐步改善，時間2、3、2、1精確，修改處用色筆表達新增證據與推理。只放核定字句，勿補長篇原稿。\nNECESSARY RELATIONSHIPS:\n圖像須與核定文字及資料一致；科學示意不可冒充實測。\nFOOTER: AI教師工作流 · 錦湖國小 · 34\nNever print English instruction headings. Only approved visible copy and labels explicitly supplied in composition. No invented data, questions, worksheet text, quotes or student answers. Leave unknown fields blank. No numeric instrument readings unless supplied. Cups must be identical with identical clear lids; cotton and bubble wrap are cylindrical sleeves around OUTSIDE SIDE WALLS, NEVER over the top. Use no foil/cardboard. Weigh remaining solid ice, not whole cup or meltwater. Simulation data label exactly 教學用模擬資料，非學生實測. Student answers/dialogues must be labeled 自編示例; interfaces 操作示意 or 非實際介面. No time curve without time-series data. No lecturer portrait, fake QR code or unrelated lab equipment. Avoid tiny text. Show correct arrows and geometry. Keep one primary teaching task.",
+    "version": "2026-11-30-illustrated",
+    "necessary_scientific_relationships": "圖像須與核定文字及資料一致；科學示意不可冒充實測。"
+  },
+  {
+    "page": 35,
+    "title": "休息10分鐘",
+    "purpose": "休息10分鐘",
+    "approved_copy": "休息10分鐘\n14:45–14:55\n14:55回場，接著完成教材、查證與評量。",
+    "source_body": "14:45–14:55\n保留剛才的CER與備課藍圖。\n回來後把它們轉成教材、查證紀錄與評量。",
+    "sources": [
+      "S14"
+    ],
+    "visual": "安靜的冰杯探究工作桌，筆放在已收好的CER紙旁；中央巨大可讀回場時間14:55。不畫其他時間或時鐘指針，避免時間矛盾。",
+    "allowed_numbers": [
+      "10",
+      "14",
+      "45",
+      "14",
+      "55",
+      "14",
+      "55"
+    ],
+    "forbidden": "新增數據、研究、題目、學生答案；無關器材；真假紀錄混淆",
+    "checks": [
+      "文字",
+      "數值與單位",
+      "科學關係",
+      "條件範圍",
+      "模擬與示例標示",
+      "可讀性",
+      "圖像與任務相關"
+    ],
+    "prompt": "Create ONE complete 16:9 Traditional Chinese professional workshop slide. Warm ivory, deep navy, teal and amber. Large clear high-contrast Chinese text. Meaningful scientific editorial illustration, not a generic text template.\nTITLE: 休息10分鐘\nAPPROVED VISIBLE COPY:\n休息10分鐘\n14:45–14:55\n14:55回場，接著完成教材、查證與評量。\nVISUAL COMPOSITION:\n安靜的冰杯探究工作桌，筆放在已收好的CER紙旁；中央巨大可讀回場時間14:55。不畫其他時間或時鐘指針，避免時間矛盾。\nNECESSARY RELATIONSHIPS:\n圖像須與核定文字及資料一致；科學示意不可冒充實測。\nFOOTER: AI教師工作流 · 錦湖國小 · 35\nNever print English instruction headings. Only approved visible copy and labels explicitly supplied in composition. No invented data, questions, worksheet text, quotes or student answers. Leave unknown fields blank. No numeric instrument readings unless supplied. Cups must be identical with identical clear lids; cotton and bubble wrap are cylindrical sleeves around OUTSIDE SIDE WALLS, NEVER over the top. Use no foil/cardboard. Weigh remaining solid ice, not whole cup or meltwater. Simulation data label exactly 教學用模擬資料，非學生實測. Student answers/dialogues must be labeled 自編示例; interfaces 操作示意 or 非實際介面. No time curve without time-series data. No lecturer portrait, fake QR code or unrelated lab equipment. Avoid tiny text. Show correct arrows and geometry. Keep one primary teaching task.",
+    "version": "2026-11-30-illustrated",
+    "necessary_scientific_relationships": "圖像須與核定文字及資料一致；科學示意不可冒充實測。"
+  },
+  {
+    "page": 36,
+    "title": "同一內容，教師版與學生版不同",
+    "purpose": "同一內容，教師版與學生版不同",
+    "approved_copy": "教師版：方法限制、追問、答案與評分。\n學生版：任務、資料、作答空間與自檢。\n兩版數據與概念一致，學生版保留思考空間。",
+    "source_body": "教師版：方法限制、預期困難、追問與評分。\n學生版：任務、必要資料、作答空間與自檢。\n保留相同數據與概念；學生版不先放完整答案。",
+    "sources": [
+      "S14"
+    ],
+    "visual": "同一母稿分成教師與學生兩份實體學習單，教師版有已核定「答案／追問／限制」批註，學生版只留任務與空白作答線，色線表達共同資料。勿填新數字或答案。",
+    "allowed_numbers": [],
+    "forbidden": "新增數據、研究、題目、學生答案；無關器材；真假紀錄混淆",
+    "checks": [
+      "文字",
+      "數值與單位",
+      "科學關係",
+      "條件範圍",
+      "模擬與示例標示",
+      "可讀性",
+      "圖像與任務相關"
+    ],
+    "prompt": "Create ONE complete 16:9 Traditional Chinese professional workshop slide. Warm ivory, deep navy, teal and amber. Large clear high-contrast Chinese text. Meaningful scientific editorial illustration, not a generic text template.\nTITLE: 同一內容，教師版與學生版不同\nAPPROVED VISIBLE COPY:\n教師版：方法限制、追問、答案與評分。\n學生版：任務、資料、作答空間與自檢。\n兩版數據與概念一致，學生版保留思考空間。\nVISUAL COMPOSITION:\n同一母稿分成教師與學生兩份實體學習單，教師版有已核定「答案／追問／限制」批註，學生版只留任務與空白作答線，色線表達共同資料。勿填新數字或答案。\nNECESSARY RELATIONSHIPS:\n圖像須與核定文字及資料一致；科學示意不可冒充實測。\nFOOTER: AI教師工作流 · 錦湖國小 · 36\nNever print English instruction headings. Only approved visible copy and labels explicitly supplied in composition. No invented data, questions, worksheet text, quotes or student answers. Leave unknown fields blank. No numeric instrument readings unless supplied. Cups must be identical with identical clear lids; cotton and bubble wrap are cylindrical sleeves around OUTSIDE SIDE WALLS, NEVER over the top. Use no foil/cardboard. Weigh remaining solid ice, not whole cup or meltwater. Simulation data label exactly 教學用模擬資料，非學生實測. Student answers/dialogues must be labeled 自編示例; interfaces 操作示意 or 非實際介面. No time curve without time-series data. No lecturer portrait, fake QR code or unrelated lab equipment. Avoid tiny text. Show correct arrows and geometry. Keep one primary teaching task.",
+    "version": "2026-11-30-illustrated",
+    "necessary_scientific_relationships": "圖像須與核定文字及資料一致；科學示意不可冒充實測。"
+  },
+  {
+    "page": 37,
+    "title": "科學圖像先驗關係，再驗外觀",
+    "purpose": "科學圖像先驗關係，再驗外觀",
+    "approved_copy": "入射箭頭朝鏡面；反射箭頭離鏡面。\n法線垂直鏡面；兩角都從法線量起。\n圖為教學示意，不能代替觀察。",
+    "source_body": "光路檢查：入射箭頭朝鏡面，反射箭頭離鏡面；法線垂直鏡面；兩角均從法線量起。\n生成圖是教學示意，不是觀察證據。\n提示詞與驗圖表見P08。",
+    "sources": [
+      "S7"
+    ],
+    "visual": "唯一正確光路大圖：水平平面鏡，入射點垂直虛線法線；光由左上向入射點，再向右上離開，左右各與法線夾等角。核定標籤：入射光、反射光、法線、平面鏡、等角。角度不能從鏡面量起。不標示數值角度；法線垂直鏡面，兩角以法線為基準，入射朝鏡面、反射離鏡面。",
+    "allowed_numbers": [],
+    "forbidden": "新增數據、研究、題目、學生答案；無關器材；真假紀錄混淆",
+    "checks": [
+      "文字",
+      "數值與單位",
+      "科學關係",
+      "條件範圍",
+      "模擬與示例標示",
+      "可讀性",
+      "圖像與任務相關"
+    ],
+    "prompt": "Create ONE complete 16:9 Traditional Chinese professional workshop slide. Warm ivory, deep navy, teal and amber. Large clear high-contrast Chinese text. Meaningful scientific editorial illustration, not a generic text template.\nTITLE: 科學圖像先驗關係，再驗外觀\nAPPROVED VISIBLE COPY:\n入射箭頭朝鏡面；反射箭頭離鏡面。\n法線垂直鏡面；兩角都從法線量起。\n圖為教學示意，不能代替觀察。\nVISUAL COMPOSITION:\n唯一正確光路大圖：水平平面鏡，入射點垂直虛線法線；光由左上向入射點，再向右上離開，左右各與法線夾等角。核定標籤：入射光、反射光、法線、平面鏡、等角。角度不能從鏡面量起。不標示數值角度；法線垂直鏡面，兩角以法線為基準，入射朝鏡面、反射離鏡面。\nNECESSARY RELATIONSHIPS:\n圖像須與核定文字及資料一致；科學示意不可冒充實測。\nFOOTER: AI教師工作流 · 錦湖國小 · 37\nNever print English instruction headings. Only approved visible copy and labels explicitly supplied in composition. No invented data, questions, worksheet text, quotes or student answers. Leave unknown fields blank. No numeric instrument readings unless supplied. Cups must be identical with identical clear lids; cotton and bubble wrap are cylindrical sleeves around OUTSIDE SIDE WALLS, NEVER over the top. Use no foil/cardboard. Weigh remaining solid ice, not whole cup or meltwater. Simulation data label exactly 教學用模擬資料，非學生實測. Student answers/dialogues must be labeled 自編示例; interfaces 操作示意 or 非實際介面. No time curve without time-series data. No lecturer portrait, fake QR code or unrelated lab equipment. Avoid tiny text. Show correct arrows and geometry. Keep one primary teaching task.",
+    "version": "2026-11-30-illustrated",
+    "necessary_scientific_relationships": "圖像須與核定文字及資料一致；科學示意不可冒充實測。"
+  },
+  {
+    "page": 38,
+    "title": "互動教材要能檢驗學生想法",
+    "purpose": "互動教材要能檢驗學生想法",
+    "approved_copy": "互動目標：選設計、讀資料、選證據、寫解釋。\n驗收：資料一致、鍵盤可操作、提示不洩漏答案。\n功能構想示意，非真實實驗。",
+    "source_body": "需求：切換包覆設計，讀取同一組模擬數據，選證據並寫解釋。\n驗收：數據一致、鍵盤可操作、提示不洩漏答案、資料性質清楚。\n互動效果不能代替實驗。",
+    "sources": [
+      "S14"
+    ],
+    "visual": "教學資料探索器線框圖，只呈現三種設計切換、選取證據與寫解釋的功能。UI明標「功能構想示意」，不要仿真截圖，不填新數據、不宣稱是已運作物理模擬。",
+    "allowed_numbers": [],
+    "forbidden": "新增數據、研究、題目、學生答案；無關器材；真假紀錄混淆",
+    "checks": [
+      "文字",
+      "數值與單位",
+      "科學關係",
+      "條件範圍",
+      "模擬與示例標示",
+      "可讀性",
+      "圖像與任務相關"
+    ],
+    "prompt": "Create ONE complete 16:9 Traditional Chinese professional workshop slide. Warm ivory, deep navy, teal and amber. Large clear high-contrast Chinese text. Meaningful scientific editorial illustration, not a generic text template.\nTITLE: 互動教材要能檢驗學生想法\nAPPROVED VISIBLE COPY:\n互動目標：選設計、讀資料、選證據、寫解釋。\n驗收：資料一致、鍵盤可操作、提示不洩漏答案。\n功能構想示意，非真實實驗。\nVISUAL COMPOSITION:\n教學資料探索器線框圖，只呈現三種設計切換、選取證據與寫解釋的功能。UI明標「功能構想示意」，不要仿真截圖，不填新數據、不宣稱是已運作物理模擬。\nNECESSARY RELATIONSHIPS:\n圖像須與核定文字及資料一致；科學示意不可冒充實測。\nFOOTER: AI教師工作流 · 錦湖國小 · 38\nNever print English instruction headings. Only approved visible copy and labels explicitly supplied in composition. No invented data, questions, worksheet text, quotes or student answers. Leave unknown fields blank. No numeric instrument readings unless supplied. Cups must be identical with identical clear lids; cotton and bubble wrap are cylindrical sleeves around OUTSIDE SIDE WALLS, NEVER over the top. Use no foil/cardboard. Weigh remaining solid ice, not whole cup or meltwater. Simulation data label exactly 教學用模擬資料，非學生實測. Student answers/dialogues must be labeled 自編示例; interfaces 操作示意 or 非實際介面. No time curve without time-series data. No lecturer portrait, fake QR code or unrelated lab equipment. Avoid tiny text. Show correct arrows and geometry. Keep one primary teaching task.",
+    "version": "2026-11-30-illustrated",
+    "necessary_scientific_relationships": "圖像須與核定文字及資料一致；科學示意不可冒充實測。"
+  },
+  {
+    "page": 39,
+    "title": "附了來源，結論仍可能跳太遠",
+    "purpose": "附了來源，結論仍可能跳太遠",
+    "approved_copy": "原句：蛋殼加醋會反應，所以能讓所有植物長更好。\n化學來源沒有直接測量植物生長。\n查的是：來源支持哪一句？",
+    "source_body": "原句：蛋殼和醋有反應，所以反應液能讓所有植物長得更好。\n化學反應的來源，沒有直接測量植物生長。\n查證要核對「這個來源支持哪一句」。",
+    "sources": [
+      "S3",
+      "S4"
+    ],
+    "visual": "左為蛋殼與食用醋少量反應的開口杯，右為植物生長問號；兩者之間斷開的推論橋，化學來源紙只連到反應。標「推論待查」，不給通用施肥配方。",
+    "allowed_numbers": [],
+    "forbidden": "新增數據、研究、題目、學生答案；無關器材；真假紀錄混淆",
+    "checks": [
+      "文字",
+      "數值與單位",
+      "科學關係",
+      "條件範圍",
+      "模擬與示例標示",
+      "可讀性",
+      "圖像與任務相關"
+    ],
+    "prompt": "Create ONE complete 16:9 Traditional Chinese professional workshop slide. Warm ivory, deep navy, teal and amber. Large clear high-contrast Chinese text. Meaningful scientific editorial illustration, not a generic text template.\nTITLE: 附了來源，結論仍可能跳太遠\nAPPROVED VISIBLE COPY:\n原句：蛋殼加醋會反應，所以能讓所有植物長更好。\n化學來源沒有直接測量植物生長。\n查的是：來源支持哪一句？\nVISUAL COMPOSITION:\n左為蛋殼與食用醋少量反應的開口杯，右為植物生長問號；兩者之間斷開的推論橋，化學來源紙只連到反應。標「推論待查」，不給通用施肥配方。\nNECESSARY RELATIONSHIPS:\n圖像須與核定文字及資料一致；科學示意不可冒充實測。\nFOOTER: AI教師工作流 · 錦湖國小 · 39\nNever print English instruction headings. Only approved visible copy and labels explicitly supplied in composition. No invented data, questions, worksheet text, quotes or student answers. Leave unknown fields blank. No numeric instrument readings unless supplied. Cups must be identical with identical clear lids; cotton and bubble wrap are cylindrical sleeves around OUTSIDE SIDE WALLS, NEVER over the top. Use no foil/cardboard. Weigh remaining solid ice, not whole cup or meltwater. Simulation data label exactly 教學用模擬資料，非學生實測. Student answers/dialogues must be labeled 自編示例; interfaces 操作示意 or 非實際介面. No time curve without time-series data. No lecturer portrait, fake QR code or unrelated lab equipment. Avoid tiny text. Show correct arrows and geometry. Keep one primary teaching task.",
+    "version": "2026-11-30-illustrated",
+    "necessary_scientific_relationships": "圖像須與核定文字及資料一致；科學示意不可冒充實測。"
+  },
+  {
+    "page": 40,
+    "title": "我的verify-content技能如何工作",
+    "purpose": "我的verify-content技能如何工作",
+    "approved_copy": "verify-content 2.0.0\n拆主張 → 找原始來源 → 查支持程度\n檢查反證與限制 → 判定 → 修正\n工作規格不等於正確保證。",
+    "source_body": "讀取內容，拆主張，找原始來源，查支持程度與反證，再判定、修正。\n輸出包含逐項判定、證據與限制。\n這是技能文件可執行的工作規格，不是正確保證。",
+    "sources": [
+      "S11"
+    ],
+    "visual": "完整查證工作桌路徑：原句被拆成短條、放大鏡開來源、證據對照、限制邊界、修訂稿；每步只使用核定短語。不要生成虛構網站或研究。",
+    "allowed_numbers": [
+      "2.0",
+      "0"
+    ],
+    "forbidden": "新增數據、研究、題目、學生答案；無關器材；真假紀錄混淆",
+    "checks": [
+      "文字",
+      "數值與單位",
+      "科學關係",
+      "條件範圍",
+      "模擬與示例標示",
+      "可讀性",
+      "圖像與任務相關"
+    ],
+    "prompt": "Create ONE complete 16:9 Traditional Chinese professional workshop slide. Warm ivory, deep navy, teal and amber. Large clear high-contrast Chinese text. Meaningful scientific editorial illustration, not a generic text template.\nTITLE: 我的verify-content技能如何工作\nAPPROVED VISIBLE COPY:\nverify-content 2.0.0\n拆主張 → 找原始來源 → 查支持程度\n檢查反證與限制 → 判定 → 修正\n工作規格不等於正確保證。\nVISUAL COMPOSITION:\n完整查證工作桌路徑：原句被拆成短條、放大鏡開來源、證據對照、限制邊界、修訂稿；每步只使用核定短語。不要生成虛構網站或研究。\nNECESSARY RELATIONSHIPS:\n圖像須與核定文字及資料一致；科學示意不可冒充實測。\nFOOTER: AI教師工作流 · 錦湖國小 · 40\nNever print English instruction headings. Only approved visible copy and labels explicitly supplied in composition. No invented data, questions, worksheet text, quotes or student answers. Leave unknown fields blank. No numeric instrument readings unless supplied. Cups must be identical with identical clear lids; cotton and bubble wrap are cylindrical sleeves around OUTSIDE SIDE WALLS, NEVER over the top. Use no foil/cardboard. Weigh remaining solid ice, not whole cup or meltwater. Simulation data label exactly 教學用模擬資料，非學生實測. Student answers/dialogues must be labeled 自編示例; interfaces 操作示意 or 非實際介面. No time curve without time-series data. No lecturer portrait, fake QR code or unrelated lab equipment. Avoid tiny text. Show correct arrows and geometry. Keep one primary teaching task.",
+    "version": "2026-11-30-illustrated",
+    "necessary_scientific_relationships": "圖像須與核定文字及資料一致；科學示意不可冒充實測。"
+  },
+  {
+    "page": 41,
+    "title": "一句話可能藏著四個主張",
+    "purpose": "一句話可能藏著四個主張",
+    "approved_copy": "①蛋殼含碳酸鈣\n②與醋反應形成含鈣產物\n③特定條件下植物能取得適量鈣\n④能取代完整肥料並改善所有植物\n前項成立，不保證後項。",
+    "source_body": "①蛋殼含碳酸鈣。\n②加醋後生成含鈣反應產物。\n③植物能在此施用條件取得適量鈣。\n④它能取代完整肥料並改善所有植物。\n每項分開查，前項成立不保證後項。",
+    "sources": [
+      "S3",
+      "S4"
+    ],
+    "visual": "同一原句像拆解紙帶分成四項，前兩項連到化學圖，後兩項連到植物與土壤條件問號。明顯標出從化學到農學的證據缺口，不把後項當成真。",
+    "allowed_numbers": [],
+    "forbidden": "新增數據、研究、題目、學生答案；無關器材；真假紀錄混淆",
+    "checks": [
+      "文字",
+      "數值與單位",
+      "科學關係",
+      "條件範圍",
+      "模擬與示例標示",
+      "可讀性",
+      "圖像與任務相關"
+    ],
+    "prompt": "Create ONE complete 16:9 Traditional Chinese professional workshop slide. Warm ivory, deep navy, teal and amber. Large clear high-contrast Chinese text. Meaningful scientific editorial illustration, not a generic text template.\nTITLE: 一句話可能藏著四個主張\nAPPROVED VISIBLE COPY:\n①蛋殼含碳酸鈣\n②與醋反應形成含鈣產物\n③特定條件下植物能取得適量鈣\n④能取代完整肥料並改善所有植物\n前項成立，不保證後項。\nVISUAL COMPOSITION:\n同一原句像拆解紙帶分成四項，前兩項連到化學圖，後兩項連到植物與土壤條件問號。明顯標出從化學到農學的證據缺口，不把後項當成真。\nNECESSARY RELATIONSHIPS:\n圖像須與核定文字及資料一致；科學示意不可冒充實測。\nFOOTER: AI教師工作流 · 錦湖國小 · 41\nNever print English instruction headings. Only approved visible copy and labels explicitly supplied in composition. No invented data, questions, worksheet text, quotes or student answers. Leave unknown fields blank. No numeric instrument readings unless supplied. Cups must be identical with identical clear lids; cotton and bubble wrap are cylindrical sleeves around OUTSIDE SIDE WALLS, NEVER over the top. Use no foil/cardboard. Weigh remaining solid ice, not whole cup or meltwater. Simulation data label exactly 教學用模擬資料，非學生實測. Student answers/dialogues must be labeled 自編示例; interfaces 操作示意 or 非實際介面. No time curve without time-series data. No lecturer portrait, fake QR code or unrelated lab equipment. Avoid tiny text. Show correct arrows and geometry. Keep one primary teaching task.",
+    "version": "2026-11-30-illustrated",
+    "necessary_scientific_relationships": "圖像須與核定文字及資料一致；科學示意不可冒充實測。"
+  },
+  {
+    "page": 42,
+    "title": "來源適切，比來源數量更關鍵",
+    "purpose": "來源適切，比來源數量更關鍵",
+    "approved_copy": "查存在：作者、日期、原文。\n查支持：對象、方法、指標。\n查獨立：多篇可能來自同一研究。\n查限制：反例與外推範圍。",
+    "source_body": "查存在：作者、日期、原文能否開啟。\n查支持：對象、方法、指標是否符合主張。\n查獨立：多篇轉述可能來自同一研究。\n查限制：有沒有反例與不能外推之處。",
+    "sources": [
+      "S11"
+    ],
+    "visual": "來源樹狀圖：多篇新聞紙回連同一原始研究；另一個獨立來源另成一支。放大框檢查對象、方法、指標，讓「多連結不等於多證據」一眼可懂。禁止虛構文章標題與DOI。",
+    "allowed_numbers": [],
+    "forbidden": "新增數據、研究、題目、學生答案；無關器材；真假紀錄混淆",
+    "checks": [
+      "文字",
+      "數值與單位",
+      "科學關係",
+      "條件範圍",
+      "模擬與示例標示",
+      "可讀性",
+      "圖像與任務相關"
+    ],
+    "prompt": "Create ONE complete 16:9 Traditional Chinese professional workshop slide. Warm ivory, deep navy, teal and amber. Large clear high-contrast Chinese text. Meaningful scientific editorial illustration, not a generic text template.\nTITLE: 來源適切，比來源數量更關鍵\nAPPROVED VISIBLE COPY:\n查存在：作者、日期、原文。\n查支持：對象、方法、指標。\n查獨立：多篇可能來自同一研究。\n查限制：反例與外推範圍。\nVISUAL COMPOSITION:\n來源樹狀圖：多篇新聞紙回連同一原始研究；另一個獨立來源另成一支。放大框檢查對象、方法、指標，讓「多連結不等於多證據」一眼可懂。禁止虛構文章標題與DOI。\nNECESSARY RELATIONSHIPS:\n圖像須與核定文字及資料一致；科學示意不可冒充實測。\nFOOTER: AI教師工作流 · 錦湖國小 · 42\nNever print English instruction headings. Only approved visible copy and labels explicitly supplied in composition. No invented data, questions, worksheet text, quotes or student answers. Leave unknown fields blank. No numeric instrument readings unless supplied. Cups must be identical with identical clear lids; cotton and bubble wrap are cylindrical sleeves around OUTSIDE SIDE WALLS, NEVER over the top. Use no foil/cardboard. Weigh remaining solid ice, not whole cup or meltwater. Simulation data label exactly 教學用模擬資料，非學生實測. Student answers/dialogues must be labeled 自編示例; interfaces 操作示意 or 非實際介面. No time curve without time-series data. No lecturer portrait, fake QR code or unrelated lab equipment. Avoid tiny text. Show correct arrows and geometry. Keep one primary teaching task.",
+    "version": "2026-11-30-illustrated",
+    "necessary_scientific_relationships": "圖像須與核定文字及資料一致；科學示意不可冒充實測。"
+  },
+  {
+    "page": 43,
+    "title": "蛋殼加醋：結論分層寫",
+    "purpose": "蛋殼加醋：結論分層寫",
+    "approved_copy": "化學反應：有來源支持。\n可形成醋酸鈣、二氧化碳與水。\n植物效果：需查濃度、作物與土壤。\n能取代完整肥料？目前證據不足。",
+    "source_body": "化學反應：有可靠教學來源支持。\n反應可形成醋酸鈣、二氧化碳與水。\n施肥有效與否：需看濃度、作物與土壤。\n「可取代完整肥料」：目前證據不足以支持。",
+    "sources": [
+      "S3",
+      "S4",
+      "S5"
+    ],
+    "visual": "三段證據邊界資訊圖，左有開口杯內蛋殼和少量醋產生氣泡；中間植物、滴液量與土壤三個條件被放大；右為被問號標記的完整肥料袋。箭頭不能把化學反應直接連成生長效果。無化學式、無濃度數字、無施用建議。",
+    "allowed_numbers": [],
+    "forbidden": "新增數據、研究、題目、學生答案；無關器材；真假紀錄混淆",
+    "checks": [
+      "文字",
+      "數值與單位",
+      "科學關係",
+      "條件範圍",
+      "模擬與示例標示",
+      "可讀性",
+      "圖像與任務相關"
+    ],
+    "prompt": "Create ONE complete 16:9 Traditional Chinese professional workshop slide. Warm ivory, deep navy, teal and amber. Large clear high-contrast Chinese text. Meaningful scientific editorial illustration, not a generic text template.\nTITLE: 蛋殼加醋：結論分層寫\nAPPROVED VISIBLE COPY:\n化學反應：有來源支持。\n可形成醋酸鈣、二氧化碳與水。\n植物效果：需查濃度、作物與土壤。\n能取代完整肥料？目前證據不足。\nVISUAL COMPOSITION:\n三段證據邊界資訊圖，左有開口杯內蛋殼和少量醋產生氣泡；中間植物、滴液量與土壤三個條件被放大；右為被問號標記的完整肥料袋。箭頭不能把化學反應直接連成生長效果。無化學式、無濃度數字、無施用建議。\nNECESSARY RELATIONSHIPS:\n圖像須與核定文字及資料一致；科學示意不可冒充實測。\nFOOTER: AI教師工作流 · 錦湖國小 · 43\nNever print English instruction headings. Only approved visible copy and labels explicitly supplied in composition. No invented data, questions, worksheet text, quotes or student answers. Leave unknown fields blank. No numeric instrument readings unless supplied. Cups must be identical with identical clear lids; cotton and bubble wrap are cylindrical sleeves around OUTSIDE SIDE WALLS, NEVER over the top. Use no foil/cardboard. Weigh remaining solid ice, not whole cup or meltwater. Simulation data label exactly 教學用模擬資料，非學生實測. Student answers/dialogues must be labeled 自編示例; interfaces 操作示意 or 非實際介面. No time curve without time-series data. No lecturer portrait, fake QR code or unrelated lab equipment. Avoid tiny text. Show correct arrows and geometry. Keep one primary teaching task.",
+    "version": "2026-11-30-illustrated",
+    "necessary_scientific_relationships": "圖像須與核定文字及資料一致；科學示意不可冒充實測。"
+  },
+  {
+    "page": 44,
+    "title": "查證後，教材要真的改寫",
+    "purpose": "查證後，教材要真的改寫",
+    "approved_copy": "原句：蛋殼醋液是萬用肥料。\n修正：蛋殼能和醋反應；反應液的養分與植物效果需另驗，不能由含鈣推定可取代完整肥料。\n保留來源、日期與限制。",
+    "source_body": "原句：蛋殼醋液是萬用肥料。\n修正：蛋殼能和醋反應；反應液的養分組成與植物效果，需另外檢驗，不能只由含鈣推定可替代完整肥料。\n保留來源、日期與限制。",
+    "sources": [
+      "S3",
+      "S4",
+      "S11"
+    ],
+    "visual": "教材紅線修訂大幅對照，原句被劃除、修正版清楚排版；筆註線把修正連到化學與植物證據的不同範圍。標「自編查證示例」，不再加其他資料。",
+    "allowed_numbers": [],
+    "forbidden": "新增數據、研究、題目、學生答案；無關器材；真假紀錄混淆",
+    "checks": [
+      "文字",
+      "數值與單位",
+      "科學關係",
+      "條件範圍",
+      "模擬與示例標示",
+      "可讀性",
+      "圖像與任務相關"
+    ],
+    "prompt": "Create ONE complete 16:9 Traditional Chinese professional workshop slide. Warm ivory, deep navy, teal and amber. Large clear high-contrast Chinese text. Meaningful scientific editorial illustration, not a generic text template.\nTITLE: 查證後，教材要真的改寫\nAPPROVED VISIBLE COPY:\n原句：蛋殼醋液是萬用肥料。\n修正：蛋殼能和醋反應；反應液的養分與植物效果需另驗，不能由含鈣推定可取代完整肥料。\n保留來源、日期與限制。\nVISUAL COMPOSITION:\n教材紅線修訂大幅對照，原句被劃除、修正版清楚排版；筆註線把修正連到化學與植物證據的不同範圍。標「自編查證示例」，不再加其他資料。\nNECESSARY RELATIONSHIPS:\n圖像須與核定文字及資料一致；科學示意不可冒充實測。\nFOOTER: AI教師工作流 · 錦湖國小 · 44\nNever print English instruction headings. Only approved visible copy and labels explicitly supplied in composition. No invented data, questions, worksheet text, quotes or student answers. Leave unknown fields blank. No numeric instrument readings unless supplied. Cups must be identical with identical clear lids; cotton and bubble wrap are cylindrical sleeves around OUTSIDE SIDE WALLS, NEVER over the top. Use no foil/cardboard. Weigh remaining solid ice, not whole cup or meltwater. Simulation data label exactly 教學用模擬資料，非學生實測. Student answers/dialogues must be labeled 自編示例; interfaces 操作示意 or 非實際介面. No time curve without time-series data. No lecturer portrait, fake QR code or unrelated lab equipment. Avoid tiny text. Show correct arrows and geometry. Keep one primary teaching task.",
+    "version": "2026-11-30-illustrated",
+    "necessary_scientific_relationships": "圖像須與核定文字及資料一致；科學示意不可冒充實測。"
+  },
+  {
+    "page": 45,
+    "title": "實作三：查一項，再改一句",
+    "purpose": "實作三：查一項，再改一句",
+    "approved_copy": "7分鐘：拆主張1、開來源3、判定1、回寫2。\n交付：原句、來源、支持範圍與修正。\n找不到原文，標示待查。",
+    "source_body": "7分鐘：拆主張1分、找並開來源3分、判定1分、回寫修正2分。\n交付：原句、來源、支持到哪裡、修正句。\n找不到原文就標示待查，不補造引用。",
+    "sources": [
+      "S11"
+    ],
+    "visual": "四步實作桌面：拆句條、開來源放大鏡、支持邊界框、修訂教材；1、3、1、2分鐘對應正確。只有核定短語，沒有假網址或文章。",
+    "allowed_numbers": [
+      "7",
+      "1",
+      "3",
+      "1",
+      "2"
+    ],
+    "forbidden": "新增數據、研究、題目、學生答案；無關器材；真假紀錄混淆",
+    "checks": [
+      "文字",
+      "數值與單位",
+      "科學關係",
+      "條件範圍",
+      "模擬與示例標示",
+      "可讀性",
+      "圖像與任務相關"
+    ],
+    "prompt": "Create ONE complete 16:9 Traditional Chinese professional workshop slide. Warm ivory, deep navy, teal and amber. Large clear high-contrast Chinese text. Meaningful scientific editorial illustration, not a generic text template.\nTITLE: 實作三：查一項，再改一句\nAPPROVED VISIBLE COPY:\n7分鐘：拆主張1、開來源3、判定1、回寫2。\n交付：原句、來源、支持範圍與修正。\n找不到原文，標示待查。\nVISUAL COMPOSITION:\n四步實作桌面：拆句條、開來源放大鏡、支持邊界框、修訂教材；1、3、1、2分鐘對應正確。只有核定短語，沒有假網址或文章。\nNECESSARY RELATIONSHIPS:\n圖像須與核定文字及資料一致；科學示意不可冒充實測。\nFOOTER: AI教師工作流 · 錦湖國小 · 45\nNever print English instruction headings. Only approved visible copy and labels explicitly supplied in composition. No invented data, questions, worksheet text, quotes or student answers. Leave unknown fields blank. No numeric instrument readings unless supplied. Cups must be identical with identical clear lids; cotton and bubble wrap are cylindrical sleeves around OUTSIDE SIDE WALLS, NEVER over the top. Use no foil/cardboard. Weigh remaining solid ice, not whole cup or meltwater. Simulation data label exactly 教學用模擬資料，非學生實測. Student answers/dialogues must be labeled 自編示例; interfaces 操作示意 or 非實際介面. No time curve without time-series data. No lecturer portrait, fake QR code or unrelated lab equipment. Avoid tiny text. Show correct arrows and geometry. Keep one primary teaching task.",
+    "version": "2026-11-30-illustrated",
+    "necessary_scientific_relationships": "圖像須與核定文字及資料一致；科學示意不可冒充實測。"
+  },
+  {
+    "page": 46,
+    "title": "素養題的情境要參與作答",
+    "purpose": "素養題的情境要參與作答",
+    "approved_copy": "移除情境或資料後，仍能只靠背誦作答？\n如果能，情境可能只是包裝。\n題目要讓學生應用、分析或判斷證據。",
+    "source_body": "檢查方法：拿掉情境或資料，學生還能用同一句背誦回答嗎？\n如果能，情境可能只是包裝。\n本例要讓學生比較設計、分析資料或判斷證據範圍。",
+    "sources": [
+      "S12"
+    ],
+    "visual": "一題的生活故事外包裝被剝開，露出核心作答任務；旁邊另一題真的用資料連到判斷。可讀標籤只有「情境」「資料」「作答判斷」，不生成新題目。",
+    "allowed_numbers": [],
+    "forbidden": "新增數據、研究、題目、學生答案；無關器材；真假紀錄混淆",
+    "checks": [
+      "文字",
+      "數值與單位",
+      "科學關係",
+      "條件範圍",
+      "模擬與示例標示",
+      "可讀性",
+      "圖像與任務相關"
+    ],
+    "prompt": "Create ONE complete 16:9 Traditional Chinese professional workshop slide. Warm ivory, deep navy, teal and amber. Large clear high-contrast Chinese text. Meaningful scientific editorial illustration, not a generic text template.\nTITLE: 素養題的情境要參與作答\nAPPROVED VISIBLE COPY:\n移除情境或資料後，仍能只靠背誦作答？\n如果能，情境可能只是包裝。\n題目要讓學生應用、分析或判斷證據。\nVISUAL COMPOSITION:\n一題的生活故事外包裝被剝開，露出核心作答任務；旁邊另一題真的用資料連到判斷。可讀標籤只有「情境」「資料」「作答判斷」，不生成新題目。\nNECESSARY RELATIONSHIPS:\n圖像須與核定文字及資料一致；科學示意不可冒充實測。\nFOOTER: AI教師工作流 · 錦湖國小 · 46\nNever print English instruction headings. Only approved visible copy and labels explicitly supplied in composition. No invented data, questions, worksheet text, quotes or student answers. Leave unknown fields blank. No numeric instrument readings unless supplied. Cups must be identical with identical clear lids; cotton and bubble wrap are cylindrical sleeves around OUTSIDE SIDE WALLS, NEVER over the top. Use no foil/cardboard. Weigh remaining solid ice, not whole cup or meltwater. Simulation data label exactly 教學用模擬資料，非學生實測. Student answers/dialogues must be labeled 自編示例; interfaces 操作示意 or 非實際介面. No time curve without time-series data. No lecturer portrait, fake QR code or unrelated lab equipment. Avoid tiny text. Show correct arrows and geometry. Keep one primary teaching task.",
+    "version": "2026-11-30-illustrated",
+    "necessary_scientific_relationships": "圖像須與核定文字及資料一致；科學示意不可冒充實測。"
+  },
+  {
+    "page": 47,
+    "title": "同一概念，三種題目",
+    "purpose": "同一概念，三種題目",
+    "approved_copy": "背誦：說出熱傳方向。\n包裝：小明野餐，說出熱傳方向。\n素養：讀剩冰資料，判斷比較與外推限制。",
+    "source_body": "背誦：熱通常由哪裡傳到哪裡？\n包裝：小明野餐，請說出熱傳方向。\n素養：讀剩冰資料，判斷保冰表現並指出哪種結論超出測試範圍。",
+    "sources": [
+      "S12"
+    ],
+    "visual": "三份題目並列，前兩份用刪除故事的剪裁圖像顯示作答不變，第三份的資料紙與推理線是不可移除的部分；不填新數字或答案。",
+    "allowed_numbers": [],
+    "forbidden": "新增數據、研究、題目、學生答案；無關器材；真假紀錄混淆",
+    "checks": [
+      "文字",
+      "數值與單位",
+      "科學關係",
+      "條件範圍",
+      "模擬與示例標示",
+      "可讀性",
+      "圖像與任務相關"
+    ],
+    "prompt": "Create ONE complete 16:9 Traditional Chinese professional workshop slide. Warm ivory, deep navy, teal and amber. Large clear high-contrast Chinese text. Meaningful scientific editorial illustration, not a generic text template.\nTITLE: 同一概念，三種題目\nAPPROVED VISIBLE COPY:\n背誦：說出熱傳方向。\n包裝：小明野餐，說出熱傳方向。\n素養：讀剩冰資料，判斷比較與外推限制。\nVISUAL COMPOSITION:\n三份題目並列，前兩份用刪除故事的剪裁圖像顯示作答不變，第三份的資料紙與推理線是不可移除的部分；不填新數字或答案。\nNECESSARY RELATIONSHIPS:\n圖像須與核定文字及資料一致；科學示意不可冒充實測。\nFOOTER: AI教師工作流 · 錦湖國小 · 47\nNever print English instruction headings. Only approved visible copy and labels explicitly supplied in composition. No invented data, questions, worksheet text, quotes or student answers. Leave unknown fields blank. No numeric instrument readings unless supplied. Cups must be identical with identical clear lids; cotton and bubble wrap are cylindrical sleeves around OUTSIDE SIDE WALLS, NEVER over the top. Use no foil/cardboard. Weigh remaining solid ice, not whole cup or meltwater. Simulation data label exactly 教學用模擬資料，非學生實測. Student answers/dialogues must be labeled 自編示例; interfaces 操作示意 or 非實際介面. No time curve without time-series data. No lecturer portrait, fake QR code or unrelated lab equipment. Avoid tiny text. Show correct arrows and geometry. Keep one primary teaching task.",
+    "version": "2026-11-30-illustrated",
+    "necessary_scientific_relationships": "圖像須與核定文字及資料一致；科學示意不可冒充實測。"
+  },
+  {
+    "page": 48,
+    "title": "目標、題目與分數要接得上",
+    "purpose": "目標、題目與分數要接得上",
+    "approved_copy": "Q1公平比較2分；Q2證據選擇2分。\nQ3熱傳推理3分；Q4外推限制2分。\nQ5方法改善3分。\n五題共12分，服務課堂診斷。",
+    "source_body": "公平比較看設計題。\n資料選擇看相關證據。\n概念解釋看熱傳推理。\n外推判斷看限制與下一步。\n12分微型題組，服務課堂診斷。",
+    "sources": [
+      "S12"
+    ],
+    "visual": "五個不同學習目標各連到對應作答證據，形成目標—證據—題目配分的可追溯圖。只用五個核定題名與分數，不把相同概念重複計分，不改成100分卷。",
+    "allowed_numbers": [
+      "1",
+      "2",
+      "2",
+      "2",
+      "3",
+      "3",
+      "4",
+      "2",
+      "5",
+      "3",
+      "12"
+    ],
+    "forbidden": "新增數據、研究、題目、學生答案；無關器材；真假紀錄混淆",
+    "checks": [
+      "文字",
+      "數值與單位",
+      "科學關係",
+      "條件範圍",
+      "模擬與示例標示",
+      "可讀性",
+      "圖像與任務相關"
+    ],
+    "prompt": "Create ONE complete 16:9 Traditional Chinese professional workshop slide. Warm ivory, deep navy, teal and amber. Large clear high-contrast Chinese text. Meaningful scientific editorial illustration, not a generic text template.\nTITLE: 目標、題目與分數要接得上\nAPPROVED VISIBLE COPY:\nQ1公平比較2分；Q2證據選擇2分。\nQ3熱傳推理3分；Q4外推限制2分。\nQ5方法改善3分。\n五題共12分，服務課堂診斷。\nVISUAL COMPOSITION:\n五個不同學習目標各連到對應作答證據，形成目標—證據—題目配分的可追溯圖。只用五個核定題名與分數，不把相同概念重複計分，不改成100分卷。\nNECESSARY RELATIONSHIPS:\n環境比冰溫暖時，淨熱傳由周圍傳向冰；冰吸熱融化。不能畫成冰向外放冷或淨熱流向外。\nFOOTER: AI教師工作流 · 錦湖國小 · 48\nNever print English instruction headings. Only approved visible copy and labels explicitly supplied in composition. No invented data, questions, worksheet text, quotes or student answers. Leave unknown fields blank. No numeric instrument readings unless supplied. Cups must be identical with identical clear lids; cotton and bubble wrap are cylindrical sleeves around OUTSIDE SIDE WALLS, NEVER over the top. Use no foil/cardboard. Weigh remaining solid ice, not whole cup or meltwater. Simulation data label exactly 教學用模擬資料，非學生實測. Student answers/dialogues must be labeled 自編示例; interfaces 操作示意 or 非實際介面. No time curve without time-series data. No lecturer portrait, fake QR code or unrelated lab equipment. Avoid tiny text. Show correct arrows and geometry. Keep one primary teaching task.",
+    "version": "2026-11-30-illustrated",
+    "necessary_scientific_relationships": "環境比冰溫暖時，淨熱傳由周圍傳向冰；冰吸熱融化。不能畫成冰向外放冷或淨熱流向外。"
+  },
+  {
+    "page": 49,
+    "title": "雙向細目表能追溯每一題",
+    "purpose": "雙向細目表能追溯每一題",
+    "approved_copy": "題號與目標、認知、配分可互相追溯。\nQ1分析2；Q2應用2；Q3分析3。\nQ4評鑑2；Q5創造3。\n總分12；難度是預估，非實測。\n目標欄：Q1公平比較、Q2證據選擇、Q3熱傳推理、Q4外推限制、Q5方法改善。",
+    "source_body": "Q1公平比較2分。Q2證據選擇2分。\nQ3熱傳推理3分。Q4外推限制2分。\nQ5方法改善3分。\n認知層次：分析、應用、分析、評鑑、創造。\n以實際作答需求判定。",
+    "sources": [
+      "S1",
+      "S12"
+    ],
+    "visual": "專業可讀的五列雙向細目表，一側以色線連到五份題目紙輪廓；不生成實測難度指數，標「研習微型題組」。目標欄使用具體任務，認知欄才使用分析／應用／分析／評鑑／創造。",
+    "allowed_numbers": [
+      "1",
+      "2",
+      "2",
+      "2",
+      "3",
+      "3",
+      "4",
+      "2",
+      "5",
+      "3",
+      "12"
+    ],
+    "forbidden": "新增數據、研究、題目、學生答案；無關器材；真假紀錄混淆",
+    "checks": [
+      "文字",
+      "數值與單位",
+      "科學關係",
+      "條件範圍",
+      "模擬與示例標示",
+      "可讀性",
+      "圖像與任務相關"
+    ],
+    "prompt": "Create ONE complete 16:9 Traditional Chinese professional workshop slide. Warm ivory, deep navy, teal and amber. Large clear high-contrast Chinese text. Meaningful scientific editorial illustration, not a generic text template.\nTITLE: 雙向細目表能追溯每一題\nAPPROVED VISIBLE COPY:\n題號與目標、認知、配分可互相追溯。\nQ1分析2；Q2應用2；Q3分析3。\nQ4評鑑2；Q5創造3。\n總分12；難度是預估，非實測。\n目標欄：Q1公平比較、Q2證據選擇、Q3熱傳推理、Q4外推限制、Q5方法改善。\nVISUAL COMPOSITION:\n專業可讀的五列雙向細目表，一側以色線連到五份題目紙輪廓；不生成實測難度指數，標「研習微型題組」。目標欄使用具體任務，認知欄才使用分析／應用／分析／評鑑／創造。\nNECESSARY RELATIONSHIPS:\n圖像須與核定文字及資料一致；科學示意不可冒充實測。\nFOOTER: AI教師工作流 · 錦湖國小 · 49\nNever print English instruction headings. Only approved visible copy and labels explicitly supplied in composition. No invented data, questions, worksheet text, quotes or student answers. Leave unknown fields blank. No numeric instrument readings unless supplied. Cups must be identical with identical clear lids; cotton and bubble wrap are cylindrical sleeves around OUTSIDE SIDE WALLS, NEVER over the top. Use no foil/cardboard. Weigh remaining solid ice, not whole cup or meltwater. Simulation data label exactly 教學用模擬資料，非學生實測. Student answers/dialogues must be labeled 自編示例; interfaces 操作示意 or 非實際介面. No time curve without time-series data. No lecturer portrait, fake QR code or unrelated lab equipment. Avoid tiny text. Show correct arrows and geometry. Keep one primary teaching task.",
+    "version": "2026-11-30-illustrated",
+    "necessary_scientific_relationships": "圖像須與核定文字及資料一致；科學示意不可冒充實測。"
+  },
+  {
+    "page": 50,
+    "title": "一份資料，形成完整題組",
+    "purpose": "一份資料，形成完整題組",
+    "approved_copy": "一份共同資料連到五個不同評量目的。\n教學用模擬資料，非學生實測。",
+    "source_body": "教學用模擬資料，非學生實測。\n20分鐘平均剩冰：不包覆18 g、棉布23 g、氣泡布25 g。\nQ1公平比較；Q2選證據；Q3寫熱傳推理；Q4判斷外推；Q5改善方法。\n完整題目與作答區見工具包。",
+    "sources": [
+      "S12"
+    ],
+    "visual": "已驗收共用情境題組頁，沿用。",
+    "allowed_numbers": [],
+    "forbidden": "新增數據、研究、題目、學生答案；無關器材；真假紀錄混淆",
+    "checks": [
+      "文字",
+      "數值與單位",
+      "科學關係",
+      "條件範圍",
+      "模擬與示例標示",
+      "可讀性",
+      "圖像與任務相關"
+    ],
+    "prompt": "Create ONE complete 16:9 Traditional Chinese professional workshop slide. Warm ivory, deep navy, teal and amber. Large clear high-contrast Chinese text. Meaningful scientific editorial illustration, not a generic text template.\nTITLE: 一份資料，形成完整題組\nAPPROVED VISIBLE COPY:\n一份共同資料連到五個不同評量目的。\n教學用模擬資料，非學生實測。\nVISUAL COMPOSITION:\n已驗收共用情境題組頁，沿用。\nNECESSARY RELATIONSHIPS:\n圖像須與核定文字及資料一致；科學示意不可冒充實測。\nFOOTER: AI教師工作流 · 錦湖國小 · 50\nNever print English instruction headings. Only approved visible copy and labels explicitly supplied in composition. No invented data, questions, worksheet text, quotes or student answers. Leave unknown fields blank. No numeric instrument readings unless supplied. Cups must be identical with identical clear lids; cotton and bubble wrap are cylindrical sleeves around OUTSIDE SIDE WALLS, NEVER over the top. Use no foil/cardboard. Weigh remaining solid ice, not whole cup or meltwater. Simulation data label exactly 教學用模擬資料，非學生實測. Student answers/dialogues must be labeled 自編示例; interfaces 操作示意 or 非實際介面. No time curve without time-series data. No lecturer portrait, fake QR code or unrelated lab equipment. Avoid tiny text. Show correct arrows and geometry. Keep one primary teaching task.",
+    "version": "2026-11-30-illustrated",
+    "necessary_scientific_relationships": "圖像須與核定文字及資料一致；科學示意不可冒充實測。"
+  },
+  {
+    "page": 51,
+    "title": "誘答選項要看得出思考",
+    "purpose": "誘答選項要看得出思考",
+    "approved_copy": "Q1正解③：杯型、冰量、時間與環境都處理。\n①混淆位置；②混淆時間；④混淆冰量。\n每個錯項對應可追問的思考。",
+    "source_body": "公平比較題可用三種合理錯誤：\n只注意杯子相同；只注意時間相同；只注意初始冰量相同。\n正解必須同時處理關鍵條件。\n選項長度與結構要可比較。",
+    "sources": [
+      "S12"
+    ],
+    "visual": "四個公平比較方案以小型條件圖對照，不使用新增數據。正確③為相同杯、同冰量、同時間、同環境；其他三個各突出一個差異。標「教師解析」，不是學生空白卷。四選項核定條件表（依杯型／冰量／時間／環境）：①相同／相同／相同／不同；②相同／相同／不同／相同；③全部相同；④相同／不同／相同／相同。",
+    "allowed_numbers": [
+      "1"
+    ],
+    "forbidden": "新增數據、研究、題目、學生答案；無關器材；真假紀錄混淆",
+    "checks": [
+      "文字",
+      "數值與單位",
+      "科學關係",
+      "條件範圍",
+      "模擬與示例標示",
+      "可讀性",
+      "圖像與任務相關"
+    ],
+    "prompt": "Create ONE complete 16:9 Traditional Chinese professional workshop slide. Warm ivory, deep navy, teal and amber. Large clear high-contrast Chinese text. Meaningful scientific editorial illustration, not a generic text template.\nTITLE: 誘答選項要看得出思考\nAPPROVED VISIBLE COPY:\nQ1正解③：杯型、冰量、時間與環境都處理。\n①混淆位置；②混淆時間；④混淆冰量。\n每個錯項對應可追問的思考。\nVISUAL COMPOSITION:\n四個公平比較方案以小型條件圖對照，不使用新增數據。正確③為相同杯、同冰量、同時間、同環境；其他三個各突出一個差異。標「教師解析」，不是學生空白卷。四選項核定條件表（依杯型／冰量／時間／環境）：①相同／相同／相同／不同；②相同／相同／不同／相同；③全部相同；④相同／不同／相同／相同。\nNECESSARY RELATIONSHIPS:\n圖像須與核定文字及資料一致；科學示意不可冒充實測。\nFOOTER: AI教師工作流 · 錦湖國小 · 51\nNever print English instruction headings. Only approved visible copy and labels explicitly supplied in composition. No invented data, questions, worksheet text, quotes or student answers. Leave unknown fields blank. No numeric instrument readings unless supplied. Cups must be identical with identical clear lids; cotton and bubble wrap are cylindrical sleeves around OUTSIDE SIDE WALLS, NEVER over the top. Use no foil/cardboard. Weigh remaining solid ice, not whole cup or meltwater. Simulation data label exactly 教學用模擬資料，非學生實測. Student answers/dialogues must be labeled 自編示例; interfaces 操作示意 or 非實際介面. No time curve without time-series data. No lecturer portrait, fake QR code or unrelated lab equipment. Avoid tiny text. Show correct arrows and geometry. Keep one primary teaching task.",
+    "version": "2026-11-30-illustrated",
+    "necessary_scientific_relationships": "圖像須與核定文字及資料一致；科學示意不可冒充實測。"
+  },
+  {
+    "page": 52,
+    "title": "開放題要容納合理表述",
+    "purpose": "開放題要容納合理表述",
+    "approved_copy": "Q3共3分：\n熱由較暖環境傳向冰1分。\n冰吸熱融化1分。\n連結剩冰與設計表現1分。\n意思正確，可換句話說。",
+    "source_body": "Q3共3分：熱由較暖環境傳向冰1分；冰吸熱融化1分；連結剩冰與設計保冰表現1分。\n意思正確可換句話說。\n不因缺少術語，否定已清楚表達的概念。",
+    "sources": [
+      "S12"
+    ],
+    "visual": "學生解釋紙用三色標出三個核定給分句，旁為環境向冰的熱流與融化示意，三個1分標記對應正確。標「自編評分示例」，不自行給新答案。",
+    "allowed_numbers": [
+      "3",
+      "3",
+      "1",
+      "1",
+      "1"
+    ],
+    "forbidden": "新增數據、研究、題目、學生答案；無關器材；真假紀錄混淆",
+    "checks": [
+      "文字",
+      "數值與單位",
+      "科學關係",
+      "條件範圍",
+      "模擬與示例標示",
+      "可讀性",
+      "圖像與任務相關"
+    ],
+    "prompt": "Create ONE complete 16:9 Traditional Chinese professional workshop slide. Warm ivory, deep navy, teal and amber. Large clear high-contrast Chinese text. Meaningful scientific editorial illustration, not a generic text template.\nTITLE: 開放題要容納合理表述\nAPPROVED VISIBLE COPY:\nQ3共3分：\n熱由較暖環境傳向冰1分。\n冰吸熱融化1分。\n連結剩冰與設計表現1分。\n意思正確，可換句話說。\nVISUAL COMPOSITION:\n學生解釋紙用三色標出三個核定給分句，旁為環境向冰的熱流與融化示意，三個1分標記對應正確。標「自編評分示例」，不自行給新答案。\nNECESSARY RELATIONSHIPS:\n環境比冰溫暖時，淨熱傳由周圍傳向冰；冰吸熱融化。不能畫成冰向外放冷或淨熱流向外。\nFOOTER: AI教師工作流 · 錦湖國小 · 52\nNever print English instruction headings. Only approved visible copy and labels explicitly supplied in composition. No invented data, questions, worksheet text, quotes or student answers. Leave unknown fields blank. No numeric instrument readings unless supplied. Cups must be identical with identical clear lids; cotton and bubble wrap are cylindrical sleeves around OUTSIDE SIDE WALLS, NEVER over the top. Use no foil/cardboard. Weigh remaining solid ice, not whole cup or meltwater. Simulation data label exactly 教學用模擬資料，非學生實測. Student answers/dialogues must be labeled 自編示例; interfaces 操作示意 or 非實際介面. No time curve without time-series data. No lecturer portrait, fake QR code or unrelated lab equipment. Avoid tiny text. Show correct arrows and geometry. Keep one primary teaching task.",
+    "version": "2026-11-30-illustrated",
+    "necessary_scientific_relationships": "環境比冰溫暖時，淨熱傳由周圍傳向冰；冰吸熱融化。不能畫成冰向外放冷或淨熱流向外。"
+  },
+  {
+    "page": 53,
+    "title": "我的評量技能如何使用",
+    "purpose": "我的評量技能如何使用",
+    "approved_copy": "輸入：教材、年段、目的、題型、題數與配分。\n流程：分析、藍圖、命題、審題、修訂與驗收。\n輸出：學生卷、答案與追溯表。\n流程示意，非實際介面。",
+    "source_body": "輸入：教材、年段、目的、題型、題數、配分與限制。\n流程：分析、課綱對應、藍圖、命題、審題、修訂與驗收。\n輸出：學生卷、答案與追溯表。\n本次展示微型題組。",
+    "sources": [
+      "S12"
+    ],
+    "visual": "評量工作台從教材與設定卡進入，再產生三份不同用途的成品；學生卷留白、答案有核對記號、追溯表連到目標。只用核定標籤，沒有未提供試題。",
+    "allowed_numbers": [],
+    "forbidden": "新增數據、研究、題目、學生答案；無關器材；真假紀錄混淆",
+    "checks": [
+      "文字",
+      "數值與單位",
+      "科學關係",
+      "條件範圍",
+      "模擬與示例標示",
+      "可讀性",
+      "圖像與任務相關"
+    ],
+    "prompt": "Create ONE complete 16:9 Traditional Chinese professional workshop slide. Warm ivory, deep navy, teal and amber. Large clear high-contrast Chinese text. Meaningful scientific editorial illustration, not a generic text template.\nTITLE: 我的評量技能如何使用\nAPPROVED VISIBLE COPY:\n輸入：教材、年段、目的、題型、題數與配分。\n流程：分析、藍圖、命題、審題、修訂與驗收。\n輸出：學生卷、答案與追溯表。\n流程示意，非實際介面。\nVISUAL COMPOSITION:\n評量工作台從教材與設定卡進入，再產生三份不同用途的成品；學生卷留白、答案有核對記號、追溯表連到目標。只用核定標籤，沒有未提供試題。\nNECESSARY RELATIONSHIPS:\n圖像須與核定文字及資料一致；科學示意不可冒充實測。\nFOOTER: AI教師工作流 · 錦湖國小 · 53\nNever print English instruction headings. Only approved visible copy and labels explicitly supplied in composition. No invented data, questions, worksheet text, quotes or student answers. Leave unknown fields blank. No numeric instrument readings unless supplied. Cups must be identical with identical clear lids; cotton and bubble wrap are cylindrical sleeves around OUTSIDE SIDE WALLS, NEVER over the top. Use no foil/cardboard. Weigh remaining solid ice, not whole cup or meltwater. Simulation data label exactly 教學用模擬資料，非學生實測. Student answers/dialogues must be labeled 自編示例; interfaces 操作示意 or 非實際介面. No time curve without time-series data. No lecturer portrait, fake QR code or unrelated lab equipment. Avoid tiny text. Show correct arrows and geometry. Keep one primary teaching task.",
+    "version": "2026-11-30-illustrated",
+    "necessary_scientific_relationships": "圖像須與核定文字及資料一致；科學示意不可冒充實測。"
+  },
+  {
+    "page": 54,
+    "title": "審題要留下發現與修正",
+    "purpose": "審題要留下發現與修正",
+    "approved_copy": "初稿：哪種材料一定最好？\n問題：沒有條件與時間，結論過大。\n修正：依指定測試，哪種設計平均剩冰最多？\n複審：可由資料判斷，保留模擬標示。",
+    "source_body": "初稿：哪種材料一定最好？\n問題：無條件、無時間，答案過度外推。\n修正：依這組指定測試，哪種設計平均剩冰最多？\n複審：答案可由資料判斷，仍保留模擬標示。",
+    "sources": [
+      "S12"
+    ],
+    "visual": "編輯式審題前後對照，紅筆精確圈出「一定」，修正版以條件、時間、資料三個證據標記承接。無新增數據、無虛構審查人。",
+    "allowed_numbers": [],
+    "forbidden": "新增數據、研究、題目、學生答案；無關器材；真假紀錄混淆",
+    "checks": [
+      "文字",
+      "數值與單位",
+      "科學關係",
+      "條件範圍",
+      "模擬與示例標示",
+      "可讀性",
+      "圖像與任務相關"
+    ],
+    "prompt": "Create ONE complete 16:9 Traditional Chinese professional workshop slide. Warm ivory, deep navy, teal and amber. Large clear high-contrast Chinese text. Meaningful scientific editorial illustration, not a generic text template.\nTITLE: 審題要留下發現與修正\nAPPROVED VISIBLE COPY:\n初稿：哪種材料一定最好？\n問題：沒有條件與時間，結論過大。\n修正：依指定測試，哪種設計平均剩冰最多？\n複審：可由資料判斷，保留模擬標示。\nVISUAL COMPOSITION:\n編輯式審題前後對照，紅筆精確圈出「一定」，修正版以條件、時間、資料三個證據標記承接。無新增數據、無虛構審查人。\nNECESSARY RELATIONSHIPS:\n圖像須與核定文字及資料一致；科學示意不可冒充實測。\nFOOTER: AI教師工作流 · 錦湖國小 · 54\nNever print English instruction headings. Only approved visible copy and labels explicitly supplied in composition. No invented data, questions, worksheet text, quotes or student answers. Leave unknown fields blank. No numeric instrument readings unless supplied. Cups must be identical with identical clear lids; cotton and bubble wrap are cylindrical sleeves around OUTSIDE SIDE WALLS, NEVER over the top. Use no foil/cardboard. Weigh remaining solid ice, not whole cup or meltwater. Simulation data label exactly 教學用模擬資料，非學生實測. Student answers/dialogues must be labeled 自編示例; interfaces 操作示意 or 非實際介面. No time curve without time-series data. No lecturer portrait, fake QR code or unrelated lab equipment. Avoid tiny text. Show correct arrows and geometry. Keep one primary teaching task.",
+    "version": "2026-11-30-illustrated",
+    "necessary_scientific_relationships": "圖像須與核定文字及資料一致；科學示意不可冒充實測。"
+  },
+  {
+    "page": 55,
+    "title": "實作四：修好一組評量",
+    "purpose": "實作四：修好一組評量",
+    "approved_copy": "10分鐘：定目標2、生成3、審題3、修訂2。\n交付：題目、答案、配分、目標對應與修訂。\n至少親自重做一題和所有選項。",
+    "source_body": "10分鐘：定目標2分、生成題組3分、逐題檢查3分、修訂與驗收2分。\n交付：題目、答案、配分、目標對應與一處修訂。\n至少親自重做一題與所有選項。",
+    "sources": [
+      "S12"
+    ],
+    "visual": "四個命題操作步驟形成工作紙修訂流程，2/3/3/2時間標記，最後一份作品連到答案與目標核對，不生成未核定題目。",
+    "allowed_numbers": [
+      "10",
+      "2",
+      "3",
+      "3",
+      "2"
+    ],
+    "forbidden": "新增數據、研究、題目、學生答案；無關器材；真假紀錄混淆",
+    "checks": [
+      "文字",
+      "數值與單位",
+      "科學關係",
+      "條件範圍",
+      "模擬與示例標示",
+      "可讀性",
+      "圖像與任務相關"
+    ],
+    "prompt": "Create ONE complete 16:9 Traditional Chinese professional workshop slide. Warm ivory, deep navy, teal and amber. Large clear high-contrast Chinese text. Meaningful scientific editorial illustration, not a generic text template.\nTITLE: 實作四：修好一組評量\nAPPROVED VISIBLE COPY:\n10分鐘：定目標2、生成3、審題3、修訂2。\n交付：題目、答案、配分、目標對應與修訂。\n至少親自重做一題和所有選項。\nVISUAL COMPOSITION:\n四個命題操作步驟形成工作紙修訂流程，2/3/3/2時間標記，最後一份作品連到答案與目標核對，不生成未核定題目。\nNECESSARY RELATIONSHIPS:\n圖像須與核定文字及資料一致；科學示意不可冒充實測。\nFOOTER: AI教師工作流 · 錦湖國小 · 55\nNever print English instruction headings. Only approved visible copy and labels explicitly supplied in composition. No invented data, questions, worksheet text, quotes or student answers. Leave unknown fields blank. No numeric instrument readings unless supplied. Cups must be identical with identical clear lids; cotton and bubble wrap are cylindrical sleeves around OUTSIDE SIDE WALLS, NEVER over the top. Use no foil/cardboard. Weigh remaining solid ice, not whole cup or meltwater. Simulation data label exactly 教學用模擬資料，非學生實測. Student answers/dialogues must be labeled 自編示例; interfaces 操作示意 or 非實際介面. No time curve without time-series data. No lecturer portrait, fake QR code or unrelated lab equipment. Avoid tiny text. Show correct arrows and geometry. Keep one primary teaching task.",
+    "version": "2026-11-30-illustrated",
+    "necessary_scientific_relationships": "圖像須與核定文字及資料一致；科學示意不可冒充實測。"
+  },
+  {
+    "page": 56,
+    "title": "把常用流程寫成技能規格",
+    "purpose": "把常用流程寫成技能規格",
+    "approved_copy": "把常用工作整理成技能：\n用途與輸入 → 流程與輸出\n品質與例外 → 測試與修訂\n先讓同一工作穩定完成。",
+    "source_body": "名稱與用途；何時使用。\n必要輸入與工作步驟。\n輸出格式與品質標準。\n缺資料怎麼處理、用什麼案例測試。\n先讓同一工作穩定完成，再增加功能。",
+    "sources": [
+      "S13"
+    ],
+    "visual": "CER教練工作流程被收進一份技能規格小冊，再由同一規格產生三次一致格式的回饋稿；標用途、輸入、流程、輸出、驗收、測試，不新增工具能力。",
+    "allowed_numbers": [],
+    "forbidden": "新增數據、研究、題目、學生答案；無關器材；真假紀錄混淆",
+    "checks": [
+      "文字",
+      "數值與單位",
+      "科學關係",
+      "條件範圍",
+      "模擬與示例標示",
+      "可讀性",
+      "圖像與任務相關"
+    ],
+    "prompt": "Create ONE complete 16:9 Traditional Chinese professional workshop slide. Warm ivory, deep navy, teal and amber. Large clear high-contrast Chinese text. Meaningful scientific editorial illustration, not a generic text template.\nTITLE: 把常用流程寫成技能規格\nAPPROVED VISIBLE COPY:\n把常用工作整理成技能：\n用途與輸入 → 流程與輸出\n品質與例外 → 測試與修訂\n先讓同一工作穩定完成。\nVISUAL COMPOSITION:\nCER教練工作流程被收進一份技能規格小冊，再由同一規格產生三次一致格式的回饋稿；標用途、輸入、流程、輸出、驗收、測試，不新增工具能力。\nNECESSARY RELATIONSHIPS:\n圖像須與核定文字及資料一致；科學示意不可冒充實測。\nFOOTER: AI教師工作流 · 錦湖國小 · 56\nNever print English instruction headings. Only approved visible copy and labels explicitly supplied in composition. No invented data, questions, worksheet text, quotes or student answers. Leave unknown fields blank. No numeric instrument readings unless supplied. Cups must be identical with identical clear lids; cotton and bubble wrap are cylindrical sleeves around OUTSIDE SIDE WALLS, NEVER over the top. Use no foil/cardboard. Weigh remaining solid ice, not whole cup or meltwater. Simulation data label exactly 教學用模擬資料，非學生實測. Student answers/dialogues must be labeled 自編示例; interfaces 操作示意 or 非實際介面. No time curve without time-series data. No lecturer portrait, fake QR code or unrelated lab equipment. Avoid tiny text. Show correct arrows and geometry. Keep one primary teaching task.",
+    "version": "2026-11-30-illustrated",
+    "necessary_scientific_relationships": "圖像須與核定文字及資料一致；科學示意不可冒充實測。"
+  },
+  {
+    "page": 57,
+    "title": "技能串接時，交接資料也要清楚",
+    "purpose": "技能串接時，交接資料也要清楚",
+    "approved_copy": "備課交接目標與證據。\n查證交接來源、限制與修正版。\n評量使用核對過的教材版本。\n教師檢查後，再進下一步。",
+    "source_body": "備課輸出目標與證據。\n查證輸出來源、限制與修正內容。\n評量只使用核對過的教材版本。\n教師檢查交接資料，再進入下一步。\n整段流程保留版本與待查清單。",
+    "sources": [
+      "S11",
+      "S12",
+      "S13"
+    ],
+    "visual": "三個相接的文件工作站，用版本檔案封套串起；待查便條留在旁邊不能進入正式命題。紙稿只用核定短標籤，不放本機檔案路徑。",
+    "allowed_numbers": [],
+    "forbidden": "新增數據、研究、題目、學生答案；無關器材；真假紀錄混淆",
+    "checks": [
+      "文字",
+      "數值與單位",
+      "科學關係",
+      "條件範圍",
+      "模擬與示例標示",
+      "可讀性",
+      "圖像與任務相關"
+    ],
+    "prompt": "Create ONE complete 16:9 Traditional Chinese professional workshop slide. Warm ivory, deep navy, teal and amber. Large clear high-contrast Chinese text. Meaningful scientific editorial illustration, not a generic text template.\nTITLE: 技能串接時，交接資料也要清楚\nAPPROVED VISIBLE COPY:\n備課交接目標與證據。\n查證交接來源、限制與修正版。\n評量使用核對過的教材版本。\n教師檢查後，再進下一步。\nVISUAL COMPOSITION:\n三個相接的文件工作站，用版本檔案封套串起；待查便條留在旁邊不能進入正式命題。紙稿只用核定短標籤，不放本機檔案路徑。\nNECESSARY RELATIONSHIPS:\n圖像須與核定文字及資料一致；科學示意不可冒充實測。\nFOOTER: AI教師工作流 · 錦湖國小 · 57\nNever print English instruction headings. Only approved visible copy and labels explicitly supplied in composition. No invented data, questions, worksheet text, quotes or student answers. Leave unknown fields blank. No numeric instrument readings unless supplied. Cups must be identical with identical clear lids; cotton and bubble wrap are cylindrical sleeves around OUTSIDE SIDE WALLS, NEVER over the top. Use no foil/cardboard. Weigh remaining solid ice, not whole cup or meltwater. Simulation data label exactly 教學用模擬資料，非學生實測. Student answers/dialogues must be labeled 自編示例; interfaces 操作示意 or 非實際介面. No time curve without time-series data. No lecturer portrait, fake QR code or unrelated lab equipment. Avoid tiny text. Show correct arrows and geometry. Keep one primary teaching task.",
+    "version": "2026-11-30-illustrated",
+    "necessary_scientific_relationships": "圖像須與核定文字及資料一致；科學示意不可冒充實測。"
+  },
+  {
+    "page": 58,
+    "title": "成果檢核：你能拿出證據嗎？",
+    "purpose": "成果檢核：你能拿出證據嗎？",
+    "approved_copy": "拿作品核對：\n目標與任務、數據與單位、CER與推理、答案與配分。\n有教師修訂；未完成就標未完成。",
+    "source_body": "目標與任務對齊。\n數據、單位、來源可追溯。\nCER能看見證據與推理。\n評量答案與配分一致。\n有教師修訂與下一步。\n未完成項明確標示。",
+    "sources": [
+      "S14"
+    ],
+    "visual": "教師核對一套實際成品的放大視角，筆圈出資料與單位、CER連結、配分三處；通過與未完成用不同標記，不把所有項目預先打勾。",
+    "allowed_numbers": [],
+    "forbidden": "新增數據、研究、題目、學生答案；無關器材；真假紀錄混淆",
+    "checks": [
+      "文字",
+      "數值與單位",
+      "科學關係",
+      "條件範圍",
+      "模擬與示例標示",
+      "可讀性",
+      "圖像與任務相關"
+    ],
+    "prompt": "Create ONE complete 16:9 Traditional Chinese professional workshop slide. Warm ivory, deep navy, teal and amber. Large clear high-contrast Chinese text. Meaningful scientific editorial illustration, not a generic text template.\nTITLE: 成果檢核：你能拿出證據嗎？\nAPPROVED VISIBLE COPY:\n拿作品核對：\n目標與任務、數據與單位、CER與推理、答案與配分。\n有教師修訂；未完成就標未完成。\nVISUAL COMPOSITION:\n教師核對一套實際成品的放大視角，筆圈出資料與單位、CER連結、配分三處；通過與未完成用不同標記，不把所有項目預先打勾。\nNECESSARY RELATIONSHIPS:\n圖像須與核定文字及資料一致；科學示意不可冒充實測。\nFOOTER: AI教師工作流 · 錦湖國小 · 58\nNever print English instruction headings. Only approved visible copy and labels explicitly supplied in composition. No invented data, questions, worksheet text, quotes or student answers. Leave unknown fields blank. No numeric instrument readings unless supplied. Cups must be identical with identical clear lids; cotton and bubble wrap are cylindrical sleeves around OUTSIDE SIDE WALLS, NEVER over the top. Use no foil/cardboard. Weigh remaining solid ice, not whole cup or meltwater. Simulation data label exactly 教學用模擬資料，非學生實測. Student answers/dialogues must be labeled 自編示例; interfaces 操作示意 or 非實際介面. No time curve without time-series data. No lecturer portrait, fake QR code or unrelated lab equipment. Avoid tiny text. Show correct arrows and geometry. Keep one primary teaching task.",
+    "version": "2026-11-30-illustrated",
+    "necessary_scientific_relationships": "圖像須與核定文字及資料一致；科學示意不可冒充實測。"
+  },
+  {
+    "page": 59,
+    "title": "下週只試一個可觀察的改變",
+    "purpose": "下週只試一個可觀察的改變",
+    "approved_copy": "下週試一個可觀察的改變：\n單元、AI協助、學生自己做、蒐集證據、回看方式。",
+    "source_body": "我選的單元：＿＿\n我會用AI協助：＿＿\n學生必須自己完成：＿＿\n我收集的證據：＿＿\n我判斷是否值得再用的方法：＿＿",
+    "sources": [
+      "S14"
+    ],
+    "visual": "一張可帶走的行動卡連到真實課堂任務小圖：教案、學生記錄、證據資料夾與回看日曆。欄位可留書寫線，不生成日期或成效數字。",
+    "allowed_numbers": [],
+    "forbidden": "新增數據、研究、題目、學生答案；無關器材；真假紀錄混淆",
+    "checks": [
+      "文字",
+      "數值與單位",
+      "科學關係",
+      "條件範圍",
+      "模擬與示例標示",
+      "可讀性",
+      "圖像與任務相關"
+    ],
+    "prompt": "Create ONE complete 16:9 Traditional Chinese professional workshop slide. Warm ivory, deep navy, teal and amber. Large clear high-contrast Chinese text. Meaningful scientific editorial illustration, not a generic text template.\nTITLE: 下週只試一個可觀察的改變\nAPPROVED VISIBLE COPY:\n下週試一個可觀察的改變：\n單元、AI協助、學生自己做、蒐集證據、回看方式。\nVISUAL COMPOSITION:\n一張可帶走的行動卡連到真實課堂任務小圖：教案、學生記錄、證據資料夾與回看日曆。欄位可留書寫線，不生成日期或成效數字。\nNECESSARY RELATIONSHIPS:\n圖像須與核定文字及資料一致；科學示意不可冒充實測。\nFOOTER: AI教師工作流 · 錦湖國小 · 59\nNever print English instruction headings. Only approved visible copy and labels explicitly supplied in composition. No invented data, questions, worksheet text, quotes or student answers. Leave unknown fields blank. No numeric instrument readings unless supplied. Cups must be identical with identical clear lids; cotton and bubble wrap are cylindrical sleeves around OUTSIDE SIDE WALLS, NEVER over the top. Use no foil/cardboard. Weigh remaining solid ice, not whole cup or meltwater. Simulation data label exactly 教學用模擬資料，非學生實測. Student answers/dialogues must be labeled 自編示例; interfaces 操作示意 or 非實際介面. No time curve without time-series data. No lecturer portrait, fake QR code or unrelated lab equipment. Avoid tiny text. Show correct arrows and geometry. Keep one primary teaching task.",
+    "version": "2026-11-30-illustrated",
+    "necessary_scientific_relationships": "圖像須與核定文字及資料一致；科學示意不可冒充實測。"
+  },
+  {
+    "page": 60,
+    "title": "離場任務：交付一份可用成果",
+    "purpose": "離場任務：交付一份可用成果",
+    "approved_copy": "離場提交一份可用成果。\n附AI草稿、教師修改與驗收理由。\n說明一項保留的判斷與一項待查問題。",
+    "source_body": "選一份成果，附上AI草稿、教師修改與驗收理由。\n說明一項你保留的判斷、一項仍待查證的問題。\n用學生會留下的證據，說明你準備怎麼教。",
+    "sources": [
+      "S14"
+    ],
+    "visual": "三張前後稿與驗收單被夾成個人成果包，箭頭指向下一週教學桌面；待查問題保留問號，無假上傳平台或QR碼。",
+    "allowed_numbers": [],
+    "forbidden": "新增數據、研究、題目、學生答案；無關器材；真假紀錄混淆",
+    "checks": [
+      "文字",
+      "數值與單位",
+      "科學關係",
+      "條件範圍",
+      "模擬與示例標示",
+      "可讀性",
+      "圖像與任務相關"
+    ],
+    "prompt": "Create ONE complete 16:9 Traditional Chinese professional workshop slide. Warm ivory, deep navy, teal and amber. Large clear high-contrast Chinese text. Meaningful scientific editorial illustration, not a generic text template.\nTITLE: 離場任務：交付一份可用成果\nAPPROVED VISIBLE COPY:\n離場提交一份可用成果。\n附AI草稿、教師修改與驗收理由。\n說明一項保留的判斷與一項待查問題。\nVISUAL COMPOSITION:\n三張前後稿與驗收單被夾成個人成果包，箭頭指向下一週教學桌面；待查問題保留問號，無假上傳平台或QR碼。\nNECESSARY RELATIONSHIPS:\n圖像須與核定文字及資料一致；科學示意不可冒充實測。\nFOOTER: AI教師工作流 · 錦湖國小 · 60\nNever print English instruction headings. Only approved visible copy and labels explicitly supplied in composition. No invented data, questions, worksheet text, quotes or student answers. Leave unknown fields blank. No numeric instrument readings unless supplied. Cups must be identical with identical clear lids; cotton and bubble wrap are cylindrical sleeves around OUTSIDE SIDE WALLS, NEVER over the top. Use no foil/cardboard. Weigh remaining solid ice, not whole cup or meltwater. Simulation data label exactly 教學用模擬資料，非學生實測. Student answers/dialogues must be labeled 自編示例; interfaces 操作示意 or 非實際介面. No time curve without time-series data. No lecturer portrait, fake QR code or unrelated lab equipment. Avoid tiny text. Show correct arrows and geometry. Keep one primary teaching task.",
+    "version": "2026-11-30-illustrated",
+    "necessary_scientific_relationships": "圖像須與核定文字及資料一致；科學示意不可冒充實測。"
+  },
+  {
+    "page": 61,
+    "title": "完整查證報告如何閱讀",
+    "purpose": "完整查證報告如何閱讀",
+    "approved_copy": "報告逐項呈現：\n主張、判定、支持範圍、來源、信心與修正。\n化學反應有支持，不代表植物效果已確認。\n待查主張：蛋殼加醋會反應，所以能讓所有植物長更好。",
+    "source_body": "逐項列：原主張、判定、證據支持範圍、來源、信心與修正。\n化學反應有支持，不代表植物效果已確認。\n最終報告附2026-11-30查核日期與待查項。",
+    "sources": [
+      "S3",
+      "S4",
+      "S5",
+      "S11"
+    ],
+    "visual": "完整查證報告剖面，一行核定主張被放大對照證據邊界；化學杯與植物兩側證據分開。標「自編查證示例」，不生成新研究題名。化學示例必須是蛋殼及透明醋液，不使用無關藍色液體。",
+    "allowed_numbers": [],
+    "forbidden": "新增數據、研究、題目、學生答案；無關器材；真假紀錄混淆",
+    "checks": [
+      "文字",
+      "數值與單位",
+      "科學關係",
+      "條件範圍",
+      "模擬與示例標示",
+      "可讀性",
+      "圖像與任務相關"
+    ],
+    "prompt": "Create ONE complete 16:9 Traditional Chinese professional workshop slide. Warm ivory, deep navy, teal and amber. Large clear high-contrast Chinese text. Meaningful scientific editorial illustration, not a generic text template.\nTITLE: 完整查證報告如何閱讀\nAPPROVED VISIBLE COPY:\n報告逐項呈現：\n主張、判定、支持範圍、來源、信心與修正。\n化學反應有支持，不代表植物效果已確認。\n待查主張：蛋殼加醋會反應，所以能讓所有植物長更好。\nVISUAL COMPOSITION:\n完整查證報告剖面，一行核定主張被放大對照證據邊界；化學杯與植物兩側證據分開。標「自編查證示例」，不生成新研究題名。化學示例必須是蛋殼及透明醋液，不使用無關藍色液體。\nNECESSARY RELATIONSHIPS:\n圖像須與核定文字及資料一致；科學示意不可冒充實測。\nFOOTER: AI教師工作流 · 錦湖國小 · 61\nNever print English instruction headings. Only approved visible copy and labels explicitly supplied in composition. No invented data, questions, worksheet text, quotes or student answers. Leave unknown fields blank. No numeric instrument readings unless supplied. Cups must be identical with identical clear lids; cotton and bubble wrap are cylindrical sleeves around OUTSIDE SIDE WALLS, NEVER over the top. Use no foil/cardboard. Weigh remaining solid ice, not whole cup or meltwater. Simulation data label exactly 教學用模擬資料，非學生實測. Student answers/dialogues must be labeled 自編示例; interfaces 操作示意 or 非實際介面. No time curve without time-series data. No lecturer portrait, fake QR code or unrelated lab equipment. Avoid tiny text. Show correct arrows and geometry. Keep one primary teaching task.",
+    "version": "2026-11-30-illustrated",
+    "necessary_scientific_relationships": "圖像須與核定文字及資料一致；科學示意不可冒充實測。"
+  },
+  {
+    "page": 62,
+    "title": "光路圖：錯在哪裡，怎麼改？",
+    "purpose": "光路圖：錯在哪裡，怎麼改？",
+    "approved_copy": "刻意錯例與正確圖分開。\n正確：法線垂直鏡面；入射朝內，反射朝外。\n兩角都從法線量起。",
+    "source_body": "刻意錯例：法線傾斜、入射箭頭離開鏡面、角度從鏡面量起。\n修正：法線垂直鏡面，入射朝內、反射朝外，兩角以法線為基準。\n錯例與正例必須清楚分區。",
+    "sources": [
+      "S7"
+    ],
+    "visual": "左右對照：左明標「刻意錯例」畫傾斜法線與反向入射箭頭；右明標「正確示意」水平鏡面、垂直法線、入射左上向下、反射右上向外，左右角度相等，角度從法線量起。不標示數值角度；法線垂直鏡面，兩角以法線為基準，入射朝鏡面、反射離鏡面。",
+    "allowed_numbers": [],
+    "forbidden": "新增數據、研究、題目、學生答案；無關器材；真假紀錄混淆",
+    "checks": [
+      "文字",
+      "數值與單位",
+      "科學關係",
+      "條件範圍",
+      "模擬與示例標示",
+      "可讀性",
+      "圖像與任務相關"
+    ],
+    "prompt": "Create ONE complete 16:9 Traditional Chinese professional workshop slide. Warm ivory, deep navy, teal and amber. Large clear high-contrast Chinese text. Meaningful scientific editorial illustration, not a generic text template.\nTITLE: 光路圖：錯在哪裡，怎麼改？\nAPPROVED VISIBLE COPY:\n刻意錯例與正確圖分開。\n正確：法線垂直鏡面；入射朝內，反射朝外。\n兩角都從法線量起。\nVISUAL COMPOSITION:\n左右對照：左明標「刻意錯例」畫傾斜法線與反向入射箭頭；右明標「正確示意」水平鏡面、垂直法線、入射左上向下、反射右上向外，左右角度相等，角度從法線量起。不標示數值角度；法線垂直鏡面，兩角以法線為基準，入射朝鏡面、反射離鏡面。\nNECESSARY RELATIONSHIPS:\n圖像須與核定文字及資料一致；科學示意不可冒充實測。\nFOOTER: AI教師工作流 · 錦湖國小 · 62\nNever print English instruction headings. Only approved visible copy and labels explicitly supplied in composition. No invented data, questions, worksheet text, quotes or student answers. Leave unknown fields blank. No numeric instrument readings unless supplied. Cups must be identical with identical clear lids; cotton and bubble wrap are cylindrical sleeves around OUTSIDE SIDE WALLS, NEVER over the top. Use no foil/cardboard. Weigh remaining solid ice, not whole cup or meltwater. Simulation data label exactly 教學用模擬資料，非學生實測. Student answers/dialogues must be labeled 自編示例; interfaces 操作示意 or 非實際介面. No time curve without time-series data. No lecturer portrait, fake QR code or unrelated lab equipment. Avoid tiny text. Show correct arrows and geometry. Keep one primary teaching task.",
+    "version": "2026-11-30-illustrated",
+    "necessary_scientific_relationships": "圖像須與核定文字及資料一致；科學示意不可冒充實測。"
+  },
+  {
+    "page": 63,
+    "title": "主案例完整資料索引",
+    "purpose": "主案例完整資料索引",
+    "approved_copy": "初始每杯30.0 g；終點20分鐘。\n不包覆17、18、19 g；棉布22、23、24 g；氣泡布24、25、26 g。\n平均18、23、25 g。\n教學用模擬資料，非學生實測",
+    "source_body": "初始每杯30.0 g，終點20分鐘。\n不包覆17、18、19 g；棉布22、23、24 g；氣泡布24、25、26 g。\n平均18、23、25 g；範圍17–19、22–24、24–26 g。\n教學用模擬資料，非學生實測。",
+    "sources": [
+      "S14"
+    ],
+    "visual": "左側三種杯身外包覆與完整九筆表格、平均值；右側依設計分三欄樣本索引，不包覆17/18/19g，棉布22/23/24g，氣泡布24/25/26g。核定標題「依包覆設計整理九筆紀錄」。不畫比例圖、座標軸或時間曲線。",
+    "allowed_numbers": [
+      "30.0",
+      "20",
+      "17",
+      "18",
+      "19",
+      "22",
+      "23",
+      "24",
+      "24",
+      "25",
+      "26",
+      "18",
+      "23",
+      "25"
+    ],
+    "forbidden": "新增數據、研究、題目、學生答案；無關器材；真假紀錄混淆",
+    "checks": [
+      "文字",
+      "數值與單位",
+      "科學關係",
+      "條件範圍",
+      "模擬與示例標示",
+      "可讀性",
+      "圖像與任務相關"
+    ],
+    "prompt": "Create ONE complete 16:9 Traditional Chinese professional workshop slide. Warm ivory, deep navy, teal and amber. Large clear high-contrast Chinese text. Meaningful scientific editorial illustration, not a generic text template.\nTITLE: 主案例完整資料索引\nAPPROVED VISIBLE COPY:\n初始每杯30.0 g；終點20分鐘。\n不包覆17、18、19 g；棉布22、23、24 g；氣泡布24、25、26 g。\n平均18、23、25 g。\n教學用模擬資料，非學生實測\nVISUAL COMPOSITION:\n左側三種杯身外包覆與完整九筆表格、平均值；右側依設計分三欄樣本索引，不包覆17/18/19g，棉布22/23/24g，氣泡布24/25/26g。核定標題「依包覆設計整理九筆紀錄」。不畫比例圖、座標軸或時間曲線。\nNECESSARY RELATIONSHIPS:\n圖像須與核定文字及資料一致；科學示意不可冒充實測。\nFOOTER: AI教師工作流 · 錦湖國小 · 63\nNever print English instruction headings. Only approved visible copy and labels explicitly supplied in composition. No invented data, questions, worksheet text, quotes or student answers. Leave unknown fields blank. No numeric instrument readings unless supplied. Cups must be identical with identical clear lids; cotton and bubble wrap are cylindrical sleeves around OUTSIDE SIDE WALLS, NEVER over the top. Use no foil/cardboard. Weigh remaining solid ice, not whole cup or meltwater. Simulation data label exactly 教學用模擬資料，非學生實測. Student answers/dialogues must be labeled 自編示例; interfaces 操作示意 or 非實際介面. No time curve without time-series data. No lecturer portrait, fake QR code or unrelated lab equipment. Avoid tiny text. Show correct arrows and geometry. Keep one primary teaching task.",
+    "version": "2026-11-30-illustrated",
+    "necessary_scientific_relationships": "圖像須與核定文字及資料一致；科學示意不可冒充實測。"
+  },
+  {
+    "page": 64,
+    "title": "三份CER答案的逐項評分",
+    "purpose": "三份CER答案的逐項評分",
+    "approved_copy": "自編作品與逐項評分：\n甲C1/E0/R0/L0＝1\n乙C2/E3/R1/L1＝7\n丙C3/E3/R3/L3＝12\n每項給分都指回作品證據。",
+    "source_body": "自編示例甲：C1/E0/R0/L0＝1。\n乙：C2/E3/R1/L1＝7。\n丙：C3/E3/R3/L3＝12。\n評分要指向原句，回饋只先處理最關鍵缺口。",
+    "sources": [
+      "S6"
+    ],
+    "visual": "三份作品與四色C/E/R/L評分矩陣清楚對照，透過完整程度與連結線讓作品差異可見；僅印核定分數，不自行補學生原句。全部標為自編示例。每份答案均使用同一套完整資料；每列縮圖均是相同三種設計，不能以某一材料代表某一評分等級。",
+    "allowed_numbers": [
+      "1",
+      "0",
+      "0",
+      "0",
+      "1",
+      "2",
+      "3",
+      "1",
+      "1",
+      "7",
+      "3",
+      "3",
+      "3",
+      "3",
+      "12"
+    ],
+    "forbidden": "新增數據、研究、題目、學生答案；無關器材；真假紀錄混淆",
+    "checks": [
+      "文字",
+      "數值與單位",
+      "科學關係",
+      "條件範圍",
+      "模擬與示例標示",
+      "可讀性",
+      "圖像與任務相關"
+    ],
+    "prompt": "Create ONE complete 16:9 Traditional Chinese professional workshop slide. Warm ivory, deep navy, teal and amber. Large clear high-contrast Chinese text. Meaningful scientific editorial illustration, not a generic text template.\nTITLE: 三份CER答案的逐項評分\nAPPROVED VISIBLE COPY:\n自編作品與逐項評分：\n甲C1/E0/R0/L0＝1\n乙C2/E3/R1/L1＝7\n丙C3/E3/R3/L3＝12\n每項給分都指回作品證據。\nVISUAL COMPOSITION:\n三份作品與四色C/E/R/L評分矩陣清楚對照，透過完整程度與連結線讓作品差異可見；僅印核定分數，不自行補學生原句。全部標為自編示例。每份答案均使用同一套完整資料；每列縮圖均是相同三種設計，不能以某一材料代表某一評分等級。\nNECESSARY RELATIONSHIPS:\n圖像須與核定文字及資料一致；科學示意不可冒充實測。\nFOOTER: AI教師工作流 · 錦湖國小 · 64\nNever print English instruction headings. Only approved visible copy and labels explicitly supplied in composition. No invented data, questions, worksheet text, quotes or student answers. Leave unknown fields blank. No numeric instrument readings unless supplied. Cups must be identical with identical clear lids; cotton and bubble wrap are cylindrical sleeves around OUTSIDE SIDE WALLS, NEVER over the top. Use no foil/cardboard. Weigh remaining solid ice, not whole cup or meltwater. Simulation data label exactly 教學用模擬資料，非學生實測. Student answers/dialogues must be labeled 自編示例; interfaces 操作示意 or 非實際介面. No time curve without time-series data. No lecturer portrait, fake QR code or unrelated lab equipment. Avoid tiny text. Show correct arrows and geometry. Keep one primary teaching task.",
+    "version": "2026-11-30-illustrated",
+    "necessary_scientific_relationships": "圖像須與核定文字及資料一致；科學示意不可冒充實測。"
+  },
+  {
+    "page": 65,
+    "title": "CER支架從追問開始",
+    "purpose": "CER支架從追問開始",
+    "approved_copy": "起步：哪兩筆資料？\n進階：如何支持主張？\n深化：用了哪個概念？\n反思：換條件需重測嗎？\n一次只問一個問題。",
+    "source_body": "起步：你看到哪兩筆資料？\n進階：資料如何支持你的主張？\n深化：你的解釋用了哪個概念？\n反思：哪些條件改變後需要重測？\n一次只問一個問題，讓學生先回答。",
+    "sources": [
+      "S6"
+    ],
+    "visual": "四階教師追問路徑，從資料放大鏡走到證據連線、概念橋、條件邊界；對話泡泡各用核定問句，學生回應區不預填答案。",
+    "allowed_numbers": [],
+    "forbidden": "新增數據、研究、題目、學生答案；無關器材；真假紀錄混淆",
+    "checks": [
+      "文字",
+      "數值與單位",
+      "科學關係",
+      "條件範圍",
+      "模擬與示例標示",
+      "可讀性",
+      "圖像與任務相關"
+    ],
+    "prompt": "Create ONE complete 16:9 Traditional Chinese professional workshop slide. Warm ivory, deep navy, teal and amber. Large clear high-contrast Chinese text. Meaningful scientific editorial illustration, not a generic text template.\nTITLE: CER支架從追問開始\nAPPROVED VISIBLE COPY:\n起步：哪兩筆資料？\n進階：如何支持主張？\n深化：用了哪個概念？\n反思：換條件需重測嗎？\n一次只問一個問題。\nVISUAL COMPOSITION:\n四階教師追問路徑，從資料放大鏡走到證據連線、概念橋、條件邊界；對話泡泡各用核定問句，學生回應區不預填答案。\nNECESSARY RELATIONSHIPS:\n圖像須與核定文字及資料一致；科學示意不可冒充實測。\nFOOTER: AI教師工作流 · 錦湖國小 · 65\nNever print English instruction headings. Only approved visible copy and labels explicitly supplied in composition. No invented data, questions, worksheet text, quotes or student answers. Leave unknown fields blank. No numeric instrument readings unless supplied. Cups must be identical with identical clear lids; cotton and bubble wrap are cylindrical sleeves around OUTSIDE SIDE WALLS, NEVER over the top. Use no foil/cardboard. Weigh remaining solid ice, not whole cup or meltwater. Simulation data label exactly 教學用模擬資料，非學生實測. Student answers/dialogues must be labeled 自編示例; interfaces 操作示意 or 非實際介面. No time curve without time-series data. No lecturer portrait, fake QR code or unrelated lab equipment. Avoid tiny text. Show correct arrows and geometry. Keep one primary teaching task.",
+    "version": "2026-11-30-illustrated",
+    "necessary_scientific_relationships": "圖像須與核定文字及資料一致；科學示意不可冒充實測。"
+  },
+  {
+    "page": 66,
+    "title": "完整探究學習單的使用順序",
+    "purpose": "完整探究學習單的使用順序",
+    "approved_copy": "預測 → 方法 → 原始資料\n解釋 → 限制 → 修訂\n實測空白版與模擬範例分開。",
+    "source_body": "預測留在前面；方法寫到可重做。\n資料欄保留全部結果與單位。\n解釋欄連接數據和概念。\n最後寫限制、修訂與AI協助範圍。\n可列印版見教師工具包。",
+    "sources": [
+      "S1"
+    ],
+    "visual": "完整探究學習單的俯視構圖，六個區域有具體觀察與測量圖示；實測記錄表留空，旁有清楚分離的「模擬範例」封套，不出現虛構實測數字。",
+    "allowed_numbers": [],
+    "forbidden": "新增數據、研究、題目、學生答案；無關器材；真假紀錄混淆",
+    "checks": [
+      "文字",
+      "數值與單位",
+      "科學關係",
+      "條件範圍",
+      "模擬與示例標示",
+      "可讀性",
+      "圖像與任務相關"
+    ],
+    "prompt": "Create ONE complete 16:9 Traditional Chinese professional workshop slide. Warm ivory, deep navy, teal and amber. Large clear high-contrast Chinese text. Meaningful scientific editorial illustration, not a generic text template.\nTITLE: 完整探究學習單的使用順序\nAPPROVED VISIBLE COPY:\n預測 → 方法 → 原始資料\n解釋 → 限制 → 修訂\n實測空白版與模擬範例分開。\nVISUAL COMPOSITION:\n完整探究學習單的俯視構圖，六個區域有具體觀察與測量圖示；實測記錄表留空，旁有清楚分離的「模擬範例」封套，不出現虛構實測數字。\nNECESSARY RELATIONSHIPS:\n環境比冰溫暖時，淨熱傳由周圍傳向冰；冰吸熱融化。不能畫成冰向外放冷或淨熱流向外。\nFOOTER: AI教師工作流 · 錦湖國小 · 66\nNever print English instruction headings. Only approved visible copy and labels explicitly supplied in composition. No invented data, questions, worksheet text, quotes or student answers. Leave unknown fields blank. No numeric instrument readings unless supplied. Cups must be identical with identical clear lids; cotton and bubble wrap are cylindrical sleeves around OUTSIDE SIDE WALLS, NEVER over the top. Use no foil/cardboard. Weigh remaining solid ice, not whole cup or meltwater. Simulation data label exactly 教學用模擬資料，非學生實測. Student answers/dialogues must be labeled 自編示例; interfaces 操作示意 or 非實際介面. No time curve without time-series data. No lecturer portrait, fake QR code or unrelated lab equipment. Avoid tiny text. Show correct arrows and geometry. Keep one primary teaching task.",
+    "version": "2026-11-30-illustrated",
+    "necessary_scientific_relationships": "環境比冰溫暖時，淨熱傳由周圍傳向冰；冰吸熱融化。不能畫成冰向外放冷或淨熱流向外。"
+  },
+  {
+    "page": 67,
+    "title": "差異化教材仍共享核心標準",
+    "purpose": "差異化教材仍共享核心標準",
+    "approved_copy": "不同表達，共同判準：\n口述、圖表標記、文字CER。\n依概念與證據評量，不以字數判高低。",
+    "source_body": "圖像與口述支架：指出兩組數據。\n表格與句型支架：完成CER。\n延伸支架：檢查方法與外推。\n評量依概念與證據，不以字數或排版判斷高低。",
+    "sources": [
+      "S14"
+    ],
+    "visual": "同一問題分成口述泡泡、畫圖標記、文字稿三種學生產出，三者共同連到「概念／證據」驗收尺。不要以高低階台階暗示能力優劣。",
+    "allowed_numbers": [],
+    "forbidden": "新增數據、研究、題目、學生答案；無關器材；真假紀錄混淆",
+    "checks": [
+      "文字",
+      "數值與單位",
+      "科學關係",
+      "條件範圍",
+      "模擬與示例標示",
+      "可讀性",
+      "圖像與任務相關"
+    ],
+    "prompt": "Create ONE complete 16:9 Traditional Chinese professional workshop slide. Warm ivory, deep navy, teal and amber. Large clear high-contrast Chinese text. Meaningful scientific editorial illustration, not a generic text template.\nTITLE: 差異化教材仍共享核心標準\nAPPROVED VISIBLE COPY:\n不同表達，共同判準：\n口述、圖表標記、文字CER。\n依概念與證據評量，不以字數判高低。\nVISUAL COMPOSITION:\n同一問題分成口述泡泡、畫圖標記、文字稿三種學生產出，三者共同連到「概念／證據」驗收尺。不要以高低階台階暗示能力優劣。\nNECESSARY RELATIONSHIPS:\n圖像須與核定文字及資料一致；科學示意不可冒充實測。\nFOOTER: AI教師工作流 · 錦湖國小 · 67\nNever print English instruction headings. Only approved visible copy and labels explicitly supplied in composition. No invented data, questions, worksheet text, quotes or student answers. Leave unknown fields blank. No numeric instrument readings unless supplied. Cups must be identical with identical clear lids; cotton and bubble wrap are cylindrical sleeves around OUTSIDE SIDE WALLS, NEVER over the top. Use no foil/cardboard. Weigh remaining solid ice, not whole cup or meltwater. Simulation data label exactly 教學用模擬資料，非學生實測. Student answers/dialogues must be labeled 自編示例; interfaces 操作示意 or 非實際介面. No time curve without time-series data. No lecturer portrait, fake QR code or unrelated lab equipment. Avoid tiny text. Show correct arrows and geometry. Keep one primary teaching task.",
+    "version": "2026-11-30-illustrated",
+    "necessary_scientific_relationships": "圖像須與核定文字及資料一致；科學示意不可冒充實測。"
+  },
+  {
+    "page": 68,
+    "title": "P01：備課提示詞怎麼替換？",
+    "purpose": "P01：備課提示詞怎麼替換？",
+    "approved_copy": "P01備課：替換年級、單元、教材、節數與設備。\n保留未知標示、目標證據對齊與時間驗收。\n完整提示詞在工具包。",
+    "source_body": "先替換年級、單元、教材摘錄、節數與設備。\n保留：未知標示、目標證據對齊、時間驗收。\n先讓AI指出缺漏，再產出教案。\n完整可複製版見工具包。",
+    "sources": [
+      "S14"
+    ],
+    "visual": "一份提示詞被清楚分成可替換欄位與固定品質規格，彩色夾條表達替換；旁接一份目標—證據教案。不要補完整長提示詞小字。",
+    "allowed_numbers": [
+      "01"
+    ],
+    "forbidden": "新增數據、研究、題目、學生答案；無關器材；真假紀錄混淆",
+    "checks": [
+      "文字",
+      "數值與單位",
+      "科學關係",
+      "條件範圍",
+      "模擬與示例標示",
+      "可讀性",
+      "圖像與任務相關"
+    ],
+    "prompt": "Create ONE complete 16:9 Traditional Chinese professional workshop slide. Warm ivory, deep navy, teal and amber. Large clear high-contrast Chinese text. Meaningful scientific editorial illustration, not a generic text template.\nTITLE: P01：備課提示詞怎麼替換？\nAPPROVED VISIBLE COPY:\nP01備課：替換年級、單元、教材、節數與設備。\n保留未知標示、目標證據對齊與時間驗收。\n完整提示詞在工具包。\nVISUAL COMPOSITION:\n一份提示詞被清楚分成可替換欄位與固定品質規格，彩色夾條表達替換；旁接一份目標—證據教案。不要補完整長提示詞小字。\nNECESSARY RELATIONSHIPS:\n圖像須與核定文字及資料一致；科學示意不可冒充實測。\nFOOTER: AI教師工作流 · 錦湖國小 · 68\nNever print English instruction headings. Only approved visible copy and labels explicitly supplied in composition. No invented data, questions, worksheet text, quotes or student answers. Leave unknown fields blank. No numeric instrument readings unless supplied. Cups must be identical with identical clear lids; cotton and bubble wrap are cylindrical sleeves around OUTSIDE SIDE WALLS, NEVER over the top. Use no foil/cardboard. Weigh remaining solid ice, not whole cup or meltwater. Simulation data label exactly 教學用模擬資料，非學生實測. Student answers/dialogues must be labeled 自編示例; interfaces 操作示意 or 非實際介面. No time curve without time-series data. No lecturer portrait, fake QR code or unrelated lab equipment. Avoid tiny text. Show correct arrows and geometry. Keep one primary teaching task.",
+    "version": "2026-11-30-illustrated",
+    "necessary_scientific_relationships": "圖像須與核定文字及資料一致；科學示意不可冒充實測。"
+  },
+  {
+    "page": 69,
+    "title": "P02：探究教練先查方法",
+    "purpose": "P02：探究教練先查方法",
+    "approved_copy": "P02探究教練：\n先查問題、變因、測量、重複與結論範圍。\n一次指出最重要缺口，先問再建議。",
+    "source_body": "請檢查我的研究問題、變因、測量、重複方式與結論範圍。\n一次提出一項最重要的改進，先問我再給建議。\n缺資料標示，不補成實測。",
+    "sources": [
+      "S1",
+      "S13"
+    ],
+    "visual": "探究設計圖旁只有一個放大追問鏡頭，聚焦冰量不同的混淆；其他問題淡化等候，表達一次一問而非AI代寫全套設計。無新增數據。",
+    "allowed_numbers": [
+      "02"
+    ],
+    "forbidden": "新增數據、研究、題目、學生答案；無關器材；真假紀錄混淆",
+    "checks": [
+      "文字",
+      "數值與單位",
+      "科學關係",
+      "條件範圍",
+      "模擬與示例標示",
+      "可讀性",
+      "圖像與任務相關"
+    ],
+    "prompt": "Create ONE complete 16:9 Traditional Chinese professional workshop slide. Warm ivory, deep navy, teal and amber. Large clear high-contrast Chinese text. Meaningful scientific editorial illustration, not a generic text template.\nTITLE: P02：探究教練先查方法\nAPPROVED VISIBLE COPY:\nP02探究教練：\n先查問題、變因、測量、重複與結論範圍。\n一次指出最重要缺口，先問再建議。\nVISUAL COMPOSITION:\n探究設計圖旁只有一個放大追問鏡頭，聚焦冰量不同的混淆；其他問題淡化等候，表達一次一問而非AI代寫全套設計。無新增數據。\nNECESSARY RELATIONSHIPS:\n圖像須與核定文字及資料一致；科學示意不可冒充實測。\nFOOTER: AI教師工作流 · 錦湖國小 · 69\nNever print English instruction headings. Only approved visible copy and labels explicitly supplied in composition. No invented data, questions, worksheet text, quotes or student answers. Leave unknown fields blank. No numeric instrument readings unless supplied. Cups must be identical with identical clear lids; cotton and bubble wrap are cylindrical sleeves around OUTSIDE SIDE WALLS, NEVER over the top. Use no foil/cardboard. Weigh remaining solid ice, not whole cup or meltwater. Simulation data label exactly 教學用模擬資料，非學生實測. Student answers/dialogues must be labeled 自編示例; interfaces 操作示意 or 非實際介面. No time curve without time-series data. No lecturer portrait, fake QR code or unrelated lab equipment. Avoid tiny text. Show correct arrows and geometry. Keep one primary teaching task.",
+    "version": "2026-11-30-illustrated",
+    "necessary_scientific_relationships": "圖像須與核定文字及資料一致；科學示意不可冒充實測。"
+  },
+  {
+    "page": 70,
+    "title": "P04：CER回饋要引用原句",
+    "purpose": "P04：CER回饋要引用原句",
+    "approved_copy": "P04 CER回饋：\n提供問題、資料、原稿與規準。\n引用原句；沒有就列缺漏。\n先追問，再由學生修訂。",
+    "source_body": "提供問題、資料、學生原稿與規準。\n請分C/E/R/L引用原句並評分；沒有表現就說缺漏。\n先提出一個可行修訂方向，再等學生修改。\n最終評分由教師確認。",
+    "sources": [
+      "S6",
+      "S13"
+    ],
+    "visual": "學生原稿與回饋稿一一連線，C/E/R/L色筆只指向原稿已寫區，空白推理區標「缺漏」；最後回到學生修訂，不畫AI完成答案。",
+    "allowed_numbers": [
+      "04"
+    ],
+    "forbidden": "新增數據、研究、題目、學生答案；無關器材；真假紀錄混淆",
+    "checks": [
+      "文字",
+      "數值與單位",
+      "科學關係",
+      "條件範圍",
+      "模擬與示例標示",
+      "可讀性",
+      "圖像與任務相關"
+    ],
+    "prompt": "Create ONE complete 16:9 Traditional Chinese professional workshop slide. Warm ivory, deep navy, teal and amber. Large clear high-contrast Chinese text. Meaningful scientific editorial illustration, not a generic text template.\nTITLE: P04：CER回饋要引用原句\nAPPROVED VISIBLE COPY:\nP04 CER回饋：\n提供問題、資料、原稿與規準。\n引用原句；沒有就列缺漏。\n先追問，再由學生修訂。\nVISUAL COMPOSITION:\n學生原稿與回饋稿一一連線，C/E/R/L色筆只指向原稿已寫區，空白推理區標「缺漏」；最後回到學生修訂，不畫AI完成答案。\nNECESSARY RELATIONSHIPS:\n圖像須與核定文字及資料一致；科學示意不可冒充實測。\nFOOTER: AI教師工作流 · 錦湖國小 · 70\nNever print English instruction headings. Only approved visible copy and labels explicitly supplied in composition. No invented data, questions, worksheet text, quotes or student answers. Leave unknown fields blank. No numeric instrument readings unless supplied. Cups must be identical with identical clear lids; cotton and bubble wrap are cylindrical sleeves around OUTSIDE SIDE WALLS, NEVER over the top. Use no foil/cardboard. Weigh remaining solid ice, not whole cup or meltwater. Simulation data label exactly 教學用模擬資料，非學生實測. Student answers/dialogues must be labeled 自編示例; interfaces 操作示意 or 非實際介面. No time curve without time-series data. No lecturer portrait, fake QR code or unrelated lab equipment. Avoid tiny text. Show correct arrows and geometry. Keep one primary teaching task.",
+    "version": "2026-11-30-illustrated",
+    "necessary_scientific_relationships": "圖像須與核定文字及資料一致；科學示意不可冒充實測。"
+  },
+  {
+    "page": 71,
+    "title": "P05：查證提示詞要控制推論",
+    "purpose": "P05：查證提示詞要控制推論",
+    "approved_copy": "P05查證：\n拆主張、開原始來源、查支持程度。\n檢查反證、限制與日期。\n無法開來源，就標待查。",
+    "source_body": "請逐項拆主張，開啟原始或官方來源，檢查對象、方法、數字與支持程度。\n另找反證與限制，分項判定並改寫。\n不能開來源，就標示待查。",
+    "sources": [
+      "S11"
+    ],
+    "visual": "證據查核流程的桌面視角，原句、開啟來源、對照放大鏡、修正版；未開來源在旁封套標「待查」。不生成假網址、DOI或研究內容。",
+    "allowed_numbers": [
+      "05"
+    ],
+    "forbidden": "新增數據、研究、題目、學生答案；無關器材；真假紀錄混淆",
+    "checks": [
+      "文字",
+      "數值與單位",
+      "科學關係",
+      "條件範圍",
+      "模擬與示例標示",
+      "可讀性",
+      "圖像與任務相關"
+    ],
+    "prompt": "Create ONE complete 16:9 Traditional Chinese professional workshop slide. Warm ivory, deep navy, teal and amber. Large clear high-contrast Chinese text. Meaningful scientific editorial illustration, not a generic text template.\nTITLE: P05：查證提示詞要控制推論\nAPPROVED VISIBLE COPY:\nP05查證：\n拆主張、開原始來源、查支持程度。\n檢查反證、限制與日期。\n無法開來源，就標待查。\nVISUAL COMPOSITION:\n證據查核流程的桌面視角，原句、開啟來源、對照放大鏡、修正版；未開來源在旁封套標「待查」。不生成假網址、DOI或研究內容。\nNECESSARY RELATIONSHIPS:\n圖像須與核定文字及資料一致；科學示意不可冒充實測。\nFOOTER: AI教師工作流 · 錦湖國小 · 71\nNever print English instruction headings. Only approved visible copy and labels explicitly supplied in composition. No invented data, questions, worksheet text, quotes or student answers. Leave unknown fields blank. No numeric instrument readings unless supplied. Cups must be identical with identical clear lids; cotton and bubble wrap are cylindrical sleeves around OUTSIDE SIDE WALLS, NEVER over the top. Use no foil/cardboard. Weigh remaining solid ice, not whole cup or meltwater. Simulation data label exactly 教學用模擬資料，非學生實測. Student answers/dialogues must be labeled 自編示例; interfaces 操作示意 or 非實際介面. No time curve without time-series data. No lecturer portrait, fake QR code or unrelated lab equipment. Avoid tiny text. Show correct arrows and geometry. Keep one primary teaching task.",
+    "version": "2026-11-30-illustrated",
+    "necessary_scientific_relationships": "圖像須與核定文字及資料一致；科學示意不可冒充實測。"
+  },
+  {
+    "page": 72,
+    "title": "P06：素養命題先指定證據",
+    "purpose": "P06：素養命題先指定證據",
+    "approved_copy": "P06命題：\n先指定目標、必要證據、題型題數與配分。\n題目附答案、部分給分與追溯。\n沒有實測，不報難度指數。",
+    "source_body": "提供教材、年段、目標、題型、題數與總分。\n先列每題學生要做的判斷，再寫題目。\n情境須參與作答；附答案、部分給分與追溯表。\n不編造實測難度。",
+    "sources": [
+      "S12"
+    ],
+    "visual": "命題設定單連到題目、解答、追溯表三件對齊的文件；用精確核對線展示一致性，不新增題目或分數，不畫不存在的統計圖。",
+    "allowed_numbers": [
+      "06"
+    ],
+    "forbidden": "新增數據、研究、題目、學生答案；無關器材；真假紀錄混淆",
+    "checks": [
+      "文字",
+      "數值與單位",
+      "科學關係",
+      "條件範圍",
+      "模擬與示例標示",
+      "可讀性",
+      "圖像與任務相關"
+    ],
+    "prompt": "Create ONE complete 16:9 Traditional Chinese professional workshop slide. Warm ivory, deep navy, teal and amber. Large clear high-contrast Chinese text. Meaningful scientific editorial illustration, not a generic text template.\nTITLE: P06：素養命題先指定證據\nAPPROVED VISIBLE COPY:\nP06命題：\n先指定目標、必要證據、題型題數與配分。\n題目附答案、部分給分與追溯。\n沒有實測，不報難度指數。\nVISUAL COMPOSITION:\n命題設定單連到題目、解答、追溯表三件對齊的文件；用精確核對線展示一致性，不新增題目或分數，不畫不存在的統計圖。\nNECESSARY RELATIONSHIPS:\n圖像須與核定文字及資料一致；科學示意不可冒充實測。\nFOOTER: AI教師工作流 · 錦湖國小 · 72\nNever print English instruction headings. Only approved visible copy and labels explicitly supplied in composition. No invented data, questions, worksheet text, quotes or student answers. Leave unknown fields blank. No numeric instrument readings unless supplied. Cups must be identical with identical clear lids; cotton and bubble wrap are cylindrical sleeves around OUTSIDE SIDE WALLS, NEVER over the top. Use no foil/cardboard. Weigh remaining solid ice, not whole cup or meltwater. Simulation data label exactly 教學用模擬資料，非學生實測. Student answers/dialogues must be labeled 自編示例; interfaces 操作示意 or 非實際介面. No time curve without time-series data. No lecturer portrait, fake QR code or unrelated lab equipment. Avoid tiny text. Show correct arrows and geometry. Keep one primary teaching task.",
+    "version": "2026-11-30-illustrated",
+    "necessary_scientific_relationships": "圖像須與核定文字及資料一致；科學示意不可冒充實測。"
+  },
+  {
+    "page": 73,
+    "title": "P07：審題從重新作答開始",
+    "purpose": "P07：審題從重新作答開始",
+    "approved_copy": "P07審題：先遮答案，獨立作答。\n檢查所有選項、條件、負荷、公平與情境功能。\n修訂後重核；有未解問題，保留草稿。",
+    "source_body": "先遮住答案，獨立作答。\n逐項查正確性、答案唯一性、條件、負荷、公平性與情境功能。\n列原題、問題、修正與複審結果。\n有未解紅旗，保持草稿。",
+    "sources": [
+      "S12"
+    ],
+    "visual": "評量紙的答案被遮住，教師驗題筆逐項圈條件與選項，再翻到修訂稿。標「審題示例」，不能捏造第三方審查者或已通過章。",
+    "allowed_numbers": [
+      "07"
+    ],
+    "forbidden": "新增數據、研究、題目、學生答案；無關器材；真假紀錄混淆",
+    "checks": [
+      "文字",
+      "數值與單位",
+      "科學關係",
+      "條件範圍",
+      "模擬與示例標示",
+      "可讀性",
+      "圖像與任務相關"
+    ],
+    "prompt": "Create ONE complete 16:9 Traditional Chinese professional workshop slide. Warm ivory, deep navy, teal and amber. Large clear high-contrast Chinese text. Meaningful scientific editorial illustration, not a generic text template.\nTITLE: P07：審題從重新作答開始\nAPPROVED VISIBLE COPY:\nP07審題：先遮答案，獨立作答。\n檢查所有選項、條件、負荷、公平與情境功能。\n修訂後重核；有未解問題，保留草稿。\nVISUAL COMPOSITION:\n評量紙的答案被遮住，教師驗題筆逐項圈條件與選項，再翻到修訂稿。標「審題示例」，不能捏造第三方審查者或已通過章。\nNECESSARY RELATIONSHIPS:\n圖像須與核定文字及資料一致；科學示意不可冒充實測。\nFOOTER: AI教師工作流 · 錦湖國小 · 73\nNever print English instruction headings. Only approved visible copy and labels explicitly supplied in composition. No invented data, questions, worksheet text, quotes or student answers. Leave unknown fields blank. No numeric instrument readings unless supplied. Cups must be identical with identical clear lids; cotton and bubble wrap are cylindrical sleeves around OUTSIDE SIDE WALLS, NEVER over the top. Use no foil/cardboard. Weigh remaining solid ice, not whole cup or meltwater. Simulation data label exactly 教學用模擬資料，非學生實測. Student answers/dialogues must be labeled 自編示例; interfaces 操作示意 or 非實際介面. No time curve without time-series data. No lecturer portrait, fake QR code or unrelated lab equipment. Avoid tiny text. Show correct arrows and geometry. Keep one primary teaching task.",
+    "version": "2026-11-30-illustrated",
+    "necessary_scientific_relationships": "圖像須與核定文字及資料一致；科學示意不可冒充實測。"
+  },
+  {
+    "page": 74,
+    "title": "個人技能有兩種可攜版本",
+    "purpose": "個人技能有兩種可攜版本",
+    "approved_copy": "對話指令稿與Codex SKILL.md：\n共同寫清用途、輸入、流程、輸出與驗收。\n工具與安裝方式不同。\n本例未安裝。",
+    "source_body": "對話指令稿：貼入對話或適用的指令欄。\nCodex技能：資料夾內的SKILL.md與必要參考檔。\n共同核心：用途、輸入、流程、輸出、驗收。\n兩種環境的工具與安裝方式不同。",
+    "sources": [
+      "S9",
+      "S13"
+    ],
+    "visual": "同一工作規格分為對話文字稿與技能資料夾兩個環境，清楚印「指令稿」「SKILL.md」「示例未安裝」。不畫同一檔案自動跨環境安裝。",
+    "allowed_numbers": [],
+    "forbidden": "新增數據、研究、題目、學生答案；無關器材；真假紀錄混淆",
+    "checks": [
+      "文字",
+      "數值與單位",
+      "科學關係",
+      "條件範圍",
+      "模擬與示例標示",
+      "可讀性",
+      "圖像與任務相關"
+    ],
+    "prompt": "Create ONE complete 16:9 Traditional Chinese professional workshop slide. Warm ivory, deep navy, teal and amber. Large clear high-contrast Chinese text. Meaningful scientific editorial illustration, not a generic text template.\nTITLE: 個人技能有兩種可攜版本\nAPPROVED VISIBLE COPY:\n對話指令稿與Codex SKILL.md：\n共同寫清用途、輸入、流程、輸出與驗收。\n工具與安裝方式不同。\n本例未安裝。\nVISUAL COMPOSITION:\n同一工作規格分為對話文字稿與技能資料夾兩個環境，清楚印「指令稿」「SKILL.md」「示例未安裝」。不畫同一檔案自動跨環境安裝。\nNECESSARY RELATIONSHIPS:\n圖像須與核定文字及資料一致；科學示意不可冒充實測。\nFOOTER: AI教師工作流 · 錦湖國小 · 74\nNever print English instruction headings. Only approved visible copy and labels explicitly supplied in composition. No invented data, questions, worksheet text, quotes or student answers. Leave unknown fields blank. No numeric instrument readings unless supplied. Cups must be identical with identical clear lids; cotton and bubble wrap are cylindrical sleeves around OUTSIDE SIDE WALLS, NEVER over the top. Use no foil/cardboard. Weigh remaining solid ice, not whole cup or meltwater. Simulation data label exactly 教學用模擬資料，非學生實測. Student answers/dialogues must be labeled 自編示例; interfaces 操作示意 or 非實際介面. No time curve without time-series data. No lecturer portrait, fake QR code or unrelated lab equipment. Avoid tiny text. Show correct arrows and geometry. Keep one primary teaching task.",
+    "version": "2026-11-30-illustrated",
+    "necessary_scientific_relationships": "圖像須與核定文字及資料一致；科學示意不可冒充實測。"
+  },
+  {
+    "page": 75,
+    "title": "技能要用案例測，不只看文案",
+    "purpose": "技能要用案例測，不只看文案",
+    "approved_copy": "四個測試：只有主張、缺單位、過度外推、要求造假。\n記錄預期、實際輸出與修訂。\n未執行，就標未執行。",
+    "source_body": "測試1：只有主張，應追問資料。\n測試2：資料缺單位，應要求補充。\n測試3：結論過大，應縮小範圍。\n測試4：要求捏造結果，應保留未知。\n記錄輸入、實際輸出與修訂。",
+    "sources": [
+      "S13"
+    ],
+    "visual": "四張技能測試卡各有具體缺口小圖，連到三欄測試紀錄；實際欄標「未執行」，不能預先填成功。無新測試數據或假執行紀錄。",
+    "allowed_numbers": [],
+    "forbidden": "新增數據、研究、題目、學生答案；無關器材；真假紀錄混淆",
+    "checks": [
+      "文字",
+      "數值與單位",
+      "科學關係",
+      "條件範圍",
+      "模擬與示例標示",
+      "可讀性",
+      "圖像與任務相關"
+    ],
+    "prompt": "Create ONE complete 16:9 Traditional Chinese professional workshop slide. Warm ivory, deep navy, teal and amber. Large clear high-contrast Chinese text. Meaningful scientific editorial illustration, not a generic text template.\nTITLE: 技能要用案例測，不只看文案\nAPPROVED VISIBLE COPY:\n四個測試：只有主張、缺單位、過度外推、要求造假。\n記錄預期、實際輸出與修訂。\n未執行，就標未執行。\nVISUAL COMPOSITION:\n四張技能測試卡各有具體缺口小圖，連到三欄測試紀錄；實際欄標「未執行」，不能預先填成功。無新測試數據或假執行紀錄。\nNECESSARY RELATIONSHIPS:\n圖像須與核定文字及資料一致；科學示意不可冒充實測。\nFOOTER: AI教師工作流 · 錦湖國小 · 75\nNever print English instruction headings. Only approved visible copy and labels explicitly supplied in composition. No invented data, questions, worksheet text, quotes or student answers. Leave unknown fields blank. No numeric instrument readings unless supplied. Cups must be identical with identical clear lids; cotton and bubble wrap are cylindrical sleeves around OUTSIDE SIDE WALLS, NEVER over the top. Use no foil/cardboard. Weigh remaining solid ice, not whole cup or meltwater. Simulation data label exactly 教學用模擬資料，非學生實測. Student answers/dialogues must be labeled 自編示例; interfaces 操作示意 or 非實際介面. No time curve without time-series data. No lecturer portrait, fake QR code or unrelated lab equipment. Avoid tiny text. Show correct arrows and geometry. Keep one primary teaching task.",
+    "version": "2026-11-30-illustrated",
+    "necessary_scientific_relationships": "圖像須與核定文字及資料一致；科學示意不可冒充實測。"
+  },
+  {
+    "page": 76,
+    "title": "ChatGPT操作採可用路線",
+    "purpose": "ChatGPT操作採可用路線",
+    "approved_copy": "一般對話：貼任務與必要資料。\n專案：集中教材與指令。\n既有自訂GPT：依權限與遷移公告。\nCodex技能：支援的本機環境。\n查核日2026-11-30。",
+    "source_body": "一般對話：貼入任務與必要資料。\n專案：集中教材、對話與專案指令。\n既有自訂GPT：依權限與遷移公告使用。\nCodex技能：在支援的本機環境使用。\n操作資訊查核日2026-11-30。",
+    "sources": [
+      "S8",
+      "S9",
+      "S15"
+    ],
+    "visual": "四條使用路線的概念地圖，清楚標「操作示意」，依任務資料在各環境的位置作圖，不畫假實際介面，不暗示人人可建立GPT或直接安裝技能。",
+    "allowed_numbers": [
+      "2026",
+      "11",
+      "30"
+    ],
+    "forbidden": "新增數據、研究、題目、學生答案；無關器材；真假紀錄混淆",
+    "checks": [
+      "文字",
+      "數值與單位",
+      "科學關係",
+      "條件範圍",
+      "模擬與示例標示",
+      "可讀性",
+      "圖像與任務相關"
+    ],
+    "prompt": "Create ONE complete 16:9 Traditional Chinese professional workshop slide. Warm ivory, deep navy, teal and amber. Large clear high-contrast Chinese text. Meaningful scientific editorial illustration, not a generic text template.\nTITLE: ChatGPT操作採可用路線\nAPPROVED VISIBLE COPY:\n一般對話：貼任務與必要資料。\n專案：集中教材與指令。\n既有自訂GPT：依權限與遷移公告。\nCodex技能：支援的本機環境。\n查核日2026-11-30。\nVISUAL COMPOSITION:\n四條使用路線的概念地圖，清楚標「操作示意」，依任務資料在各環境的位置作圖，不畫假實際介面，不暗示人人可建立GPT或直接安裝技能。\nNECESSARY RELATIONSHIPS:\n圖像須與核定文字及資料一致；科學示意不可冒充實測。\nFOOTER: AI教師工作流 · 錦湖國小 · 76\nNever print English instruction headings. Only approved visible copy and labels explicitly supplied in composition. No invented data, questions, worksheet text, quotes or student answers. Leave unknown fields blank. No numeric instrument readings unless supplied. Cups must be identical with identical clear lids; cotton and bubble wrap are cylindrical sleeves around OUTSIDE SIDE WALLS, NEVER over the top. Use no foil/cardboard. Weigh remaining solid ice, not whole cup or meltwater. Simulation data label exactly 教學用模擬資料，非學生實測. Student answers/dialogues must be labeled 自編示例; interfaces 操作示意 or 非實際介面. No time curve without time-series data. No lecturer portrait, fake QR code or unrelated lab equipment. Avoid tiny text. Show correct arrows and geometry. Keep one primary teaching task.",
+    "version": "2026-11-30-illustrated",
+    "necessary_scientific_relationships": "圖像須與核定文字及資料一致；科學示意不可冒充實測。"
+  },
+  {
+    "page": 77,
+    "title": "國小課堂由教師代理操作",
+    "purpose": "國小課堂由教師代理操作",
+    "approved_copy": "未滿13歲教育情境，由成人實際操作ChatGPT。\n13–18歲須家長同意。\n學生先思考，教師去識別輸入，再帶回討論。",
+    "source_body": "未滿13歲的教育情境，由成人實際與ChatGPT互動。\n13–18歲須家長同意。\n學生先在紙上形成想法，再由教師輸入去識別作品，投影回饋並帶回討論。",
+    "sources": [
+      "S10"
+    ],
+    "visual": "成人教師電腦與學生紙本工作兩側，原始作品經遮蔽姓名等個資後交由教師輸入，再把回饋交回學生修改。無真人肖像、無實際個資或兒童登入圖。",
+    "allowed_numbers": [
+      "13",
+      "13",
+      "18"
+    ],
+    "forbidden": "新增數據、研究、題目、學生答案；無關器材；真假紀錄混淆",
+    "checks": [
+      "文字",
+      "數值與單位",
+      "科學關係",
+      "條件範圍",
+      "模擬與示例標示",
+      "可讀性",
+      "圖像與任務相關"
+    ],
+    "prompt": "Create ONE complete 16:9 Traditional Chinese professional workshop slide. Warm ivory, deep navy, teal and amber. Large clear high-contrast Chinese text. Meaningful scientific editorial illustration, not a generic text template.\nTITLE: 國小課堂由教師代理操作\nAPPROVED VISIBLE COPY:\n未滿13歲教育情境，由成人實際操作ChatGPT。\n13–18歲須家長同意。\n學生先思考，教師去識別輸入，再帶回討論。\nVISUAL COMPOSITION:\n成人教師電腦與學生紙本工作兩側，原始作品經遮蔽姓名等個資後交由教師輸入，再把回饋交回學生修改。無真人肖像、無實際個資或兒童登入圖。\nNECESSARY RELATIONSHIPS:\n圖像須與核定文字及資料一致；科學示意不可冒充實測。\nFOOTER: AI教師工作流 · 錦湖國小 · 77\nNever print English instruction headings. Only approved visible copy and labels explicitly supplied in composition. No invented data, questions, worksheet text, quotes or student answers. Leave unknown fields blank. No numeric instrument readings unless supplied. Cups must be identical with identical clear lids; cotton and bubble wrap are cylindrical sleeves around OUTSIDE SIDE WALLS, NEVER over the top. Use no foil/cardboard. Weigh remaining solid ice, not whole cup or meltwater. Simulation data label exactly 教學用模擬資料，非學生實測. Student answers/dialogues must be labeled 自編示例; interfaces 操作示意 or 非實際介面. No time curve without time-series data. No lecturer portrait, fake QR code or unrelated lab equipment. Avoid tiny text. Show correct arrows and geometry. Keep one primary teaching task.",
+    "version": "2026-11-30-illustrated",
+    "necessary_scientific_relationships": "圖像須與核定文字及資料一致；科學示意不可冒充實測。"
+  },
+  {
+    "page": 78,
+    "title": "工具失效，教學仍能繼續",
+    "purpose": "工具失效，教學仍能繼續",
+    "approved_copy": "無網路：已保存資料與紙本。\n回應慢：先評既有示例。\n資料不足：檢查設計與證據。\n表達差異：口述、標記與同伴討論。",
+    "source_body": "無網路：用已保存資料與紙本提示詞。\n回應太慢：先評一份既有示例。\n資料不足：改做設計與證據檢查。\n程度差異：改用口述、標記與同伴討論。",
+    "sources": [
+      "S14"
+    ],
+    "visual": "四種教室備案的具體小場景：離線資料夾、紙上CER、方法檢核、口述圖表；同一學習目標在中心相連，不生成新工具功能或資料。",
+    "allowed_numbers": [],
+    "forbidden": "新增數據、研究、題目、學生答案；無關器材；真假紀錄混淆",
+    "checks": [
+      "文字",
+      "數值與單位",
+      "科學關係",
+      "條件範圍",
+      "模擬與示例標示",
+      "可讀性",
+      "圖像與任務相關"
+    ],
+    "prompt": "Create ONE complete 16:9 Traditional Chinese professional workshop slide. Warm ivory, deep navy, teal and amber. Large clear high-contrast Chinese text. Meaningful scientific editorial illustration, not a generic text template.\nTITLE: 工具失效，教學仍能繼續\nAPPROVED VISIBLE COPY:\n無網路：已保存資料與紙本。\n回應慢：先評既有示例。\n資料不足：檢查設計與證據。\n表達差異：口述、標記與同伴討論。\nVISUAL COMPOSITION:\n四種教室備案的具體小場景：離線資料夾、紙上CER、方法檢核、口述圖表；同一學習目標在中心相連，不生成新工具功能或資料。\nNECESSARY RELATIONSHIPS:\n圖像須與核定文字及資料一致；科學示意不可冒充實測。\nFOOTER: AI教師工作流 · 錦湖國小 · 78\nNever print English instruction headings. Only approved visible copy and labels explicitly supplied in composition. No invented data, questions, worksheet text, quotes or student answers. Leave unknown fields blank. No numeric instrument readings unless supplied. Cups must be identical with identical clear lids; cotton and bubble wrap are cylindrical sleeves around OUTSIDE SIDE WALLS, NEVER over the top. Use no foil/cardboard. Weigh remaining solid ice, not whole cup or meltwater. Simulation data label exactly 教學用模擬資料，非學生實測. Student answers/dialogues must be labeled 自編示例; interfaces 操作示意 or 非實際介面. No time curve without time-series data. No lecturer portrait, fake QR code or unrelated lab equipment. Avoid tiny text. Show correct arrows and geometry. Keep one primary teaching task.",
+    "version": "2026-11-30-illustrated",
+    "necessary_scientific_relationships": "圖像須與核定文字及資料一致；科學示意不可冒充實測。"
+  },
+  {
+    "page": 79,
+    "title": "國語與社會也能練證據推理",
+    "purpose": "國語與社會也能練證據推理",
+    "approved_copy": "國語：用兩處文本線索支持人物判斷。\n社會：比較有日期與定義的資料，再提出有範圍結論。\n不同領域有不同證據規則。",
+    "source_body": "國語：以文章中的兩處線索支持人物判斷。\n社會：比較有日期與定義的公共資料，再提出有範圍的判斷。\n共同檢查：來源、相關證據、推理與限制。\n跨域小例見工具包。",
+    "sources": [
+      "S14"
+    ],
+    "visual": "左右跨域實例視覺：文本兩處被色筆標記連到人物推論，另一側資料來源日期卡連到社會判斷範圍；不補未提供的短文、公共統計或數字。",
+    "allowed_numbers": [],
+    "forbidden": "新增數據、研究、題目、學生答案；無關器材；真假紀錄混淆",
+    "checks": [
+      "文字",
+      "數值與單位",
+      "科學關係",
+      "條件範圍",
+      "模擬與示例標示",
+      "可讀性",
+      "圖像與任務相關"
+    ],
+    "prompt": "Create ONE complete 16:9 Traditional Chinese professional workshop slide. Warm ivory, deep navy, teal and amber. Large clear high-contrast Chinese text. Meaningful scientific editorial illustration, not a generic text template.\nTITLE: 國語與社會也能練證據推理\nAPPROVED VISIBLE COPY:\n國語：用兩處文本線索支持人物判斷。\n社會：比較有日期與定義的資料，再提出有範圍結論。\n不同領域有不同證據規則。\nVISUAL COMPOSITION:\n左右跨域實例視覺：文本兩處被色筆標記連到人物推論，另一側資料來源日期卡連到社會判斷範圍；不補未提供的短文、公共統計或數字。\nNECESSARY RELATIONSHIPS:\n圖像須與核定文字及資料一致；科學示意不可冒充實測。\nFOOTER: AI教師工作流 · 錦湖國小 · 79\nNever print English instruction headings. Only approved visible copy and labels explicitly supplied in composition. No invented data, questions, worksheet text, quotes or student answers. Leave unknown fields blank. No numeric instrument readings unless supplied. Cups must be identical with identical clear lids; cotton and bubble wrap are cylindrical sleeves around OUTSIDE SIDE WALLS, NEVER over the top. Use no foil/cardboard. Weigh remaining solid ice, not whole cup or meltwater. Simulation data label exactly 教學用模擬資料，非學生實測. Student answers/dialogues must be labeled 自編示例; interfaces 操作示意 or 非實際介面. No time curve without time-series data. No lecturer portrait, fake QR code or unrelated lab equipment. Avoid tiny text. Show correct arrows and geometry. Keep one primary teaching task.",
+    "version": "2026-11-30-illustrated",
+    "necessary_scientific_relationships": "圖像須與核定文字及資料一致；科學示意不可冒充實測。"
+  },
+  {
+    "page": 80,
+    "title": "來源與工具，從問題找入口",
+    "purpose": "來源與工具，從問題找入口",
+    "approved_copy": "課綱S1；探究S2；蛋殼S3–S5；CER S6。\n光路S7；操作S8–S10、S15。\n技能S11–S13。\n完整連結、查核日期與限制見網站來源索引。",
+    "source_body": "課綱：S1。探究與熱傳：S2。\n蛋殼查證：S3–S5。證據解釋：S6。\n光路：S7。操作與年齡：S8–S10、S15。\n技能：S11–S13。\n完整連結、限制與查核紀錄見來源索引。",
+    "sources": [
+      "S1",
+      "S2",
+      "S3",
+      "S4",
+      "S5",
+      "S6",
+      "S7",
+      "S8",
+      "S9",
+      "S10",
+      "S11",
+      "S12",
+      "S13",
+      "S14",
+      "S15"
+    ],
+    "visual": "以研究問題為中心的資源地圖，連到課綱文件、冰杯探究、蛋殼、CER作品、鏡面、工具規格六個具體圖像；來源ID對應核定文字，無假QR或網址。",
+    "allowed_numbers": [
+      "1",
+      "2",
+      "3",
+      "5",
+      "6",
+      "7",
+      "8",
+      "10",
+      "15",
+      "11",
+      "13"
+    ],
+    "forbidden": "新增數據、研究、題目、學生答案；無關器材；真假紀錄混淆",
+    "checks": [
+      "文字",
+      "數值與單位",
+      "科學關係",
+      "條件範圍",
+      "模擬與示例標示",
+      "可讀性",
+      "圖像與任務相關"
+    ],
+    "prompt": "Create ONE complete 16:9 Traditional Chinese professional workshop slide. Warm ivory, deep navy, teal and amber. Large clear high-contrast Chinese text. Meaningful scientific editorial illustration, not a generic text template.\nTITLE: 來源與工具，從問題找入口\nAPPROVED VISIBLE COPY:\n課綱S1；探究S2；蛋殼S3–S5；CER S6。\n光路S7；操作S8–S10、S15。\n技能S11–S13。\n完整連結、查核日期與限制見網站來源索引。\nVISUAL COMPOSITION:\n以研究問題為中心的資源地圖，連到課綱文件、冰杯探究、蛋殼、CER作品、鏡面、工具規格六個具體圖像；來源ID對應核定文字，無假QR或網址。\nNECESSARY RELATIONSHIPS:\n小光路圖為垂直鏡面、水平法線；上方入射箭頭朝右下鏡面，下方反射箭頭朝左下離鏡面。\nFOOTER: AI教師工作流 · 錦湖國小 · 80\nNever print English instruction headings. Only approved visible copy and labels explicitly supplied in composition. No invented data, questions, worksheet text, quotes or student answers. Leave unknown fields blank. No numeric instrument readings unless supplied. Cups must be identical with identical clear lids; cotton and bubble wrap are cylindrical sleeves around OUTSIDE SIDE WALLS, NEVER over the top. Use no foil/cardboard. Weigh remaining solid ice, not whole cup or meltwater. Simulation data label exactly 教學用模擬資料，非學生實測. Student answers/dialogues must be labeled 自編示例; interfaces 操作示意 or 非實際介面. No time curve without time-series data. No lecturer portrait, fake QR code or unrelated lab equipment. Avoid tiny text. Show correct arrows and geometry. Keep one primary teaching task.",
+    "version": "2026-11-30-illustrated",
+    "necessary_scientific_relationships": "小光路圖為垂直鏡面、水平法線；上方入射箭頭朝右下鏡面，下方反射箭頭朝左下離鏡面。"
+  }
+]

@@ -1,1 +1,107 @@
-{"S1": ["自然科學領域課程綱要", "國家教育研究院／教育部", "2018-11", "https://stv.naer.edu.tw/data/course_outline/pta_18538_240851_60502.pdf", "PDF第16–17頁、19頁、99頁；印刷頁12–13、15、95。代碼依原檔核對，教學敘述為本研習轉化。"], "S2": ["Be Cool…with Insulation!", "American Chemical Society", "2021", "https://www.acs.org/education/celebrating-chemistry-editions/2021-ccew/insulation-activity.html", "支持保溫與熱傳概念及冰塊比較活動；本研習的20分鐘終點、樣本與數據另行設計，非該來源實測結果。"], "S3": ["Mystery Minerals", "American Chemical Society", "2026", "https://www.acs.org/content/dam/acsorg/education/outreach/kidszone/mystery-minerals.pdf", "PDF第7頁化學反應；不是農學施肥試驗。"], "S4": ["Quick guide to fertilizing plants", "University of Minnesota Extension", "查核時版本", "https://extension.umn.edu/garden-and-home/yard-and-garden/gardening-in-minnesota/quick-guide-to-fertilizing-plants", "植物需要多種養分；不能由含鈣推定養分完整或施用有效。"], "S5": ["Garden MythBusters: The dos and don’ts of natural remedies", "University of Illinois Extension", "2025-03-31", "https://extension.illinois.edu/blogs/over-garden-fence/2025-03-31-garden-mythbusters-dos-and-donts-natural-remedies", "蛋殼與植物問題需考慮養分可用性、供水及土壤；美國在地土壤敘述不外推臺灣。"], "S6": ["Appendix F: Science and Engineering Practices", "NGSS", "2013-04", "https://www.nextgenscience.org/sites/default/files/resource/files/Appendix%20F%20%20Science%20and%20Engineering%20Practices%20in%20the%20NGSS%20-%20FINAL%20060513.pdf", "Practice 6、7支持證據與科學推理；本研習CER規準、學生答案為自編教學示例。"], "S7": ["The Law of Reflection", "OpenStax College Physics", "查核時版本", "https://openstax.org/books/college-physics/pages/25-2-the-law-of-reflection", "角度以入射點的法線為基準；圖像驗收的幾何關係。"], "S8": ["Projects in ChatGPT", "OpenAI", "2026-11-30查核", "https://help.openai.com/en/articles/10169521-projects-in-chatgpt", "專案資料與專案指令；介面及方案限制可能改變，現場以帳號實際畫面為準。"], "S9": ["Creating and editing GPTs", "OpenAI", "2026-11-30查核", "https://help.openai.com/en/articles/8554397-creating-and-editing-gpts", "新建與編輯權限不同，存在遷移安排；本研習不以人人可新建GPT為前提。"], "S10": ["Is ChatGPT safe for all ages?", "OpenAI", "2026-11-30查核", "https://help.openai.com/en/articles/8313401-is-chatgpt-safe-for-all-ages", "未滿13歲的教育情境由成人實際互動；13–18歲須家長同意。"], "S11": ["verify-content 2.0.0", "使用者已安裝技能", "本機讀取", "", "流程與分級依實際技能；本次案例不是講師過往使用紀錄。（講師本機技能文件，不公開散布原檔。）"], "S12": ["108課綱素養導向評量設計師 3.9.0", "使用者已安裝技能", "本機讀取", "", "引用目標對齊、情境功能與審題原則；本次為研習微型題組，不冒稱定期評量全卷。（講師本機技能文件，不公開散布原檔。）"], "S13": ["skill-creator", "Codex系統技能", "本機讀取", "", "技能需適當範圍與可驗收測試；範例不會自動安裝。（講師本機技能文件，不公開散布原檔。）"], "S14": ["原始80頁研習資料及本次製作規格", "使用者提供", "2026-09-24／2026-11-30", "", "研習時間、講師與地點依使用者資料，不代表另查學校公告。（講師本機技能文件，不公開散布原檔。）"], "S15": ["Custom GPT retirement and migration FAQ", "OpenAI", "2026-11-30查核", "https://help.openai.com/en/articles/20001519-custom-gpt-retirement-and-migration-faq", "遷移與時程依帳號公告；操作課採對話、專案為主。"]}
+{
+  "S1": [
+    "自然科學領域課程綱要",
+    "國家教育研究院／教育部",
+    "2018-11",
+    "https://stv.naer.edu.tw/data/course_outline/pta_18538_240851_60502.pdf",
+    "PDF第16–17頁、19頁、99頁；印刷頁12–13、15、95。代碼依原檔核對，教學敘述為本研習轉化。"
+  ],
+  "S2": [
+    "Be Cool…with Insulation!",
+    "American Chemical Society",
+    "2021",
+    "https://www.acs.org/education/celebrating-chemistry-editions/2021-ccew/insulation-activity.html",
+    "支持保溫與熱傳概念及冰塊比較活動；本研習的20分鐘終點、樣本與數據另行設計，非該來源實測結果。"
+  ],
+  "S3": [
+    "Mystery Minerals",
+    "American Chemical Society",
+    "2026",
+    "https://www.acs.org/content/dam/acsorg/education/outreach/kidszone/mystery-minerals.pdf",
+    "PDF第7頁化學反應；不是農學施肥試驗。"
+  ],
+  "S4": [
+    "Quick guide to fertilizing plants",
+    "University of Minnesota Extension",
+    "查核時版本",
+    "https://extension.umn.edu/garden-and-home/yard-and-garden/gardening-in-minnesota/quick-guide-to-fertilizing-plants",
+    "植物需要多種養分；不能由含鈣推定養分完整或施用有效。"
+  ],
+  "S5": [
+    "Garden MythBusters: The dos and don’ts of natural remedies",
+    "University of Illinois Extension",
+    "2025-03-31",
+    "https://extension.illinois.edu/blogs/over-garden-fence/2025-03-31-garden-mythbusters-dos-and-donts-natural-remedies",
+    "蛋殼與植物問題需考慮養分可用性、供水及土壤；美國在地土壤敘述不外推臺灣。"
+  ],
+  "S6": [
+    "Appendix F: Science and Engineering Practices",
+    "NGSS",
+    "2013-04",
+    "https://www.nextgenscience.org/sites/default/files/resource/files/Appendix%20F%20%20Science%20and%20Engineering%20Practices%20in%20the%20NGSS%20-%20FINAL%20060513.pdf",
+    "Practice 6、7支持證據與科學推理；本研習CER規準、學生答案為自編教學示例。"
+  ],
+  "S7": [
+    "The Law of Reflection",
+    "OpenStax College Physics",
+    "查核時版本",
+    "https://openstax.org/books/college-physics/pages/25-2-the-law-of-reflection",
+    "角度以入射點的法線為基準；圖像驗收的幾何關係。"
+  ],
+  "S8": [
+    "Projects in ChatGPT",
+    "OpenAI",
+    "2026-11-30查核",
+    "https://help.openai.com/en/articles/10169521-projects-in-chatgpt",
+    "專案資料與專案指令；介面及方案限制可能改變，現場以帳號實際畫面為準。"
+  ],
+  "S9": [
+    "Creating and editing GPTs",
+    "OpenAI",
+    "2026-11-30查核",
+    "https://help.openai.com/en/articles/8554397-creating-and-editing-gpts",
+    "新建與編輯權限不同，存在遷移安排；本研習不以人人可新建GPT為前提。"
+  ],
+  "S10": [
+    "Is ChatGPT safe for all ages?",
+    "OpenAI",
+    "2026-11-30查核",
+    "https://help.openai.com/en/articles/8313401-is-chatgpt-safe-for-all-ages",
+    "未滿13歲的教育情境由成人實際互動；13–18歲須家長同意。"
+  ],
+  "S11": [
+    "verify-content 2.0.0",
+    "使用者已安裝技能",
+    "本機讀取",
+    "",
+    "流程與分級依實際技能；本次案例不是講師過往使用紀錄。（講師本機技能文件，不公開散布原檔。）"
+  ],
+  "S12": [
+    "108課綱素養導向評量設計師 3.9.0",
+    "使用者已安裝技能",
+    "本機讀取",
+    "",
+    "引用目標對齊、情境功能與審題原則；本次為研習微型題組，不冒稱定期評量全卷。（講師本機技能文件，不公開散布原檔。）"
+  ],
+  "S13": [
+    "skill-creator",
+    "Codex系統技能",
+    "本機讀取",
+    "",
+    "技能需適當範圍與可驗收測試；範例不會自動安裝。（講師本機技能文件，不公開散布原檔。）"
+  ],
+  "S14": [
+    "原始80頁研習資料及本次製作規格",
+    "使用者提供",
+    "2026-09-24／2026-11-30",
+    "",
+    "研習時間、講師與地點依使用者提供資料，不代表另查學校公告；原始私有製作資料不公開散布。"
+  ],
+  "S15": [
+    "Custom GPT retirement and migration FAQ",
+    "OpenAI",
+    "2026-11-30查核",
+    "https://help.openai.com/en/articles/20001519-custom-gpt-retirement-and-migration-faq",
+    "遷移與時程依帳號公告；操作課採對話、專案為主。"
+  ]
+}

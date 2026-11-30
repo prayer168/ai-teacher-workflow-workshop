@@ -1,0 +1,128 @@
+[
+  {
+    "page": 8,
+    "issue": "包覆誤畫為杯頂布蓋",
+    "repair": "改為杯身外側包覆、相同透明杯蓋",
+    "status": "reviewed"
+  },
+  {
+    "page": 14,
+    "issue": "整杯放秤暗示總質量",
+    "repair": "改為歸零秤盤上的剩餘固態冰",
+    "status": "reviewed"
+  },
+  {
+    "page": 15,
+    "issue": "未核定且方向錯誤的比較符號",
+    "repair": "移除比較符號",
+    "status": "reviewed"
+  },
+  {
+    "page": 20,
+    "issue": "秒錶刻度像負號",
+    "repair": "改為沙漏與「等待20分鐘」",
+    "status": "reviewed"
+  },
+  {
+    "page": 22,
+    "issue": "杯頂包覆、整杯秤量及空表符號",
+    "repair": "杯身包覆、剩餘冰及留白表格",
+    "status": "reviewed"
+  },
+  {
+    "page": 23,
+    "issue": "材料誤畫為杯頂包覆",
+    "repair": "杯身外包覆並保留核定資料",
+    "status": "reviewed"
+  },
+  {
+    "page": 27,
+    "issue": "同設計三個樣本誤畫為三材料",
+    "repair": "三個樣本均為氣泡布設計",
+    "status": "reviewed"
+  },
+  {
+    "page": 29,
+    "issue": "包覆誤畫為杯頂布蓋",
+    "repair": "改為相同杯蓋及杯身外包覆",
+    "status": "reviewed"
+  },
+  {
+    "page": 30,
+    "issue": "模型補寫未核定學生答案",
+    "repair": "移除答案，改成空白CER結構與核定追問",
+    "status": "reviewed"
+  },
+  {
+    "page": 37,
+    "issue": "數值角度與畫面幾何不符",
+    "repair": "移除數字，保留以法線為基準的等角示意",
+    "status": "reviewed"
+  },
+  {
+    "page": 45,
+    "issue": "拆主張字詞誤繪",
+    "repair": "改為核定三字「拆主張」",
+    "status": "reviewed"
+  },
+  {
+    "page": 48,
+    "issue": "熱流箭頭誤向外",
+    "repair": "改為周圍向冰傳入",
+    "status": "reviewed"
+  },
+  {
+    "page": 49,
+    "issue": "目標欄誤用認知層次",
+    "repair": "改為具體評量任務",
+    "status": "reviewed"
+  },
+  {
+    "page": 51,
+    "issue": "錯項條件表與解析不一致",
+    "repair": "第一選項改為環境不同",
+    "status": "reviewed"
+  },
+  {
+    "page": 53,
+    "issue": "流程畫面需標明示意",
+    "repair": "增列流程示意非實際介面",
+    "status": "reviewed"
+  },
+  {
+    "page": 61,
+    "issue": "化學圖像與案例不符",
+    "repair": "改為蛋殼與透明醋液，使用同一待查主張",
+    "status": "reviewed"
+  },
+  {
+    "page": 62,
+    "issue": "數值角度與圖形不符",
+    "repair": "移除數字並檢查正例及錯例界線",
+    "status": "reviewed"
+  },
+  {
+    "page": 63,
+    "issue": "散點座標尺度不精確",
+    "repair": "改為九筆核定數值的分組索引",
+    "status": "reviewed"
+  },
+  {
+    "page": 64,
+    "issue": "評分等級縮圖誤暗示材料差異",
+    "repair": "每份作品使用相同三種設計縮圖",
+    "status": "reviewed"
+  },
+  {
+    "page": 66,
+    "issue": "熱流箭頭誤向外",
+    "repair": "改為周圍向冰傳入",
+    "status": "reviewed"
+  },
+  {
+    "page": 80,
+    "issue": "來源索引小圖入射箭頭反向",
+    "repair": "入射改為朝鏡面、反射離鏡面",
+    "status": "reviewed"
+  }
+]

@@ -1,0 +1,31 @@
+{
+  "version": "2026-11-30-illustrated",
+  "images": 80,
+  "pdf_pages": 80,
+  "pptx_slides": 80,
+  "pptx_notes": 80,
+  "pptx_package_integrity": "pass",
+  "pptx_layout_findings": 0,
+  "exact_image_and_order_comparison": "pass",
+  "pdf_searchable_transcripts": "pass",
+  "pdf_all_pages_rendered": true,
+  "touch_logic_tests": 10,
+  "native_chrome_fullscreen": "passed with actual native screen click, right arrow and Esc; page43 to44 retained",
+  "window_fullscreen": "passed",
+  "physical_mobile_device_tested": false,
+  "native_powerpoint_application_tested": false,
+  "files": {
+    "illustrated-80.pdf": {
+      "bytes": 39691016,
+      "sha256": "5d5304adf0337af082e53774cc9cd863c5b288d80a18feed7dc4c2e6d4d763ae"
+    },
+    "illustrated-80.pptx": {
+      "bytes": 39692657,
+      "sha256": "bc71f4326e4442257e6327d3e25956b05e2d1b01a1d700cd5d1e66c2ed2a0725"
+    },
+    "slide-images-80.zip": {
+      "bytes": 16692469,
+      "sha256": "73991bb077d5475f2b9babf9685bbeec1ef73b0fa9fb7d8032aec061911d2bf1"
+    }
+  }
+}

@@ -1,20 +1,15 @@
-# AI 教師工作流研習學習站
+# AI教師工作流研習學習站
 
-錦湖國小，2026-12-02 13:30–16:00。講師：南科實中國小部 陳賢宗／黑熊老師。
+2026-12-02錦湖國小13:30–16:00；陳賢宗／黑熊老師。
 
-原生HTML/CSS/JavaScript，GitHub Pages部署，無登入與伺服器資料收集。學習單在瀏覽器儲存，可匯出JSON、Markdown與列印；換裝置請匯入備份。
+[正式網站](https://prayer168.github.io/ai-teacher-workflow-workshop/)
 
-## 內容版本
+新版2026-11-30-illustrated包含80張獨立完整圖像投影片、同頁序PDF／PPTX（含講師備忘）、圖像ZIP與逐頁文字稿、來源、提示詞。原版2026-09-24完整80頁另行保留。四次實作對應新版16、34、45、55頁。
 
-- 新版80頁文字導覽及可搜尋PDF，四次實作對應16、34、45、55頁。
-- 原版2026-09-24完整80頁圖片播放器、PPTX與PDF下載，章節順序與新版不同，明確分開。
-- 新版80張整頁生成圖像簡報尚未完成驗收，本站未將未驗收圖檔冒充定稿。
-- 12組提示詞、CER規準、模擬資料CSV、微型題組與來源索引。
+播放器支援原生Fullscreen API、填滿視窗備援、可隱藏控制列、縮圖、頁碼跳轉、鍵盤左右鍵／Home／End／Esc、自動播放及末頁停止、放大與載入重試。手機／平板RWD等比例顯示，文字稿及配套可展開。頁碼保留於sessionStorage；26欄學習單保存在localStorage，保留既有JSON備份、Markdown與列印功能。
 
-## 本機預覽
+全部學生作品、對話與介面為自編示例或流程示意。數據為教學用模擬資料，非學生實測；不能作研究證據。本站不公開私人技能原檔，不接收學習單或呼叫付費AI模型。
 
-`python -m http.server 8765`，開啟 http://localhost:8765/ 。需要HTTP服務載入JSON資料。
+生成工具為Codex內建image_gen；內部模型版本未揭露。每頁規格及重製提示詞在authoring/；逐頁狀態與檔案雜湊在qa/。完整修訂、測試結果及實機測試限制見[驗收紀錄](downloads/acceptance-report.md)。
 
-## 更新
-
-修改data/slides.json後，同步對照實作頁碼與下載版本。站內學習單不是自動AI評分或雲端繳交系統。資料整理、學生作品與對話均為自編示例，模擬資料不得作實測證據。
+本機以HTTP伺服器開啟，例如 `python -m http.server 8937`。JavaScript語法檢查：`node --check app.js`、`node --check deck-player.js`。觸控邏輯測試：`node authoring/test-player.cjs`。下載內容比對：`python authoring/validate-downloads.py`（需製作工作區的.build/slides JPEG來源）。

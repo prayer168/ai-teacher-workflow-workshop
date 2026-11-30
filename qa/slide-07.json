@@ -1,0 +1,23 @@
+{
+  "page": 7,
+  "status": "reviewed",
+  "provenance": "existing built-in image tool output",
+  "model_version": "not disclosed",
+  "review": "人工核對圖中文字、數據與圖像；保留已完成圖文頁。",
+  "file": "assets/slides/07.webp",
+  "version": "2026-11-30-illustrated",
+  "tool": "Codex built-in image_gen",
+  "sha256": "563848a67aae3323bc7e66f53e877ec06207485b1537a39ad81ec1ea640f74cb",
+  "checks": [
+    "繁體中文與關鍵詞",
+    "數字、單位與加總",
+    "材料及包覆",
+    "箭頭與幾何",
+    "資料對應與答案",
+    "模擬／自編示例標示",
+    "來源支持界線",
+    "完整構圖及可讀性"
+  ],
+  "generation_status": "complete",
+  "revision_status": "not_required"
+}

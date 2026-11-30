@@ -1,0 +1,22 @@
+{
+  "page": 13,
+  "status": "reviewed",
+  "tool": "Codex built-in image_gen",
+  "model_version": "not disclosed",
+  "file": "assets/slides/13.webp",
+  "review": "核對核定字詞、資料範圍與教學圖像；無實質科學或數值錯誤。",
+  "version": "2026-11-30-illustrated",
+  "sha256": "08b22a563eed8d563d2e53bbb9cd8f17a74a6fa75165f2e299cf1b0986808b62",
+  "checks": [
+    "繁體中文與關鍵詞",
+    "數字、單位與加總",
+    "材料及包覆",
+    "箭頭與幾何",
+    "資料對應與答案",
+    "模擬／自編示例標示",
+    "來源支持界線",
+    "完整構圖及可讀性"
+  ],
+  "generation_status": "complete",
+  "revision_status": "not_required"
+}
